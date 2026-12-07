@@ -14,3 +14,6 @@ folder_utama/
 ├── requirements.txt         # Daftar library yang dibutuhkan
 └── run.py                   # Titik masuk utama untuk menjalankan server
 ```
+
+Progres terdapat function reader.py yang memuat pembacaan format file dan isi file
+untuk pembuatan function isi file ada di branch a1/funcbaca

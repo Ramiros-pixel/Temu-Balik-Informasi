@@ -1,11 +1,20 @@
 import os
 from flask import Blueprint, jsonify
-from .reader import baca_txt, baca_semua_dokumen
+from .reader import baca_txt, baca_semua_dokumen, baca_file
 
-main_bp = Blueprint("main", __name__)
+appw = Blueprint("main", __name__)
 DOC_FOLDER = "data/documents"
 
-@main_bp.route("/api/documents", methods=["GET"])
+
+@appw.route("/api/files", methods=["GET"])
+def get_format_file():
+    daftar_file  = baca_file(DOC_FOLDER)
+    return jsonify({
+        "total": len(daftar_file),
+        "files": daftar_file})
+    
+
+@appw.route("/api/documents", methods=["GET"])
 def get_all_documents():
     dokumen = baca_semua_dokumen(DOC_FOLDER)
     return jsonify({
@@ -13,7 +22,7 @@ def get_all_documents():
         "documents": dokumen
     })
 
-@main_bp.route("/api/documents/<filename>", methods=["GET"])
+@appw.route("/api/documents/<filename>", methods=["GET"])
 def get_single_document(filename):
     filepath = os.path.join(DOC_FOLDER, filename)
     

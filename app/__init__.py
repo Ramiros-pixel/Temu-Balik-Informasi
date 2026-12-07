@@ -5,7 +5,7 @@ def create_app():
     app = Flask(__name__)
     CORS(app)
 
-    from .route import main_bp
-    app.register_blueprint(main_bp)
+    from .route import appw
+    app.register_blueprint(appw)
 
     return app

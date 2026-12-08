@@ -1,5 +1,7 @@
-import os
+import os, subprocess, tempfile
 from pypdf import PdfReader
+
+from docx import Document
 
 EKSTENSI = (".txt", ".pdf", ".doc", ".docx")
 
@@ -19,6 +21,16 @@ def baca_pdf(path):
         print("Gagal Membaca PDF:", e)
         return ""
 
+def baca_docx(path):
+    doc = Document(path)
+    return "\n".join(p.text for p in doc.paragraphs)
+
+def baca_doc(path):
+    with tempfile.TemporaryDirectory() as tmp:
+        subprocess.run(["soffice", "--heasless", "--convert-to", "docx","--outdir", tmp,path], check=True)
+
+
+
 def baca_semua_dokumen(folder_path: str = "data/documents") -> list:
     hasil = []
     if not os.path.exists(folder_path):
@@ -31,6 +43,12 @@ def baca_semua_dokumen(folder_path: str = "data/documents") -> list:
         elif nama_file.endswith(".pdf"):
             isi = baca_pdf(full_path)
             tipe_file = "pdf"
+        elif nama_file.endswith(".docx"):
+            isi = baca_docx(full_path)
+            tipe_file = "docx"
+        elif nama_file.endswith(".doc"):
+            isi = baca_doc(full_path)
+            tipe_file = "doc"
         hasil.append({
             "filename": nama_file,
             "format": tipe_file,

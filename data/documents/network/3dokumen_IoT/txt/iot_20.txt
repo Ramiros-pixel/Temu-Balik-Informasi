@@ -1,0 +1,1 @@
+Pembaruan firmware jarak jauh atau OTA (Over-the-Air) memungkinkan perangkat IoT diperbarui tanpa harus didatangi satu per satu. Fitur ini penting karena perangkat sering dipasang di tempat sulit dijangkau dan bisa mengandung celah keamanan. Proses OTA yang baik memakai penandatanganan digital agar hanya firmware sah yang dapat terpasang.

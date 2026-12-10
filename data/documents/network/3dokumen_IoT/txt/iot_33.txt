@@ -1,0 +1,1 @@
+Pemantauan kualitas udara berbasis IoT memakai sensor partikel PM2.5 dan PM10, serta gas seperti CO dan NO2. Data dari banyak titik dikirim ke server dan ditampilkan pada peta sehingga warga dapat mengetahui tingkat pencemaran di sekitarnya. Informasi ini mendukung kebijakan pengendalian polusi dan membantu kelompok rentan menghindari paparan.

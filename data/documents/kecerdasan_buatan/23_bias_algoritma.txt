@@ -1,0 +1,3 @@
+Tantangan Bias dalam Algoritma AI
+
+Bias algoritma terjadi ketika sistem kecerdasan buatan menghasilkan keputusan yang tidak adil akibat data pelatihan yang tidak seimbang atau mencerminkan prasangka historis manusia. Jika tidak ditangani, bias ini dapat merugikan kelompok tertentu dalam proses rekrutmen kerja, persetujuan kredit, maupun penegakan hukum. Oleh karena itu, audit data secara berkala dan keberagaman tim pengembang sangat diperlukan untuk menciptakan sistem AI yang inklusif.

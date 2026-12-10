@@ -1,0 +1,3 @@
+Kecerdasan Buatan untuk Keamanan Siber
+
+Seiring meningkatnya kompleksitas serangan digital, kecerdasan buatan menjadi garda terdepan dalam melindungi infrastruktur jaringan dari malware, phishing, dan intrusi berbahaya. Sistem keamanan berbasis AI mampu mempelajari pola lalu lintas jaringan normal sehingga dapat langsung mengisolasi aktivitas anomali sebelum kerusakan meluas. Kemampuan respons otomatis ini sangat krusial mengingat serangan siber modern sering kali berlangsung dalam hitungan detik.

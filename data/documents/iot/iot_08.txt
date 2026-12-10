@@ -1,0 +1,1 @@
+Raspberry Pi adalah komputer papan tunggal berukuran kecil yang menjalankan sistem operasi Linux. Berbeda dengan mikrokontroler, Raspberry Pi mampu menjalankan server web, basis data, dan aplikasi analitik. Dalam IoT, ia sering berperan sebagai gateway atau pusat kendali rumah pintar yang mengumpulkan data dari banyak sensor.

@@ -1,0 +1,1 @@
+Hukum Hick menjelaskan bahwa semakin banyak pilihan yang disajikan, semakin lama waktu yang dibutuhkan seseorang untuk mengambil keputusan. Menyederhanakan pilihan pada menu dan halaman membantu pengguna bertindak lebih cepat. Oleh sebab itu, pemahaman tentang Hukum Hick penting dimiliki oleh setiap desainer dan pengembang produk digital.

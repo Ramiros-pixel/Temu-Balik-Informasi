@@ -1,0 +1,3 @@
+Large Language Models (LLM)
+
+Large Language Models (LLM) adalah model bahasa berukuran raksasa yang dilatih menggunakan miliaran hingga triliunan parameter pada korpus teks yang sangat luas. Berkat arsitektur Transformer, model ini mampu memahami konteks kalimat yang kompleks, menjawab pertanyaan lintas disiplin, dan membantu penulisan secara koheren. LLM kini menjadi tulang punggung berbagai asisten virtual modern yang digunakan oleh pelajar, peneliti, hingga pelaku bisnis.

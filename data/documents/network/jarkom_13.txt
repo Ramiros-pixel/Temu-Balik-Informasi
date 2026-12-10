@@ -1,0 +1,30 @@
+Pengalih jaringan
+
+Pengalih jaringan (bahasa Inggris: network switch) adalah sebuah alat dalam sistem jaringan yang menghubungkan perangkat dalam banyak jaringan dengan pengalihan berdasarkan alamat MAC perangkat tersebut.
+Pengalih jaringan dapat digunakan sebagai penghubung komputer atau perute pada satu area yang terbatas, pengalih juga bekerja pada lapisan taut data. Cara kerja pengalih hampir sama seperti jembatan, tetapi pengalih memiliki sejumlah port sehingga sering dinamakan jembatan pancaporta.
+
+
+== Jenis pengalih ==
+Ada beberapa jenis pengalih yang beredar di pasaran, yang bekerja di Layer 2 dan Layer 3 pada lapisan OSI.
+
+
+=== ATM switch ===
+Asynchronous Transfer Mode adalah mode transfer yang disusun dalam bentuk sel-sel. Maksud asinkronus adalah pengulangan sel yang mengandung informasi dari pengguna tidak perlu periodik.
+
+
+=== ISDN switch ===
+ISDN (Integrated Services Digital Network) switch atau yang dikenal sebagai istilah Frame relay switch over ISDN yang biasanya terdapat pada Service Provider bekerja seperti halnya switch, tetapi memiliki perbedaan yaitu interface yang digunakan berupa ISDN card atau ISDN router.
+
+
+=== DSLAM switch ===
+Digital Subscriber Line Access Multiplexer (DSLAM, sering diucapkan dee-lam) memungkinkan telepon garis untuk membuat koneksi cepat ke Internet. Ini adalah perangkat jaringan, yang terletak di bursa telepon dari penyedia layanan, yang menghubungkan beberapa pelanggan Digital Subscriber Lines (DSLs) dengan kecepatan tinggi backbone Internet line menggunakan multiplexing teknik. Dengan menempatkan DSLAMs terpencil di lokasi terpencil dengan sentral telepon, perusahaan telepon menyediakan layanan DSL ke lokasi sebelumnya di luar jangkauan efektif.
+
+
+=== Ethernet switch ===
+Sebuah switch Ethernet adalah LAN interkoneksi perangkat yang beroperasi pada lapisan data-link (lapisan 2) dari model referensi OSI. Saklar pada dasarnya mirip dengan jembatan, tetapi biasanya mendukung jumlah yang lebih besar dari segmen LAN terhubung dan memiliki kemampuan manajemen yang lebih kaya.
+LAN modern semakin diganti media bersama media diaktifkan, dengan menginstal switch Ethernet dan jembatan di tempat hub dan repeater. Partisi logis ini lalu lintas ke perjalanan hanya selama segmen jaringan di jalur antara sumber dan tujuan. Hal ini mengurangi bandwidth yang terbuang dari hasil dari mengirim paket ke bagian jaringan yang tidak perlu menerima data. 
+Ada juga manfaat dari pengamanan ditingkatkan (pengguna kurang mampu tap-in ke's data pengguna lain), manajemen yang lebih baik (kemampuan untuk mengontrol siapa yang menerima informasi apa (yaitu Virtual LAN) dan untuk membatasi dampak dari masalah jaringan), dan kemampuan untuk mengoperasikan beberapa link di full duplex (duplex lebih dari setengah diperlukan untuk mengakses bersama-sama)
+
+
+== Port uplink ==
+Port uplink adalah sebuah port dalam sebuah hub atau switch yang dapat digunakan untuk menghubungkan hub/switch tersebut dengan hub lainnya di dalam sebuah jaringan berbasis teknologi Ethernet. Dengan menggunakan uplink port, hub-hub pun dapat disusun secara bertumpuk untuk membentuk jaringan yang lebih besar dengan menggunakan kabel Unshielded Twisted Pair yang murah. Jika memang hub yang digunakan tidak memiliki port uplink, maka kita dapat menggunakan kabel UTP yang disusun secara crossover.

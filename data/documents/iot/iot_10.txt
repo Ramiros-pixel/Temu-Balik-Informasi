@@ -1,0 +1,1 @@
+AMQP adalah protokol pesan yang lebih lengkap dibanding MQTT, dengan fitur antrean, perutean, dan jaminan pengiriman yang ketat. Dalam arsitektur IoT berskala besar, AMQP sering dipakai di sisi server untuk meneruskan data dari banyak perangkat ke berbagai layanan pemroses, misalnya melalui perangkat lunak RabbitMQ.

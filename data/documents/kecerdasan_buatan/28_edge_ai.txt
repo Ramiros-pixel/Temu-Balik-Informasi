@@ -1,0 +1,3 @@
+Edge AI dan Komputasi di Perangkat Lokal
+
+Edge AI adalah penerapan algoritma kecerdasan buatan secara langsung pada perangkat keras lokal seperti ponsel pintar, kamera pengawas, atau sensor industri tanpa harus selalu terhubung ke server awan. Keunggulan utama pendekatan ini meliputi latensi yang sangat rendah, penghematan konsumsi bandwidth internet, serta peningkatan privasi karena data diproses di tempat. Edge AI membuka jalan bagi perangkat pintar yang tetap responsif bahkan di wilayah dengan koneksi terbatas.

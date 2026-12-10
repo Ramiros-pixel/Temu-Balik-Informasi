@@ -1,0 +1,1 @@
+MQTT (Message Queuing Telemetry Transport) adalah protokol pesan ringan yang paling populer di IoT. Perangkat bertindak sebagai publisher atau subscriber yang bertukar pesan lewat sebuah broker berdasarkan topik tertentu. MQTT mendukung tiga tingkat kualitas layanan, yaitu QoS 0, 1, dan 2, serta cocok untuk jaringan yang lambat atau tidak stabil.

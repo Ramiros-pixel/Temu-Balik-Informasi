@@ -1,0 +1,1 @@
+Modul GPS memberikan koordinat posisi sebuah perangkat dengan bantuan sinyal satelit. Dalam IoT, GPS dipakai untuk melacak kendaraan, kontainer, hewan ternak, dan aset berharga. Data lokasi dikirim secara berkala lewat jaringan seluler atau LoRa, lalu ditampilkan pada peta di aplikasi pemantauan.

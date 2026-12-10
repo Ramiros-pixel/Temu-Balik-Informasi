@@ -1,0 +1,1 @@
+Whitespace adalah ruang kosong di antara elemen desain yang memberi jeda visual agar tampilan tidak terasa padat. Ruang kosong yang cukup meningkatkan fokus dan membuat konten terlihat lebih elegan. Evaluasi berkala terhadap Whitespace membantu tim menyesuaikan desain dengan perubahan kebiasaan pengguna.

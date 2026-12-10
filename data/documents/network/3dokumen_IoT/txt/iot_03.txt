@@ -1,0 +1,1 @@
+Sensor cahaya seperti LDR dan BH1750 membaca intensitas cahaya di sekitarnya. Pada sistem IoT rumah pintar, data cahaya dipakai untuk mengatur lampu dan tirai secara otomatis mengikuti kondisi ruangan. Di rumah kaca, sensor cahaya membantu petani memastikan tanaman mendapat penyinaran yang cukup.

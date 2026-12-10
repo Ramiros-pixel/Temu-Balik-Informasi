@@ -1,0 +1,1 @@
+Lokalisasi adalah penyesuaian produk terhadap bahasa, budaya, format tanggal, dan mata uang di wilayah tertentu. Antarmuka yang dilokalkan dengan baik membuat pengguna lokal merasa produk memang dibuat untuk mereka. Evaluasi berkala terhadap Lokalisasi membantu tim menyesuaikan desain dengan perubahan kebiasaan pengguna.

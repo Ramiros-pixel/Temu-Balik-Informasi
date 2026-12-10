@@ -1,0 +1,1 @@
+Motor servo dan motor stepper banyak dipakai sebagai aktuator pada proyek IoT. Servo menggerakkan sudut tertentu dengan presisi, misalnya untuk membuka pintu pakan ikan otomatis, sedangkan stepper memutar dalam langkah-langkah kecil untuk pergerakan yang akurat. Keduanya dikendalikan lewat sinyal dari mikrokontroler.

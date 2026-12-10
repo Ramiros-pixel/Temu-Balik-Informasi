@@ -1,0 +1,1 @@
+Energy harvesting adalah teknik memanen energi dari lingkungan, seperti panel surya kecil, getaran, atau perbedaan suhu, untuk menyuplai perangkat IoT. Dengan cara ini, sensor dapat bekerja tanpa mengganti baterai secara rutin. Teknik tersebut sangat berguna untuk sensor yang dipasang di tempat sulit dijangkau.

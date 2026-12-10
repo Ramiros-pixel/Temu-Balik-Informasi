@@ -1,0 +1,1 @@
+User journey adalah peta langkah yang dilalui pengguna ketika mencapai tujuan tertentu pada sebuah layanan digital. Peta perjalanan ini menunjukkan titik masalah dan peluang perbaikan pada setiap tahap interaksi. Mahasiswa yang mempelajari UI/UX perlu memahami User Journey sebagai salah satu fondasi dalam merancang antarmuka yang baik.

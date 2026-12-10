@@ -1,0 +1,1 @@
+Dashboard visualisasi mengubah data IoT mentah menjadi grafik, indikator, dan peta yang mudah dibaca. Aplikasi seperti Grafana memungkinkan pengguna memantau suhu, kelembapan, atau status perangkat secara langsung dari browser. Dashboard yang baik juga menyediakan peringatan otomatis ketika nilai sensor melewati ambang batas tertentu.

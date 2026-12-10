@@ -1,0 +1,1 @@
+Beban kognitif adalah jumlah usaha mental yang dibutuhkan pengguna untuk memahami dan menyelesaikan suatu tugas pada antarmuka. Desain yang mengurangi informasi berlebihan menjaga agar pengguna tidak cepat lelah. Banyak perusahaan teknologi menjadikan Beban Kognitif sebagai bagian dari standar kerja untuk menjaga kualitas pengalaman pengguna.

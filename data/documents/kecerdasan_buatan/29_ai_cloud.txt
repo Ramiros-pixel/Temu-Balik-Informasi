@@ -1,0 +1,3 @@
+Sinergi AI dan Komputasi Awan
+
+Komputasi awan atau cloud computing menyediakan infrastruktur berskala besar yang memungkinkan organisasi melatih dan menjalankan model kecerdasan buatan tanpa harus membeli perangkat keras mahal secara mandiri. Melalui layanan AI berbasis awan, perusahaan rintisan hingga institusi riset dapat mengakses kapasitas pemrosesan elastis serta beragam model siap pakai dengan cepat. Sinergi ini mempercepat demokratisasi kecerdasan buatan di berbagai sektor industri.

@@ -1,0 +1,1 @@
+Cloud computing menyediakan penyimpanan dan kemampuan komputasi yang hampir tak terbatas bagi IoT. Data dari ribuan sensor dikirim ke cloud untuk disimpan, dianalisis, dan ditampilkan. Penyedia seperti AWS IoT Core, Microsoft Azure IoT Hub, dan Google Cloud menawarkan layanan manajemen perangkat sehingga pengembang tidak perlu membangun server sendiri.

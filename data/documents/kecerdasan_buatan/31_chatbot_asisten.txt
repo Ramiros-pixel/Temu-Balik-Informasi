@@ -1,0 +1,3 @@
+Chatbot dan Asisten Virtual Cerdas
+
+Chatbot modern berbasis kecerdasan buatan telah berkembang jauh melampaui sistem balasan otomatis berbasis aturan kaku menuju percakapan kontekstual yang menyerupai interaksi manusia. Asisten virtual ini membantu pengguna menjadwalkan agenda, mencari informasi cepat, hingga menyelesaikan kendala layanan pelanggan tanpa waktu tunggu yang lama. Integrasi dengan sistem basis data perusahaan membuat chatbot semakin andal dalam memberikan solusi yang akurat.

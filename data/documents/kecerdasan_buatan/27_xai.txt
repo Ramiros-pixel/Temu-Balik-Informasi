@@ -1,0 +1,3 @@
+Explainable AI (AI yang Dapat Dijelaskan)
+
+Explainable AI atau XAI merupakan pendekatan desain kecerdasan buatan yang bertujuan membuat proses pengambilan keputusan model dapat dipahami secara logis oleh manusia. Selama ini, banyak model pembelajaran mendalam bersifat seperti kotak hitam karena sulit ditelusuri alasan di balik hasil prediksinya. Transparansi melalui XAI sangat penting terutama di bidang medis, hukum, dan keuangan agar pengguna dapat menaruh kepercayaan penuh pada rekomendasi sistem.

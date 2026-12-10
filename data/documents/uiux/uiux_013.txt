@@ -1,0 +1,1 @@
+Kontras warna adalah perbedaan tingkat terang antara teks dan latar belakangnya yang memengaruhi keterbacaan. Kontras yang cukup membantu pengguna dengan gangguan penglihatan membaca konten tanpa kelelahan mata. Dengan memperhatikan Kontras Warna, sebuah aplikasi dapat memberikan pengalaman yang lebih efektif, efisien, dan menyenangkan.

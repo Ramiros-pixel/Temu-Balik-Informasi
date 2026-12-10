@@ -1,0 +1,3 @@
+Perlindungan Privasi Data di Era AI
+
+Kebutuhan kecerdasan buatan akan data dalam volume besar memunculkan kekhawatiran serius terkait privasi dan keamanan informasi pribadi pengguna. Praktik pengumpulan data harus dilakukan dengan persetujuan yang transparan, prinsip minimalisasi data, serta teknik anonimisasi yang memadai agar identitas individu tetap terlindungi. Pendekatan seperti federated learning kini dikembangkan agar model AI dapat dilatih tanpa harus memindahkan data sensitif dari perangkat pengguna.

@@ -1,0 +1,1 @@
+Handoff desain adalah proses menyerahkan hasil desain kepada pengembang beserta spesifikasi ukuran, warna, dan aset. Dokumentasi yang rapi mengurangi salah tafsir dan mempersingkat waktu implementasi. Dengan memperhatikan Handoff Desain, sebuah aplikasi dapat memberikan pengalaman yang lebih efektif, efisien, dan menyenangkan.

@@ -1,0 +1,3 @@
+Machine Learning sebagai Fondasi AI
+
+Machine Learning atau pembelajaran mesin merupakan subbidang utama dari kecerdasan buatan yang memungkinkan komputer belajar secara otomatis dari data tanpa harus diprogram secara eksplisit untuk setiap aturan. Melalui algoritma statistik, sistem mampu menemukan pola tersembunyi dan meningkatkan akurasi prediksinya seiring bertambahnya data yang dipelajari. Teknologi ini banyak diterapkan dalam sistem rekomendasi, deteksi penipuan perbankan, dan analisis perilaku konsumen.

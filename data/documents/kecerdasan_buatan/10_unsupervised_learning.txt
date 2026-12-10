@@ -1,0 +1,3 @@
+Pembelajaran Tak Terawasi (Unsupervised Learning)
+
+Unsupervised Learning memungkinkan algoritma kecerdasan buatan mengeksplorasi dan menemukan struktur tersembunyi dalam data yang belum memiliki label. Teknik utamanya meliputi pengelompokan (clustering) untuk membagi data ke dalam segmen serupa serta reduksi dimensi untuk menyederhanakan variabel yang kompleks. Metode ini sering dimanfaatkan perusahaan untuk segmentasi pelanggan otomatis dan deteksi anomali pada jaringan komputer.

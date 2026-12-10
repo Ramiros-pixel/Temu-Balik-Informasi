@@ -1,0 +1,1 @@
+Alt text adalah deskripsi tertulis untuk sebuah gambar yang dibacakan oleh pembaca layar dan ditampilkan bila gambar gagal dimuat. Deskripsi yang ringkas dan bermakna menjadikan konten visual dapat diakses oleh semua orang. Banyak perusahaan teknologi menjadikan Alt Text sebagai bagian dari standar kerja untuk menjaga kualitas pengalaman pengguna.

@@ -1,0 +1,1 @@
+Pertanian presisi menggunakan IoT untuk memberikan perlakuan yang tepat pada waktu dan tempat yang tepat. Sensor kelembapan tanah, suhu, dan pH, serta drone dan stasiun cuaca, menghasilkan data kondisi lahan. Petani dapat menghemat air dan pupuk sekaligus meningkatkan hasil panen berdasarkan data, bukan sekadar perkiraan.

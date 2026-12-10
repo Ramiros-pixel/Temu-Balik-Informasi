@@ -1,0 +1,1 @@
+ESP32 merupakan penerus ESP8266 dengan prosesor dua inti, Wi-Fi, dan Bluetooth dalam satu cip. Dengan jumlah pin lebih banyak, memori lebih besar, serta mode hemat daya yang baik, ESP32 menjadi salah satu pilihan utama untuk perangkat IoT modern. Ia mendukung pula pemrosesan ringan seperti pengenalan suara sederhana.

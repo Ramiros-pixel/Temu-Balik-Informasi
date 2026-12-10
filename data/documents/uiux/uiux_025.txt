@@ -1,0 +1,1 @@
+Empty state adalah tampilan halaman yang belum memiliki data, misalnya daftar pesan kosong atau keranjang belanja kosong. Dengan ilustrasi dan arahan yang jelas, keadaan kosong dapat berubah menjadi kesempatan untuk memandu pengguna. Dalam praktiknya, Empty State perlu diuji bersama pengguna nyata agar hasilnya sesuai dengan kebutuhan mereka.

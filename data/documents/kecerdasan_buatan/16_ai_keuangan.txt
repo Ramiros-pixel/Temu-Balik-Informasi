@@ -1,0 +1,3 @@
+Pemanfaatan AI di Industri Keuangan
+
+Industri perbankan dan keuangan memanfaatkan kecerdasan buatan untuk mendeteksi transaksi mencurigakan secara waktu nyata guna mencegah kejahatan siber dan pencucian uang. Algoritma penilaian kredit juga mampu mengevaluasi profil risiko calon peminjam secara lebih objektif dengan mempertimbangkan beragam indikator finansial. Selain itu, perdagangan algoritmik berbasis AI membantu investor menganalisis fluktuasi pasar dalam skala kecepatan yang mustahil dicapai secara manual.

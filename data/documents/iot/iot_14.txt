@@ -1,0 +1,1 @@
+RFID (Radio Frequency Identification) memakai gelombang radio untuk membaca identitas tag yang ditempelkan pada suatu benda. Tag pasif tidak memerlukan baterai karena mendapat energi dari pembaca. Dalam IoT, RFID dipakai untuk inventaris gudang, kartu akses, pelacakan hewan, dan sistem pembayaran tol otomatis.

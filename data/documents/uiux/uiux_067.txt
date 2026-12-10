@@ -1,0 +1,1 @@
+Voice user interface adalah antarmuka yang memungkinkan pengguna berinteraksi dengan sistem melalui perintah suara, seperti pada asisten virtual. Desain percakapan yang jelas dan ringkas menjadi kunci agar pengguna tidak frustrasi. Penerapan Voice User Interface yang tepat pada akhirnya berkontribusi terhadap kualitas UI/UX secara keseluruhan.

@@ -1,0 +1,1 @@
+User interface adalah tampilan visual yang berinteraksi langsung dengan pengguna, mencakup tombol, ikon, warna, tipografi, dan tata letak halaman. Antarmuka yang rapi membuat pengguna lebih mudah memahami fungsi setiap elemen pada sebuah aplikasi. Dalam praktiknya, User Interface perlu diuji bersama pengguna nyata agar hasilnya sesuai dengan kebutuhan mereka.

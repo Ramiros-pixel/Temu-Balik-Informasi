@@ -1,0 +1,3 @@
+Deep Learning dan Jaringan Saraf Tiruan
+
+Deep Learning adalah metode pembelajaran mesin tingkat lanjut yang menggunakan arsitektur jaringan saraf tiruan dengan banyak lapisan tersembunyi untuk memproses informasi kompleks. Terinspirasi oleh cara kerja neuron di otak manusia, pendekatan ini sangat unggul dalam mengolah data tidak terstruktur seperti gambar, suara, dan teks. Keberhasilan teknologi pengenalan wajah serta asisten suara modern sebagian besar didorong oleh kemajuan riset di bidang ini.

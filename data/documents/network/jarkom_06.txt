@@ -1,0 +1,67 @@
+Informatika
+
+Informatika adalah studi tentang sistem komputasi. Menurut Dewan Eropa ACM dan Informatics Europe, informatika bersinonim dengan ilmu komputer dan komputasi sebagai suatu profesi, yang gagasan utamanya adalah transformasi informasi. Dalam beberapa kasus, istilah "informatika" juga dapat digunakan dengan makna yang berbeda, misalnya dalam konteks komputasi sosial atau ilmu perpustakaan.
+
+
+== Makna yang berbeda ==
+
+Di beberapa negara, bergantung pada interpretasi dan konteks setempat, istilah informatika digunakan sebagai sinonim untuk sistem informasi, ilmu informasi, teori informasi, rekayasa informasi, teknologi informasi, pemrosesan informasi, atau bidang teoretis maupun praktis lainnya. Di Jerman, istilah informatika sangat dekat maknanya dengan ilmu komputer modern. Oleh karena itu, universitas-universitas di Eropa kontinental biasanya menerjemahkan "informatika" sebagai ilmu komputer, atau terkadang ilmu informasi dan komputer, sedangkan universitas teknik dapat menerjemahkannya sebagai ilmu komputer dan teknik komputer. Di beberapa negara, istilah ini dikaitkan dengan komputasi alami dan komputasi saraf.
+Namun, di Amerika Serikat, istilah informatika terutama digunakan dalam konteks sains data, ilmu perpustakaan, atau penerapannya dalam layanan kesehatan (informatika kesehatan), yang pertama kali muncul di Amerika Serikat.
+University of Washington menggunakan istilah ini untuk merujuk pada komputasi sosial.
+Pemerintah Kanada menggunakan istilah ini untuk merujuk pada unit operasional yang menyediakan layanan jaringan dan komputer kepada berbagai departemen.
+
+
+== Etimologi ==
+
+Pada tahun 1956, ahli informatika Jerman Karl Steinbuch dan insinyur Helmut Gröttrup menciptakan kata Informatik ketika mereka mengembangkan Informatik-Anlage untuk manajemen pesanan melalui pos Quelle, salah satu penerapan komersial awal pemrosesan data. Pada April 1957, Steinbuch menerbitkan makalah berjudul Informatik: Automatische Informationsverarbeitung ("Informatika: Pemrosesan Informasi Otomatis"). Morfologi informat-ion + -ics menggunakan "bentuk yang diterima untuk nama-nama ilmu pengetahuan, seperti konika, matematika, linguistik, optika, biomekanika, atau bidang praktik seperti ekonomi, politik, taktik", sehingga secara linguistik maknanya dengan mudah mencakup ilmu informasi sekaligus praktik pemrosesan informasi. Kata Jerman Informatik biasanya diterjemahkan ke dalam bahasa Inggris sebagai computer science oleh universitas atau computer science & engineering oleh universitas teknik (padanan bahasa Jerman untuk institut teknologi). Bergantung pada konteksnya, informatika juga diterjemahkan menjadi computing, scientific computing, atau information and computer technology. Istilah bahasa Prancis informatique diciptakan pada tahun 1962 oleh Philippe Dreyfus. Pada bulan yang sama, istilah tersebut juga diajukan secara independen oleh Walter F. Bauer (1924–2015) dan rekan-rekannya yang mendirikan perusahaan perangkat lunak Informatics Inc. Istilah untuk disiplin baru tersebut dengan cepat menyebar ke seluruh Eropa, tetapi tidak populer di Amerika Serikat. Selama bertahun-tahun, berbagai definisi informatika telah dikembangkan; sebagian besar menyatakan bahwa inti informatika adalah salah satu dari konsep-konsep berikut: pemrosesan informasi, algoritme, komputasi, informasi, proses algoritmik, proses komputasi, atau sistem komputasi.
+
+Penggunaan paling awal istilah informatika di Amerika Serikat terjadi pada tahun 1950-an, seiring dengan dimulainya penggunaan komputer dalam layanan kesehatan. Para praktisi awal yang tertarik pada bidang ini segera menyadari bahwa tidak ada program pendidikan formal, dan program semacam itu baru muncul hingga akhir 1960-an. Mereka memperkenalkan istilah informatika hanya dalam konteks ilmu kearsipan, yang merupakan bagian kecil dari informatika. Oleh karena itu, pengembangan profesional memainkan peran penting dalam perkembangan informatika kesehatan. Menurut Imhoff dkk., 2001, informatika layanan kesehatan bukan hanya penerapan teknologi komputer terhadap masalah dalam layanan kesehatan, tetapi mencakup seluruh aspek pembangkitan, penanganan, komunikasi, penyimpanan, pengambilan kembali, pengelolaan, analisis, penemuan, dan sintesis data, informasi, serta pengetahuan dalam seluruh cakupan layanan kesehatan. Selain itu, mereka menyatakan bahwa tujuan utama informatika kesehatan dapat dibedakan sebagai berikut: Menyediakan solusi untuk masalah yang berkaitan dengan pemrosesan data, informasi, dan pengetahuan. Mempelajari prinsip-prinsip umum pemrosesan data, informasi, dan pengetahuan dalam kedokteran dan layanan kesehatan. Istilah informatika kesehatan dengan cepat menyebar ke seluruh Amerika Serikat dalam berbagai bentuk seperti informatika keperawatan, informatika kesehatan masyarakat, atau informatika medis. Istilah analog kemudian diperkenalkan untuk penggunaan komputer dalam berbagai bidang, seperti informatika bisnis, informatika kehutanan, informatika hukum, dan lain-lain. Bidang-bidang ini masih terutama menggunakan istilah informatika dalam konteks ilmu perpustakaan.
+
+
+== Informatika sebagai ilmu pemrosesan informasi ==
+
+Pada awal 1980-an, K.A. Nicholas menerbitkan "Informatics: Ready for the Information Society" yang mengusulkan definisi Informatika sebagai "studi dan praktik keterampilan yang berkaitan dengan informasi, pengumpulan, penyimpanan, pengambilan kembali, analisis, dan publikasinya. Singkatnya; - Penanganan Informasi." Konsep tersebut dikembangkan dalam Sistem Pendidikan Australia Selatan dari tingkat akar rumput. <K.A Nicholas menerbitkan "Informatics: Ready for the Information Society" 1983 - National Library of Australia>
+Pada awal 1990-an, K.K. Kolin mengusulkan interpretasi informatika sebagai ilmu fundamental yang mempelajari proses informasi dalam alam, masyarakat, dan sistem teknis.
+Interpretasi luas mengenai informatika, sebagai "studi tentang struktur, algoritme, perilaku, dan interaksi sistem komputasi alami dan buatan", diperkenalkan oleh University of Edinburgh pada tahun 1994. Hal ini menyebabkan penggabungan institut ilmu komputer, kecerdasan buatan, dan ilmu kognitif menjadi satu School of Informatics pada tahun 2002.
+Lebih dari selusin universitas di sekitarnya kemudian bergabung dengan Scottish Informatics and Computer Science Alliance. Beberapa universitas non-Eropa juga mengadopsi definisi ini, misalnya Kyoto University School of Informatics.
+Pada tahun 2003, Yingxu Wang memopulerkan istilah informatika kognitif, yang dideskripsikan sebagai berikut:
+
+Selain materi dan energi, informasi merupakan esensi ketiga untuk memodelkan dunia. Informatika kognitif berfokus pada mekanisme pemrosesan informasi internal dan kecerdasan alami otak.
+Informatika sebagai ilmu fundamental tentang informasi dalam sistem alami dan buatan kembali diusulkan di Rusia pada tahun 2006.
+Pada tahun 2007, buku berpengaruh Decoding the Universe diterbitkan.
+Mantan presiden Association for Computing Machinery, Peter Denning, menulis pada tahun 2007:
+
+Definisi lama ilmu komputer—studi tentang fenomena di sekitar komputer—kini sudah usang. Komputasi adalah studi tentang proses informasi alami dan buatan.
+Research Assessment Exercise tahun 2008 dari Dewan Pendanaan Inggris memasukkan unit penilaian (UoA) baru, Computer Science and Informatics, yang cakupannya dijelaskan sebagai berikut:
+
+UoA mencakup studi tentang metode untuk memperoleh, menyimpan, memproses, mengomunikasikan, dan melakukan penalaran mengenai informasi, serta peran interaktivitas dalam sistem alami dan buatan, melalui implementasi, organisasi, dan penggunaan perangkat keras komputer, perangkat lunak, dan sumber daya lainnya. Subjek-subjek tersebut dicirikan oleh penerapan analisis, eksperimen, dan desain yang ketat.
+Pada tahun 2008, pembangunan Informatics Forum selesai. Pada tahun 2018, MIT Schwarzman College of Computing didirikan. Pembangunannya direncanakan selesai pada tahun 2021.
+
+
+== Informatika sebagai ilmu informasi ==
+
+Dalam bidang geoinformatika atau informatika irigasi, istilah -informatika biasanya berarti ilmu informasi, dalam konteks yang berkaitan dengan ilmu perpustakaan. Ini merupakan makna pertama informatika yang diperkenalkan di Rusia pada tahun 1966 oleh A.I. Mikhailov, R.S. Gilyarevskii, dan A.I. Chernyi, yang merujuk pada disiplin ilmiah yang mempelajari struktur dan sifat informasi ilmiah. Dalam konteks ini, istilah tersebut juga digunakan oleh International Neuroinformatics Coordinating Facility. Namun, beberapa ilmuwan menggunakan istilah ini untuk merujuk pada ilmu pemrosesan informasi, bukan manajemen data.
+Di dunia berbahasa Inggris, istilah informatika pertama kali digunakan secara luas dalam istilah majemuk informatika medis, yang mencakup "tugas kognitif, pemrosesan informasi, dan komunikasi dalam praktik medis, pendidikan, dan penelitian, termasuk ilmu informasi dan teknologi untuk mendukung tugas-tugas tersebut". Banyak istilah majemuk semacam ini kini digunakan; istilah-istilah tersebut dapat dipandang sebagai berbagai bidang "informatika terapan".
+
+
+== Informatika sebagai ilmu komputer ==
+Di beberapa negara seperti Jerman, Rusia, Prancis, dan Italia, istilah informatika dalam banyak konteks (meskipun tidak selalu) dapat diterjemahkan langsung menjadi ilmu komputer.
+
+
+=== Topik terkait ===
+Ilmuwan komputer mempelajari proses dan sistem komputasi. Klasifikasi Computing Research Repository (CoRR) membedakan topik-topik utama berikut dalam ilmu komputer (dalam urutan alfabetis):
+
+
+=== Jurnal dan konferensi ===
+
+
+== Komunitas ==
+
+
+=== Organisasi terkait ===
+
+
+=== Sekolah dan departemen akademik ===
+
+
+== Lihat juga ==

@@ -1,0 +1,1 @@
+Visualisasi data adalah penyajian informasi dalam bentuk grafik, peta, atau diagram agar pola dan hubungan antardata lebih mudah dipahami. Pemilihan jenis grafik yang sesuai mencegah salah tafsir terhadap angka yang ditampilkan. Dalam praktiknya, Visualisasi Data perlu diuji bersama pengguna nyata agar hasilnya sesuai dengan kebutuhan mereka.

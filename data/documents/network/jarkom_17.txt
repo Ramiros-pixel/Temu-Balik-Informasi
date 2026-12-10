@@ -1,0 +1,18 @@
+3Com
+
+3Com Corporation adalah perusahaan manufaktur elektronik yang dikenal karena produk infrastruktur jaringan komputernya. Perusahaan ini didirikan pada tahun 1979 oleh Robert Metcalfe, Howard Charney, Bruce Borden, dan Greg Shaw. Metcalf menjelaskan bahwa nama 3Com merupakan singkatan dari "Computer Communication Compativility," dengan fokus pengembangan teknologi Eternet yang mereka temukan.
+3Com menyediakan kontroler antarmuka jaringan dan switch jaringan, router, dan sistem IP voice. 3Com berbasis di Massachusetts, AS. 3Com memiliki jaringan luas di China setelah mengakuisisi 100% H3C technologies Co., Limited (H3C) pada tahun 2007, dan pangsa pasar yang cukup signifikan di Eropa, Amerika, dan pasar Asia lainnya. Produk-produk 3Com dijual di bawah brand 3Con, H3C, dan TippingPoint. Pada 12 April 2010, 3Com diakuisisi oleh Hewlett-Packard. Kini 3Com diserap sepenuhnya oleh HP dan tidak lagi berdiri sebagai entitas terpisah.
+
+
+== Sejarah ==
+Robert Metcalfe membangun sistem Eternet pada Xerox PARC, dan kemudian membentuk 3Com pada 1979. 3Com mulai membuat kartu Eternet yang kemudian digunakan pada sistem komputer di awal 1980-an, diantaranya LSI-11, IBM PC, dan VAX-11. Pada pertengahan 80-an, 3Com menamakan teknologi Eternet mereka dengan nama EtherSeries, di mana teknologi ini dipakai dalam berbagai software dan peralatan berbasis PC yang berfungsi untuk membuat aplikasi sharing melalui LAN dengan memakai protokol XNS. Protokol ini kemudian diklasifikasikan dengan nama Ethershare (untuk file sharing), EtherPrint (untuk print sharing), EtherMail (untuk email), and Ether-3270 (untuk emulasi komputer IBM).
+
+
+== Produk ==
+Kartu antar-muka Local Area Network, Switch, Firewall
+Router Wide Area Network
+Produk Wireless access point, adapter, and konektivitas
+Gateway untuk akses internet, baik memakai kabel maupun Nirkabel
+Modem
+Aplikasi Network management
+Aplikasi IP Telephony termasuk PBX and CTI. 3Com juga menyediakan VoIP and Session Initiation Protocol (SIP)

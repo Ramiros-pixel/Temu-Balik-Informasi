@@ -1,0 +1,3 @@
+Computer Vision dan Pengenalan Visual
+
+Computer Vision adalah teknologi kecerdasan buatan yang melatih komputer untuk menafsirkan dan memahami dunia visual melalui gambar digital maupun aliran video. Sistem ini mampu mendeteksi objek, mengklasifikasikan citra medis, serta membaca rambu lalu lintas dengan tingkat ketelitian yang terus meningkat. Penerapannya sangat vital dalam industri manufaktur untuk inspeksi kualitas otomatis serta pada kendaraan otonom.

@@ -1,0 +1,3 @@
+Kecerdasan Buatan Generatif
+
+AI generatif merujuk pada kategori sistem kecerdasan buatan yang mampu menciptakan konten baru berupa teks, gambar, musik, kode pemrograman, maupun video berdasarkan pola yang telah dipelajari. Berbeda dengan model diskriminatif yang hanya mengklasifikasikan data, model generatif menghasilkan karya orisinal sesuai perintah atau prompt dari pengguna. Kehadirannya telah membuka peluang kreativitas baru sekaligus mendorong diskusi mendalam mengenai hak cipta.

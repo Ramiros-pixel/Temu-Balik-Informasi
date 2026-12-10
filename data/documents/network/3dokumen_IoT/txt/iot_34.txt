@@ -1,0 +1,1 @@
+Pengelolaan air pintar memanfaatkan IoT untuk memantau tekanan pipa, debit aliran, dan kualitas air. Sensor mendeteksi kebocoran lebih cepat sehingga air yang hilang dapat dikurangi. Meteran air pintar mengirimkan pembacaan otomatis, sehingga pencatatan manual oleh petugas tidak lagi diperlukan dan tagihan lebih akurat.

@@ -1,0 +1,60 @@
+Teknik komputer dan jaringan
+
+Teknik Jaringan Komputer dan Telekomunikasi (disingkat TKJ) merupakan ilmu berbasis Teknologi Informasi dan Komunikasi terkait kemampuan algoritma, dan pemrograman komputer, perakitan komputer, perakitan jaringan komputer, dan pengoperasian perangkat lunak, dan internet. Teknik komputer, dan jaringan juga membutuhkan pemahaman di bidang teknik listrik, dan ilmu komputer sehingga mampu mengembangkan, dan mengintegrasikan perangkat lunak, dan perangkat keras.
+
+
+== Lingkup pekerjaan ==
+Bidang pekerjaan yang dapat diisi oleh tamatan kompetensi keahlian teknik komputer, dan jaringan antara lain:
+
+Penyedia jasa layanan internet
+Mengidentifikasi kebutuhan keamanan jaringan
+Mendesain sistem keamanan jaringan
+Menginstalasi sistem keamanan jaringan
+Menginstalasi, dan administrasi server otentikasi
+Mengoperasikan sistem keamanan jaringan
+Monitoring keamanan jaringan
+Jaringan nirkabel
+Merancang, dan melakukan survey lapangan
+Membuat antenna
+Menginstalasi jaringan nirkabel
+Mengkonfigurasi peralatan
+Mengoperasikan jaringan nirkabel
+Administrator server
+Mengatur server
+Mengatur band width
+File sharing
+Memantau server
+Mengatur lalu lintas jaringan
+Integrator komputer
+Merakit komputer
+Memperbaiki komputer
+Menginstalasi sistem operasi berbasis graphical user interface (GUI), dan text-based user interface (TUI)
+Integrator VOIP
+Indentifikasi kebutuhan
+Merancang jaringan VOIP
+Instalasi softswitch
+Administrator Linux
+Melakukan instalasi sistem operasi Linux
+Melakukan perawatan sistem operasi Linux
+Melakukan virtualisasi
+Integrator, dan administrator jaringan
+Merancang bangun, dan menganalisis Wide Area Network
+Memasang jaringan lokal
+Melakukan instalasi perangkat jaringan area luas (Wide Area Network)
+Menginstalasi sistem operasi jaringan
+Menganalisis, dan memperbaiki kerusakan, kesalahan, atau kondisi tidak bekerjanya koneksi di sistem jaringan
+Merancang basis data web untuk content server
+Instalasi web server
+Instalasi basis data server
+Instalasi server jaringan
+Instalasi sistem manajemen konten
+Instalasi, dan integrasi perangkat lunak kolaborasi
+Administrator web
+Konfigurasi web
+Perawatan web
+Memantau jaringan
+Mengatur lalu lintas jaringan
+Mendiagnosis masalah perangkat yang tersambung jaringan area luas (Wide Area Network)
+Melakukan perbaikan, dan/atau mengatur ulang koneksi jaringan area luas (Wide Area Network)
+Memantau keamanan jaringan
+Melakukan perbaikan, dan/atau mengatur ulang koneksi jaringan

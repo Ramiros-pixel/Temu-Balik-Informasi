@@ -1,0 +1,1 @@
+Validasi input adalah pemeriksaan otomatis terhadap data yang dimasukkan pengguna agar sesuai format yang diharapkan. Validasi yang membantu secara real-time mencegah kesalahan sebelum formulir dikirim. Tim produk biasanya mempertimbangkan Validasi Input sejak tahap awal perancangan agar tidak perlu banyak revisi di kemudian hari.

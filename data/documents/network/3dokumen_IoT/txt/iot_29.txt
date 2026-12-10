@@ -1,0 +1,1 @@
+Di bidang kesehatan, IoT memungkinkan pemantauan pasien jarak jauh. Alat ukur tekanan darah, glukosa, dan detak jantung mengirim data ke dokter secara berkala, sehingga pasien kronis tidak harus sering datang ke rumah sakit. Jika terdeteksi nilai berbahaya, sistem dapat mengirim peringatan kepada tenaga medis dan keluarga.

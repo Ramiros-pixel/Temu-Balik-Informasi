@@ -1,0 +1,3 @@
+Pemrosesan Bahasa Alami (NLP)
+
+Natural Language Processing (NLP) atau pemrosesan bahasa alami adalah bidang kecerdasan buatan yang menjembatani komunikasi antara bahasa manusia dan pemahaman komputer. Dengan memanfaatkan teknik linguistik komputasional dan pembelajaran mendalam, sistem NLP dapat menerjemahkan bahasa, meringkas dokumen panjang, hingga menganalisis sentimen di media sosial. Perkembangan NLP memungkinkan manusia berinteraksi dengan perangkat digital secara lebih natural melalui teks maupun percakapan.

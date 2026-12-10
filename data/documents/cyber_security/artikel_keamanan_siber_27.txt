@@ -1,0 +1,1 @@
+Seiring meningkatnya kompleksitas serangan siber global, Forensik Digital berperan penting dalam memperkuat pertahanan berlapis pada sistem perusahaan. Melalui pemantauan berkelanjutan dan penerapan kebijakan keamanan yang ketat, tim keamanan dapat mengisolasi potensi eksploitasi sebelum penyerang melakukan pergerakan lateral di dalam jaringan.

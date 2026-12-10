@@ -1,0 +1,1 @@
+Survei kepuasan adalah kuesioner yang mengukur penilaian pengguna terhadap sebuah produk, misalnya melalui skor System Usability Scale. Angka hasil survei memudahkan tim membandingkan peningkatan kualitas dari satu versi ke versi berikutnya. Evaluasi berkala terhadap Survei Kepuasan membantu tim menyesuaikan desain dengan perubahan kebiasaan pengguna.

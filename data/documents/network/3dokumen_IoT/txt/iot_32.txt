@@ -1,0 +1,1 @@
+Toko ritel memanfaatkan IoT untuk mengelola stok dan memahami perilaku pelanggan. Rak pintar dengan sensor berat atau tag RFID memberi tahu kapan barang hampir habis, sedangkan sensor kehadiran menunjukkan area toko yang paling ramai. Informasi ini membantu pengelola menata produk dan menghindari kekosongan stok.

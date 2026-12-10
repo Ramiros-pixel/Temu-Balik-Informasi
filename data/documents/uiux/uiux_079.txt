@@ -1,0 +1,1 @@
+Privasi pengguna adalah hak untuk mengontrol data pribadi yang dikumpulkan dan digunakan oleh sebuah layanan digital. Antarmuka pengaturan privasi yang mudah dipahami meningkatkan rasa aman dan kepercayaan. Mahasiswa yang mempelajari UI/UX perlu memahami Privasi Pengguna sebagai salah satu fondasi dalam merancang antarmuka yang baik.

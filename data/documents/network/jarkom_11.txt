@@ -1,0 +1,130 @@
+MikroTik
+
+MikroTik adalah perusahaan kecil berkantor pusat di Latvia, yang dibentuk oleh Johnson Trully dan Armin Riekstins.
+
+
+== Sejarah Mikrotik ==
+Pada tahun 1996 Johnson dan Armin memulai dengan sistem Linux dan MS DOS yang dikombinasikan dengan teknologi Wireless LAN (W-LAN) Aeronet berkecepatan 2Mbps di Moldova. Barulah kemudian melayani lima pelanggannya di Latvia, karena ambisi mereka adalah membuat satu peranti lunak router yang handal dan disebarkan ke seluruh dunia. Prinsip dasar MikroTik bukan membuat Wireless ISP (WISP), tetapi membuat program router yang handal dan dapat dijalankan di seluruh dunia. Hingga kini, MikroTik telah melayani sekitar empat ratusan pelanggannya.
+Linux yang mereka gunakan pertama kali adalah Kernel 2.2 yang dikembangkan secara bersama-sama dengan bantuan 5 - 15 orang staf R&D Mikrotik yang sekarang menguasai dunia routing di negara-negara berkembang. Selain staf di lingkungan Mikrotik, menurut Arnis, mereka merekrut juga tenaga-tenaga lepas dan pihak ketiga yang dengan intensif mengembangkan Mikrotik secara maraton.
+
+
+== Jenis-Jenis Mikrotik ==
+
+Berikut ini jenis-jenis dari MikroTik:
+
+
+=== Mikrotik RouterOS™ ===
+MikroTik RouterOS™ merupakan sistem operasi yang diperuntukkan sebagai network router. MikroTik routerOS sendiri adalah sistem operasi dan perangkat lunak yang dapat digunakan untuk menjadikan komputer biasa menjadi router network yang handal, mencakup berbagai fitur yang dibuat untuk ip network dan jaringan wireless. Fitur-fitur tersebut di antaranya: Firewall & Nat, Routing, Hotspot, Point to Point Tunneling Protocol, DNS server, DHCP server, Hotspot, dan masih banyak lagi fitur lainnya. MikroTik routerOS merupakan sistem operasi Linux base yang diperuntukkan sebagai network router. Didesain untuk memberikan kemudahan bagi penggunanya. Administrasinya bisa dilakukan melalui Windows Application (WinBox). Selain itu instalasi dapat dilakukan pada Standard komputer PC (Personal Computer). PC yang akan dijadikan router mikrotik pun tidak memerlukan resource yang cukup besar untuk penggunaan standard, misalnya hanya sebagai gateway. Untuk keperluan beban yang besar (network yang kompleks, routing yang rumit) disarankan untuk mempertimbangkan pemilihan sumber daya PC yang memadai.
+Ini adalah versi MikroTik dalam bentuk perangkat lunak yang dapat dipasang pada komputer rumahan (PC) melalui CD. File image MikroTik RouterOS bisa diunduh dari website resmi MikroTik, www.mikrotik.com. Namun, file image ini merupakan versi trial MikroTik yang hanya dapat digunakan dalam waktu 24 jam saja. Untuk dapat menggunakannya secara full time, anda harus membeli lisensi key dengan catatan satu lisensi hanya untuk satu harddisk.
+
+
+== Fitur - Fitur Mikrotik ==
+Berikut fitur dari MikroTik
+Penanganan Protokol TCP/IP:
+
+Firewall dan NAT
+Routing - Static routing
+Data Rate Management
+Hotspot
+Point-to-Point tunneling protocols
+Simple tunnels
+IPsec
+Web proxy
+Caching DNS client
+DHCP
+Universal Client
+VRRP
+UPnP
+NTP
+Monitoring/Accounting
+SNMP
+M3P
+MNDP
+Tools
+Aneka Ragam
+Tunnel
+Layer 2 konektivitas
+
+Wireless
+Bridge
+Virtual LAN
+Synchronous
+Asynchronous
+ISDN
+SDSL
+Dot1x
+Qos
+
+
+== Level RouterOS dan Kemampuannya ==
+Mikrotik RouterOS hadir dalam berbagai level. Tiap level memiliki kemampuannya masing-masing, mulai dari level 3, hingga level 6. Secara singkat, level 3 digunakan untuk router berinterface ethernet, level 4 untuk wireless client atau serial interface, level 5 untuk wireless AP, dan level 6 tidak mempunyai limitasi apapun. Untuk aplikasi hotspot, bisa digunakan level 4 (200 pengguna), level 5 (500 pengguna) dan level 6 (tidak terbatas).
+
+
+== Manual Dokumentasi ==
+MikroTik RouterOS menyediakan referensi manual untuk dokumentasinya di antara dokumentasi tersebut yaitu Remote Administration, IP Addressing and Routing, Interfaces, Virtual Private Networking, Authentication, Authorization, Accounting and Monitoring, Firewall and Quality of Service, Plug-and-Play Network Access, System Information and Utilities, Diagnostics Tools, High Availability.
+
+
+== Mikrotik Academy ==
+Dengan mempertimbangkan banyaknya permintaan Mikrotik bersertifikat, Mikrotik menawarkan kepada lembaga pendidikan sebuah program yakni MikroTik Academy. Mereka dapat memanfaatkan mikrotik sebagai sarana belajar mengajar.
+
+Jenis lembaga dapat menjadi Mikrotik Academy
+• universitas
+• sekolah teknik
+• perguruan tinggi
+• sekolah kejuruan
+• lembaga lain yang memberi gelar akademis di  berbagai mata pelajaran
+
+persyaratan
+• Motivasi dan sumber daya
+• Ruangan dan semua peralatan yang dibutuhkan untuk laboratorium
+• Akses internet yang cepat
+• MikroTik Academy Trainer
+• materi pelatihan yang telah disetujui
+
+Manfaat bagi Siswa
+Kesempatan untuk memperoleh pengetahuan dasar dalam RouterOS dan MTCNA sertifikat selama studi akademik
+
+Manfaat bagi Institusi Pendidikan
+Kesempatan untuk menarik lebih banyak siswa dengan menawarkan sertifikasi MikroTik
+
+Bagaimana menjadi Mikrotik Academy
+Hubungi MikroTik Koordinator terdekat di tempat anda atau mengirim email ke training@mikrotik.com
+Tawaran dari Mikrotik bagi institusi :
+• Mikrotik Outline Materi
+• Uji sertifikasi
+• Peralatan ( router RouterBOARD )
+• Dukungan dan informasi
+
+Persyaratan untuk Academy Trainer
+• Dosen/Instruktur di lembaga pendidikan
+• sertifikat MTCNA (skor minimal 75 % )
+• Sertifikat Level Advance/Engineer ( MTCRE, MTCTCE, MTCUME, MTCWE ) (skor minimal
+
+75 % )
+
+
+== Winbox ==
+winbox adalah aplikasi/perangkat kecil yang dibuat oleh mikrotik untuk mengelola Mikrotik RouterOSTM . Aplikasi ini berjalan hanya di biner WIN32 sehingga untuk Sistem Linux/MacOS HARUS Menggunakan Aplikasi Wine.
+
+Dari Winbox v3.14, fitur keamanan berikut digunakan:
+
+Winbox.exe ditandatangani dengan sertifikat Extended Validation, yang dikeluarkan oleh SIA Mikrotīkls (MikroTik).
+WinBox menggunakan ECSRP untuk pertukaran kunci dan otentikasi (memerlukan versi winbox baru).
+Kedua belah pihak memverifikasi bahwa pihak lain mengetahui kata sandi (tidak ada serangan orang di tengah yang mungkin terjadi).
+Winbox dalam mode RoMON mengharuskan agen adalah versi terbaru untuk dapat terhubung ke router versi terbaru.
+Winbox menggunakan AES128-CBC-SHA sebagai algoritma enkripsi (memerlukan winbox versi 3.14 atau lebih tinggi
+
+
+== Sertifikasi Mikrotik ==
+MikroTik menyediakan beberapa tingkatan sertifikasi yang dirancang untuk menguji kompetensi pada berbagai aspek teknologi jaringan. Berikut adalah daftar sertifikasi yang ditawarkan:
+
+MTCNA - MikroTik Certified Network Associate
+MTCRE - MikroTik Certified Routing Engineer
+MTCWE - MikroTik Certified Wireless Engineer
+MTCTCE - MikroTik Certified Traffic Control Engineer
+MTCUME - MikroTik Certified User Management Engineer
+MTCINE - MikroTik Certified Inter-Networking Engineer
+MTCIPv6E - MikroTik Certified IPv6 Engineer
+MTCSE - MikroTik Certified Security Engineer
+MTCSWE - MikroTik Certified Switching Engineer
+MTCEWE - MikroTik Certified Enterprise Wireless Engineer

@@ -1,0 +1,77 @@
+Blogger (layanan)
+
+Blogger adalah layanan penerbitan blog yang menerima blog multi-pengguna dengan entri bertanda waktu. Ini dikembangkan oleh Pyra Labs, yang dibeli oleh Google pada tahun 2003. Blog-blog tersebut diselenggarakan oleh Google dan umumnya diakses dari subdomain "blogspot.com". Blog juga dapat disajikan dari domain khusus yang dimiliki oleh pengguna (seperti www.example.com) dengan menggunakan fasilitas DNS untuk mengarahkan domain ke server Google. Seorang pengguna dapat memiliki hingga 100 blog per akun.
+Hingga 1 Mei 2010, Blogger juga memungkinkan pengguna untuk memublikasikan blog ke server hosting web mereka sendiri, melalui FTP. Semua blog semacam itu harus diubah untuk menggunakan subdomain blogspot.com, atau mengarahkan domain mereka sendiri ke server Google melalui DNS.
+
+
+== Sejarah ==
+Pada 23 Agustus 1999, Blogger diluncurkan oleh Pyra Labs. Sebagai salah satu perangkat publikasi blog pertama di dunia, Blogger berperan dalam mempopulerkan format blog di dunia. Pada Februari 2003, Pyra Labs diakuisisi oleh Google, membuat sejumlah fitur premium Blogger yang sebelumnya dikomersialkan Pyra Labs menjadi layanan yang sepenuhnya gratis. Pada Oktober 2004, salah satu pendiri Pyra Labs, Evan Williams, mengundurkan diri dari Google.
+Pada 9 Mei 2004, Blogger memperkenalkan desain ulang besar, menambahkan fitur seperti templat yang sesuai standar web, halaman arsip individual untuk posting, komentar, dan posting melalui email. Pada 14 Agustus 2006, Blogger meluncurkan versi terbarunya dalam versi beta, dengan nama sandi "Invader", di samping rilis emas. Ini memigrasikan pengguna ke server Google dan memiliki beberapa fitur baru, termasuk bahasa antarmuka dalam bahasa Prancis, Italia, Jerman, dan Spanyol. Pada Desember 2006, Blogger versi baru ini dikeluarkan dari versi beta. Pada Mei 2007, Blogger telah sepenuhnya pindah ke server yang dioperasikan Google. Blogger menduduki peringkat 16 dalam daftar 50 domain teratas dalam hal jumlah pengunjung unik pada tahun 2007.
+Pada 24 Februari 2015, Blogger mengumumkan bahwa pada akhir Maret tidak akan lagi mengizinkan para penggunanya memposting konten yang eksplisit secara seksual, kecuali jika ketelanjangan menawarkan "manfaat publik yang besar," misalnya dalam konteks artistik, pendidikan, dokumenter, atau ilmiah." Pada 28 Februari 2015, yang merupakan reaksi keras dari blogger jangka panjang, Blogger membalikkan keputusannya untuk melarang konten seksual, kembali ke kebijakan sebelumnya yang memungkinkan gambar dan video eksplisit jika blog ditandai sebagai" dewasa ".
+
+
+=== Desain ulang ===
+Sebagai bagian dari desain ulang Blogger pada tahun 2006, semua blog yang ada di Blogger dimigrasikan ke server Google. Blogger mengklaim bahwa dengan migrasi tersebut, layanan mereka lebih stabil karena kualitas server yang dimiliki Google lebih baik dari sebelumnya.
+Seiring dengan migrasi layanan Blogger ke server Google ini, beberapa fitur baru diperkenalkan, meliputi manajemen label, antarmuka penataan layout template dengan cara geser-dan-letakkan (drag-and-drop), izin pembacaan blog (untuk membuat blog-blog pribadi) dan opsi web feed yang baru. Lebih lanjut, kini setiap blog diperbaharui secara dinamis, berbeda dengan sebelumnya di mana setiap posting atau komentar baru diperlakukan dengan menulis ulang file HTML.
+Pada September 2009, Google memperkenalkan fitur baru sebagai bagian dari perayaan ulang tahunnya yang kesepuluh. Fitur tersebut meliputi tampilan baru untuk menulis post, penyempurnaan penanganan gambar, dan implementasi berbasis Google Docs lainnya, seperti:
+
+Menambahkan lokasi ke pos melalui penandaan geografis.
+Memberi cap waktu pada publikasi, bukan pada kreasi asli.
+Mengubah ukuran vertikal dari editor posting. Ukurannya disimpan dalam preferensi per-pengguna, per-blog.
+Tautan pengeditan dalam mode penulisan.
+Dukungan dan kesetiaan Safari 3 penuh pada Windows dan macOS.
+Dialog Pratinjau Baru yang menampilkan tulisan dalam lebar dan ukuran font yang mendekati apa yang terlihat dalam tampilan yang dipublikasikan.
+Gambar placeholder untuk tag sehingga embed dapat dipindahkan dalam mode penulisan.
+Toolbar baru dengan estetika Google, waktu pemuatan yang lebih cepat, dan tombol "undo" dan "redo", juga menambahkan tombol justifikasi penuh, tombol mogok, dan palet warna yang diperluas.
+Pada 2010, Blogger memperkenalkan templat baru dan mendesain ulang situs webnya. Editor posting baru dikritik karena kurang dapat diandalkan daripada pendahulunya.
+
+
+=== Bahasa yang tersedia ===
+Pada akhir 2016, Blogger tersedia dalam 60 bahasa ini : Afrika, Amharik, Arab, Basque, Bengali, Bulgaria, Catalan, Cina (Hong Kong), Cina (Sederhana), Cina (Tradisional), Kroasia, Ceko , Denmark, Belanda, Inggris (Inggris), Inggris (Amerika Serikat), Estonia, Filipina, Finlandia, Prancis, Galicia, Jerman, Yunani, Gujarati, Ibrani, Hindi, Hungaria, Islandia, Indonesia, Italia, Jepang, Kannada, Korea , Latvia, Lituania, Melayu, Malayalam, Marathi, Norwegia, Persia, Polandia, Portugis (Brasil), Portugis (Portugal), Rumania, Rusia, Serbia, Slowakia, Slovenia, Spanyol (Amerika Latin), Spanyol (Spanyol), Swahili, Swedia, Tamil, Telugu, Thailand, Turki, Ukraina, Urdu, Vietnam, dan Zulu.
+
+
+=== Alamat Blogger khusus negara ===
+Pada bulan Februari 2013, Blogger mulai mengintegrasikan blog pengguna dengan beberapa URL khusus negara. Misalnya, "exampleuserblogname.blogspot.com" akan secara otomatis dialihkan ke "exampleuserblogname.blogspot.ca" di Kanada, "exampleuserblogname.blogspot.co.uk" di Inggris. Blogger menjelaskan bahwa dengan melakukan ini mereka dapat mengelola konten blog secara lebih lokal sehingga jika ada materi yang tidak pantas yang melanggar undang-undang negara tertentu mereka dapat menghapus dan memblokir akses ke blog itu untuk negara itu melalui ccTLD yang ditugaskan sambil mempertahankan akses melalui alamat ccTLD lainnya dan URL Blogspot.com default. Jika sebuah blog yang menggunakan URL khusus negara telah dihapus, secara teknis masih mungkin untuk mengakses blog melalui penggantian No Country Redirect Google dengan memasukkan URL menggunakan alamat Blogspot.com biasa dan menambahkan / ncr setelah .com. Pada bulan Mei 2018, Blogger berhenti mengalihkan ke ccTLD dan URL khusus negara kini akan dialihkan ke alamat Blogspot.com default.
+
+
+== Alat ==
+Toolbar Google memiliki fitur “BlogThis!” yang mengizinkan toolbar pengguna dengan akun Blogger untuk memposting tautan langsung ke blog mereka.
+Google AdSense sebagai sebuah cara bagi pemilik blog untuk mendapatkan penghasilan dari blog mereka.
+Google Adwords sebagai sebuah cara untuk mempromosikan blog baru.
+blog multi-pengarang, yang memungkinkan pengguna membuat sebuah blog untuk kelompok (group blog).
+fitur pengubahan template, yang mengizinkan pengguna mengubah desain templat blog sesuai keinginan mereka. Bagi pengguna yang memiliki kemampuan pemrograman atau pemahaman kode CSS, fitur ini sangat berguna karena memungkinkan mereka merancang desain blog miliknya sendiri, antara lain dengan menambahkan sejumlah menu, dan kolom.
+Blogger dapat dihubungkan langsung dengan google+ yang dapat mentag teman dan berbagi langsung dengan mereka.
+
+
+== Desain yang tersedia ==
+Blogger memungkinkan penggunanya untuk memilih dari berbagai templat dan kemudian menyesuaikannya. Pengguna juga dapat memilih untuk membuat templat mereka sendiri menggunakan CSS. Templat desain baru, yang dikenal sebagai "Dynamic View", diperkenalkan pada 31 Agustus 2011. dengan Tampilan Dinamis diperkenalkan pada 27 September 2011. Itu dibuat dengan AJAX, HTML5, dan CSS3. Waktu untuk memuat adalah 40 persen lebih pendek daripada templat tradisional, dan memungkinkan pengguna untuk menyajikan blog dalam tujuh cara berbeda: klasik, flipcard, majalah, mosaik, bilah sisi, foto, dan jangka waktu. Pembaca masih memiliki opsi untuk memilih tampilan yang lebih disukai ketika pemilik blog telah menetapkan tampilan default. Beberapa widget (mis., Label, Profil, Daftar Tautan, Tautan Langganan, Pengikut, dan Arsip Blog, dll.) Tersedia untuk Tampilan Dinamis; template lain dipilih oleh blogger.
+Pada bulan April 2013, Blogger memperbarui editor template HTML-nya yang memiliki beberapa perbaikan untuk memudahkan pengguna mengedit kode sumber blog. Editor diperbarui dengan highlight sintaksis, garis angka dan tombol jump-to-widget untuk kemudahan mengedit kode.
+
+
+== Batasan ==
+Blogger memiliki batasan berikut pada penyimpanan konten dan bandwidth, per akun pengguna:
+
+Deskripsi blog - maks 500 karakter; Hyper Text Markup Language tidak didukung
+Jumlah blog - 100 blog per akun
+Jumlah label - 5.000 label unik per blog (meningkat dari yang asli 2.000), 20 label unik per posting (dengan maksimal 200 karakter)
+Jumlah gambar - Biasanya, total penyimpanan hingga 1 GB, dibagi dengan Web Picasa . Jika Anda meningkatkan ke Google+, foto Anda akan disimpan di Google Photo, tempat Anda memiliki ruang penyimpanan 15 GB yang dibagikan dengan Gmail dan Drive. Namun, jika seseorang telah mendaftar untuk akun Google+, gambar yang kurang dari 16 megapiksel (4920 × 3264) tidak akan dihitung hingga batas penyimpanan ini. Untuk pengguna yang tidak mendaftar ke Google+, 800 × 800 piksel dan gambar di bawah tidak akan termasuk dalam ruang penyimpanan ini.
+Ukuran halaman - Halaman individual (halaman utama blog atau halaman arsip) dibatasi hingga 1 MB.
+Jumlah halaman - Tidak ada batasan jumlah halaman yang dapat Anda miliki di satu blog
+Anggota tim (mereka yang dapat menulis ke blog) - 100 undangan per blog
+Favicon - Gambar persegi apa saja kurang dari 100 KB
+Penangguhan akun: jika situs melanggar persyaratan layanan apa pun, situs dapat ditangguhkan oleh Blogger tanpa pemberitahuan. Pelanggaran berulang dapat menyebabkan penangguhan akun Google.
+Pada 18 Februari 2010, Blogger memperkenalkan "auto-pagination", yang membatasi jumlah posting yang dapat ditampilkan pada setiap halaman, sering kali menyebabkan jumlah posting pada halaman utama lebih kecil dari yang ditentukan oleh pengguna. dan mengarah ke respons yang bermusuhan dari beberapa pengguna.
+Blog pribadi terbatas hanya untuk 100 anggota.
+
+
+== Dukungan ==
+Saluran dukungan resmi adalah Forum Produk Blogger. Forum diskusi online ini, disampaikan menggunakan Google Groups, melayani pengguna Blogger dengan berbagai pengalaman, dan menerima beberapa pemantauan dari staf Google. "Kontributor utama" adalah anggota komunitas yang dicalonkan oleh staf Google yang menikmati hak istimewa tambahan termasuk mengelola diskusi dan akses langsung ke staf Google. Kemungkinan ada kontributor teratas atau orang berpengetahuan lain yang membaca forum hampir setiap saat.
+Sejumlah orang, termasuk beberapa kontributor teratas, menjalankan blog pribadi di mana mereka menawarkan saran dan memposting informasi tentang masalah umum.
+Forum Aplikasi Web StackExchange memiliki tag untuk "blogger", yang digunakan untuk pertanyaan tentang berbagai platform blogging, termasuk Blogger.
+ciri ciri 
+
+Konten memiliki data yang valid.
+Fokus pada informasi.
+Menggunakan gaya bahasa yang mudah dipahami.
+Konten original hasil menulis manual.
+Desain situs tidak membingungkan pengguna.

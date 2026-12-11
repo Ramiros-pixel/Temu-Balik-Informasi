@@ -1,0 +1,3 @@
+Penerjemahan Mesin Neural
+
+Penerjemahan mesin neural menggunakan jaringan saraf tiruan untuk menerjemahkan kalimat secara utuh dengan mempertimbangkan konteks makna, bukan sekadar kata demi kata. Kemajuan ini secara drastis meningkatkan kefasihan dan kealamian hasil terjemahan antar berbagai bahasa dunia, termasuk bahasa daerah yang mulai didigitalisasi. Berkat teknologi ini, hambatan bahasa dalam kolaborasi riset, perdagangan internasional, dan pariwisata semakin terkikis.

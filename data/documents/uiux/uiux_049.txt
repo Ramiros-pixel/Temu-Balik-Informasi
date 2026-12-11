@@ -1,0 +1,1 @@
+Breadcrumb adalah jejak navigasi yang memperlihatkan posisi pengguna dalam hierarki situs, misalnya Beranda, Kategori, lalu Produk. Jejak ini memudahkan pengguna kembali ke tingkat sebelumnya dengan sekali klik. Dalam praktiknya, Breadcrumb perlu diuji bersama pengguna nyata agar hasilnya sesuai dengan kebutuhan mereka.

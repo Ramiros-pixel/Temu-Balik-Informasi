@@ -1,0 +1,1 @@
+Rantai dingin atau cold chain memastikan produk seperti makanan beku, obat, dan vaksin selalu tersimpan pada suhu yang sesuai. Sensor IoT di dalam kontainer dan gudang berpendingin mencatat suhu secara terus-menerus dan memberi peringatan jika suhu menyimpang. Catatan ini juga berguna sebagai bukti mutu produk saat diperiksa.

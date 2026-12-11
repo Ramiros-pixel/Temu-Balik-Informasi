@@ -1,0 +1,1 @@
+Sistem irigasi otomatis berbasis IoT menghubungkan sensor kelembapan tanah dengan pompa atau katup air. Ketika kadar air di bawah ambang batas, pompa menyala otomatis dan berhenti saat tanah cukup basah. Petani juga dapat memantau dan mengatur penyiraman dari ponsel, bahkan ketika sedang berada jauh dari kebun.

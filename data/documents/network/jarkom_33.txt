@@ -1,0 +1,88 @@
+Alamat Kontrol Akses Media
+
+Alamat MAC (bahasa Inggris: Media Access Control address) adalah pengenal unik yang digunakan pada lapisan taut data dalam model OSI untuk mengidentifikasi perangkat jaringan. Dalam jaringan berbasis Ethernet, alamat MAC umumnya memiliki panjang 48 bit (6 bita) dan digunakan untuk membedakan satu perangkat dari perangkat lainnya dalam segmen jaringan yang sama.
+Alamat MAC biasanya ditampilkan dalam bentuk enam kelompok angka heksadesimal yang masing-masing terdiri atas dua digit, misalnya 00:1A:2B:3C:4D:5E. Penulisan alamat dapat menggunakan tanda titik dua (:), tanda hubung (-), atau tanpa pemisah, tergantung pada sistem yang digunakan.
+Alamat MAC juga dikenal dengan sebutan alamat Ethernet, alamat fisik, atau alamat perangkat keras. Alamat ini umumnya disimpan pada perangkat keras antarmuka jaringan, seperti kartu antarmuka jaringan (NIC), melalui firmware atau memori hanya baca (ROM). Meskipun demikian, banyak sistem operasi dan perangkat jaringan modern memungkinkan alamat MAC diubah secara perangkat lunak melalui teknik yang dikenal sebagai MAC spoofing.
+Struktur alamat MAC biasanya terdiri atas dua bagian. Bagian pertama merupakan Organizationally Unique Identifier (OUI) yang diberikan oleh Institute of Electrical and Electronics Engineers (IEEE) kepada produsen perangkat. Bagian kedua merupakan nomor identifikasi yang ditetapkan oleh produsen untuk membedakan setiap perangkat yang diproduksi.
+IEEE mengelola ruang alamat MAC melalui standar EUI-48 (Extended Unique Identifier 48-bit), yang menggantikan istilah lama MAC-48. Selain itu, IEEE juga mendefinisikan format EUI-64 yang digunakan pada beberapa teknologi jaringan dan sistem pengalamatan lainnya.
+Perangkat jaringan yang memiliki lebih dari satu antarmuka jaringan, seperti perute dan pengalih multilapis, harus memiliki alamat MAC yang berbeda untuk setiap antarmuka yang aktif dalam jaringan yang sama. Namun, alamat MAC yang sama dapat digunakan pada antarmuka yang berada di jaringan yang berbeda selama tidak menimbulkan konflik pada segmen jaringan yang sama.
+
+
+== Cara kerja ==
+Alamat MAC mengizinkan perangkat-perangkat dalam jaringan agar dapat berkomunikasi antara satu dengan yang lainnya. Sebagai contoh, dalam sebuah jaringan berbasis teknologi Eternet, setiap header dalam frame Ethernet mengandung informasi mengenai alamat MAC dari komputer sumber (source) dan alamat MAC dari komputer tujuan. Beberapa perangkat, seperti halnya jembatan dan pengalih Layer-2 akan melihat pada informasi alamat MAC dari komputer sumber dari setiap frame yang ia terima dan menggunakan informasi alamat MAC ini untuk membuat "tabel perutean" internal secara dinamis. Perangkat-perangkat tersebut pun kemudian menggunakan tabel yang baru dibuat itu untuk meneruskan frame yang ia terima ke sebuah porta atau segmen jaringan tertentu di mana komputer atau node yang memiliki alamat MAC tujuan berada.
+
+
+== Pengalamatan ==
+Dalam sebuah komputer, alamat MAC ditetapkan ke sebuah kartu jaringan (network interface card/NIC) yang digunakan untuk menghubungkan komputer yang bersangkutan ke jaringan. Alamat MAC umumnya tidak dapat diubah karena telah dimasukkan ke dalam ROM. Beberapa kartu jaringan menyediakan utilitas yang mengizinkan pengguna untuk mengubah alamat MAC, meski hal ini kurang disarankan. Jika dalam sebuah jaringan terdapat dua kartu jaringan yang memiliki alamat MAC yang sama, maka akan terjadi konflik alamat dan komputer pun tidak dapat saling berkomunikasi antara satu dengan lainnya. Beberapa kartu jaringan, seperti halnya kartu Token Ring mengharuskan pengguna untuk mengatur alamat MAC (tidak dimasukkan ke dalam ROM), sebelum dapat digunakan.
+Alamat MAC memang harus unik, dan untuk itulah, Institute of Electrical and Electronics Engineers (IEEE) mengalokasikan blok-blok dalam alamat MAC. 24 bit pertama dari alamat MAC merepresentasikan siapa pembuat kartu tersebut, dan 24 bit sisanya merepresentasikan nomor kartu tersebut. Setiap kelompok 24 bit tersebut dapat direpresentasikan dengan menggunakan enam digit bilangan heksadesimal, sehingga menjadikan total 12 digit bilangan heksadesimal yang merepresentasikan keseluruhan alamat MAC. Berikut merupakan tabel beberapa pembuat kartu jaringan populer dan nomor identifikasi dalam alamat MAC.
+
+Agar antara komputer dapat saling berkomunikasi satu dengan lainnya, frame-frame jaringan harus diberi alamat dengan menggunakan alamat Layer-2 atau alamat MAC. Akan tetapi, untuk menyederhanakan komunikasi jaringan, digunakanlah alamat Layer-3 yang merupakan alamat IP yang digunakan oleh jaringan TCP/IP. Protokol dalam TCP/IP yang disebut sebagai Address Resolution Protocol (ARP) dapat menerjemahkan alamat Layer-3 menjadi alamat Layer-2, sehingga komputer pun dapat saling berkomunikasi.
+
+
+== Penerapan ==
+Teknologi jaringan berikut menggunakan format pengidentifikasi EUI-48:
+
+Jaringan IEEE 802.
+Ethernet
+Jaringan nirkabel 802.11 (Wi-Fi)
+Bluetooth
+Gelang kepingan IEEE 802.5
+Fiber Distributed Data Interface (FDDI)
+Asynchronous Transfer Mode (ATM), beralih koneksi virtual saja, sebagai bagian dari alamat NSAP
+Fibre Channel dan Serial Attached SCSI (sebagai bagian dari sebuah World Wide Name)
+Standar ITU-T G.hn, yang menyediakan cara untuk membuat sebuah jaringan area lokal (hingga 1 gigabit/s) menggunakan kabel rumahan (jaringan daya, jaringan telepon dan kabel coaxial). Lapisan Application Protocol Convergence (APC) G.hn menerima menerima frame Ethernet yang menggunakan format EUI-48 dan mengikatnya ke dalam Medium Access Control Service Data Units (MSDUs) G.hn.
+Setiap perangkat yang terhubung ke sebuah jaringan IEEE 802 (seperti sebagai Ethernet dan Wi-Fi) mempunyai sebuah alamat EUI-48. Perangkat konsumen jaringan umum seperti PC, telepon pintar dan komputer tablet menggunakan alamat EUI-48.
+Pengidentifikasi EUI-64 digunakan di:
+
+IEEE 1394 (FireWire)
+InfiniBand
+IPv6 (EUI-64 dimodifikasi sebagai 64 bit paling tidak signifikan dari alamat jaringan unicast atau alamat tautan-lokal ketika konfigurasi otomatis alamat tanpa pusat digunakan.) IPv6 menggunakan sebuah EUI-64 dimodifikasi, memperlakukan MAC-48 sebagai EUI-48 sebagai gantinya (karena dipilih dari kumpulan alamat yang sama) dan membalikkan bit lokalnya. Ini menghasilkan perluasan alamat MAC (seperti sebagai alamat MAC IEEE 802) untuk memodifikasi EUI-64 hanya menggunakan FF-FE (dan tidak pernah FF-FF) dan dengan bit lokal terbalik.
+jaringan area pribadi nirkabel ZigBee / 802.15.4 / 6LoWPAN.
+IEEE 11073-20601 (Perangkat medis yang sesuai dengan IEEE 11073-20601)
+
+
+== Menampilkan alamat MAC ==
+Beberapa utilitas jaringan dapat menampilkan alamat MAC, yakni sebagai berikut:
+
+IPCONFIG (dalam Windows NT, Windows 2000, Windows XP dan Windows Server 2003).
+WINIPCFG (dalam Windows 95, Windows 98, dan Windows Millennium Edition).
+/sbin/ifconfig (dalam keluarga sistem operasi UNIX)
+
+
+== Contoh ==
+Berikut ini adalah contoh hasil dari perintah ipconfig dalam Windows XP Professional:
+
+C:\>ipconfig /all
+
+Windows IP Configuration
+  Host Name . . . . . . . . . . . .: karma
+  Primary Dns Suffix  . . . . . . .:
+  Node Type . . . . . . . . . . . .: Unknown
+  IP Routing Enabled. . . . . . . .: No
+  WINS Proxy Enabled. . . . . . . .: No   
+Ethernet adapter loopback:
+  Connection-specific DNS Suffix  .:
+  Description . . . . . . . . . . .: Microsoft Loopback Adapter
+  Physical Address. . . . . . . . .: 02-00-4C-4F-4F-50
+  DHCP Enabled. . . . . . . . . . .: No
+  IP Address. . . . . . . . . . . .: 192.168.0.1
+  Subnet Mask . . . . . . . . . . .: 255.255.255.0
+  Default Gateway . . . . . . . . .: 192.168.0.7
+
+Berikut ini adalah contoh hasil dari perintah ifconfig di Linux
+
+$ ifconfig eth0
+
+eth0      Link encap:Ethernet  HWaddr 00:13:d3:f1:37:8e  
+          inet addr:192.168.0.254  Bcast:192.168.0.255  Mask:255.255.255.0
+          BROADCAST MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0ki B)  TX bytes:0 (0.0 B)
+          Interrupt:27 Base address:0xa000
+
+Alamat MAC adalah angka di samping parameter HWaddr.
+
+
+== Catatan ==

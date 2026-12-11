@@ -1,0 +1,3 @@
+Hubungan Erat Big Data dan AI
+
+Big Data dan kecerdasan buatan merupakan dua teknologi yang saling melengkapi ibarat bahan bakar dan mesin penggeraknya. Kumpulan data raksasa yang bervariasi dan mengalir cepat menyediakan bahan pembelajaran yang kaya bagi algoritma AI untuk mengenali pola secara akurat. Sebaliknya, tanpa kecerdasan buatan, pengolahan Big Data secara manual akan mustahil dilakukan untuk mengekstrak wawasan strategis yang bernilai bisnis.

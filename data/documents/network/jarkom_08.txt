@@ -1,0 +1,292 @@
+Wi-Fi
+
+Wi-Fi (, juga ditulis Wifi atau WiFi) adalah sebuah teknologi yang memanfaatkan peralatan elektronik untuk bertukar data secara nirkabel (menggunakan gelombang radio) melalui sebuah jaringan komputer, termasuk koneksi Internet berkecepatan tinggi. Wi-Fi Alliance mendefinisikan Wi-Fi sebagai "produk jaringan area lokal nirkabel (WLAN) apa pun yang didasarkan pada standar Institute of Electrical and Electronics Engineers (IEEE) 802.11". Meski begitu, karena kebanyakan WLAN zaman sekarang didasarkan pada standar tersebut, istilah "Wi-Fi" dipakai dalam bahasa Inggris umum sebagai sinonim "WLAN".
+Wi-Fi adalah merek dagang Wi-Fi Alliance, yang membatasi penggunaan panggilan "Wi-Fi Certified" ke produk-produk Wi-Fi yang menyelesaikan uji coba sertifikasi interoperabilitas. Perangkat keras yang tidak menaatinya hanya disebut sebagai WLAN, dan mungkin atau mungkint tidak berfungsi dengan perangkat "Wi-Fi Certified". Per 2017, Wi-Fi Alliance terdiri atas 800 perusahaan di seluruh dunia. Per 2019, lebih dari 3,05 miiliar perangkat dengan Wi-Fi dikirim secara global setiap tahun.
+Wi-Fi menggunakan beberapa bagian keluarga protokol IEEE 802 dan didesain bekerja sama dengan saudaranya, Ethernet. Sebuah alat yang dapat memakai Wi-Fi dapat terhubung satu sama lain, serta perangkat berkabel dan Internet, melalui titik akses nirkabel. Versi Wi-Fi yang berbeda ditentukan oleh berbagai standar protokol IEEE 802.11, dengan teknologi radio yang berbeda menentukan pita radio, jangkauan maksimal, dan kecepatan yang dapat dicapai. Wi-Fi umumnya menggunakan pita radio UHF 2,4 gigahertz (120 mm) dan SHF 5 gigahertz (60 mm); SHF 6 gigahertz digunakan pada generasi terbaru; pita tersebut dibagi menjadi beberapa saluran (channel). Saluran dapat dibagi antar jaringan, tetapi, di dalam jangkauan, hanya satu pemancar yang dapat memancarkan pada satu saluran yang bersamaan.
+Pita radio Wi-Fi bekerja terbaik untuk penggunaan garis pandang. Halangan umum, seperti dinding, tiang, peralatan rumah tangga, dll., dapat sangat mengurangi jangkauan, tetapi ini juga membantu mengurangi gangguan antara jaringan yang berbeda dalam lingkungan yang padat. Titik akses (atau hotspot) mempunyai jangkauan sekitar 20 m (66 ft) di dalam ruangan, sementara beberapa titik akses mengklaim jangkauan luar ruangan hingga 150 m (490 ft). Cakupan hotspot dapat mencakup wilayah seluas kamar dengan dinding yang memblokir gelombang radio atau beberapa kilometer persegi—ini bisa dilakukan dengan memakai beberapa titik akses yang saling tumpang tindih dengan roaming diizinkan di antara mereka. Seiring waktu, kecepatan dan efisiensi spektral Wi-Fi meningkat. Hingga 2025, beberapa versi Wi-Fi, yang berjalan pada perangkat yang sesuai pada jarak dekat, dapat mencapai kecepatan 23 Gbit/s (gigabit per detik).
+Wi-Fi mempunyai sejarah keamanan yang berubah-ubah. Sistem enkripsi pertamanya, WEP, terbukti mudah ditembus. Protokol berkualitas lebih tinggi lagi, WPA dan WPA2, kemudian ditambahkan. Namun, sebuah fitur opsional yang ditambahkan tahun 2007 bernama Wi-Fi Protected Setup (WPS), memiliki celah yang memungkinkan penyerang mendapatkan kata sandi WPA atau WPA2 router dari jarak jauh dalam beberapa jam saja. Sejumlah perusahaan menyarankan untuk mematikan fitur WPS. Wi-Fi Alliance sejak itu memperbarui rencana pengujian dan program sertifikasinya untuk menjamin semua peralatan yang baru disertifikasi kebal dari serangan AP PIN yang keras.
+
+
+== Sejarah ==
+
+Sejarah teknologi 802.11 berawal pada putusan Komisi Komunikasi Federal AS tahun 1985 yang merilis pita GSM untuk pemakaian tanpa lisensi. Pada tahun 1991, NCR Corporation bersama AT&T menemukan pendahulu 802.11 yang ditujukan untuk sistem kasir. Produk-produk nirkabel pertama berada di bawah nama WaveLAN.
+Vic Hayes dijuluki "Bapak Wi-Fi". Ia terlibat dalam perancangan standar pertama IEEE.
+Sejumlah besar paten oleh banyak perusahaan memakai standar 802.11. Pada tahun 1992 dan 1996, organisasi Australia CSIRO mendapatkan paten untuk sebuah metode yang kelak dipakai di Wi-Fi untuk menghapus gangguan sinyal. Pada bulan April 2009, 14 perusahaan teknologi setuju membayar $250 juta kepada CSIRO karena melanggar paten-paten mereka. Ini mendorong Wi-Fi disebut-sebut sebagai temuan Australia, meski hal ini telah menjadi topik sejumlah kontroversi. CSIRO memenangkan gugatan senilai $220 juta atas pelanggaran paten Wi-Fi tahun 2012 yang meminta firma-firma global di Amerika Serikat membayar hak lisensi kepada CSIRO senilai $1 miliar.
+Tahun 1999, Wi-Fi Alliance dibentuk sebagai sebuah asosiasi dagang untuk memegang merek dagang Wi-Fi yang digunakan oleh banyak produk.
+
+
+== Etimologi dan terminologi ==
+Istilah Wi-Fi, pertama dipakai secara komersial pada bulan Agustus 1999, dicetuskan oleh sebuah firma konsultasi merek bernama Interbrand Corporation. Wi-Fi Alliance mempekerjakan Interbrand untuk menentukan nama yang "sedikit lebih menarik daripada 'IEEE 802.11b Direct Sequence'". Menurut Phil Belanger, salah satu pendiri Wi-Fi Alliance, istilah Wi-Fi dipilih dari daftar sepuluh nama yang diusulkan oleh Interbrand. Interbrand juga menciptakan logo Wi-Fi. Logo Wi-Fi berwarna yin-yang menandakan sertifikasi produk untuk interoperabilitas. Namanya sering ditulis sebagai WiFi, Wifi, atau wifi, tetapi penulisan tersebut tidak disetujui oleh Wi-Fi Alliance.
+Nama Wi-Fi bukan merupakan singkatan dari 'Wireless Fidelity', walaupun Wi-Fi Alliance pernah menggunakan slogan iklan "The Standard for Wireless Fidelity" untuk beberapa saat setelah nama merek tersebut diciptakan, dan Wi-Fi Alliance juga disebut sebagai “Wireless Fidelity Alliance Inc.” dalam beberapa publikasi. IEEE, yang merupakan organisasi yang terpisah namun terkait, menyatakan bahwa “WiFi adalah singkatan dari Wireless Fidelity” di situs web mereka. Nama Wi-Fi dipilih, sebagian karena terdengar mirip dengan Hi-Fi dan merupakan plesetan darinya, yang diartikan para konsumen sebagai fidelitas tinggi atau kualitas tinggi. Interbrand berharap para konsumen menganggap bahwa nama ini menarik dan protokol nirkabel ini memiliki fidelitas tinggi karena namanya.
+Teknologi nirkabel lainnya yang ditujukan untuk titik tetap, termasuk Motorola Canopy, merupakan jaringan nirkabel tetap. Teknologi nirkabel alternatif meliputi Zigbee, Z-Wave, Bluetooth, dan standar telepon seluler.
+Untuk terhubung ke jaringan Wi-Fi LAN, komputer harus dilengkapi dengan pengendali antarmuka jaringan nirkabel. Kombinasi antara komputer dan pengendali antarmuka disebut stasiun. Stasiun diidentifikasi oleh satu atau lebih alamat MAC.
+Node Wi-Fi sering beroperasi dalam mode infrastruktur, di mana semua komunikasi melalui stasiun basis. Mode ad hoc merujuk pada perangkat yang berkomunikasi langsung satu sama lain tanpa melalui titik akses.
+Service set (set layanan) adalah kumpulan semua perangkat yang terhubung dengan jaringan Wi-Fi tertentu. Perangkat dalam sebuah set layanan tidak harus berada pada pita gelombang atau saluran yang sama. Sebuah service set dapat bersifat lokal, independen, extended, mesh, atau kombinasi dari beberapa jenis. Setiap set layanan memiliki identifikasi yang terkait, yaitu pengidentifikasi set layanan (SSID atau service set identifier) berukuran 32 byte, yang mengidentifikasi jaringan tersebut. SSID dikonfigurasi pada perangkat-perangkat yang menjadi bagian dari jaringan. Set layanan dasar (BSS) adalah kelompok stasiun yang berbagi saluran nirkabel, SSID, dan pengaturan lain yang sama, yang terhubung secara nirkabel, biasanya ke titik akses yang sama. Setiap BSS diidentifikasi oleh alamat MAC yang disebut BSSID.
+
+
+== Sertifikasi Wi-Fi ==
+
+IEEE tidak menguji peralatan untuk memenuhi standar mereka. Badan nirlaba Wi-Fi Alliance didirikan tahun 1999 untuk mengisi celah ini—untuk menetapkan dan mendorong standar interoperabilitas dan kompatibilitas mundur, serta mempromosikan teknologi jaringan area lokal nirkabel. Hingga 2010, Wi-Fi Alliance terdiri dari lebih dari 375 perusahaan di seluruh dunia. Wi-Fi Alliance mendorong pemakaian merek Wi-Fi kepada teknologi yang didasarkan pada standar IEEE 802.11 dari Institute of Electrical and Electronics Engineers. Ini meliputi koneksi jaringan area lokal nirkabel (WLAN), konektivitas alat-ke-alat (seperti Wi-Fi Peer to Peer atau Wi-Fi Direct), jaringan area pribadi (PAN), jaringan area lokal (LAN), dan bahkan sejumlah koneksi jaringan area luas (WAN) terbatas. Perusahaan manufaktur dengan keanggotaan Wi-Fi Alliance, yang produknya berhasil melewati proses sertifikasi, berhak menandai produk tersebut dengan logo Wi-Fi.
+Secara spesifik, proses sertifikasi memerlukan pemenuhan standar radio IEEE 802.11, standar keamanan WPA dan WPA2, dan standar autentikasi EAP. Sertifikasi opsionalnya meliputi pengujian standar draf IEEE 802.11, interaksi dengan teknologi telepon seluler pada peralatan konvergen, dan fitur-fitur keamanan, multimedia, dan penghematan tenaga.
+Tidak semua peralatan Wi-Fi dikirim untuk mendapatkan sertifikasi. Kurangnya sertifikasi Wi-Fi tidak berarti bahwa sebuah alat tidak kompatibel dengan alat Wi-Fi lainnya. Jika alat tersebut memenuhi syarat atau setengah kompatibel, Wi-Fi Alliance tidak perlu berkomentar terhadap penyebutannya sebagai sebuah alat Wi-Fi, meskipun secara teknis hanya alat yang bersertifikasi yang disetujui. Istilah seperti Super Wi-Fi, yang dicetuskan oleh Komisi Komunikasi Federal (FCC) AS untuk mendeskripsikan rencana jaringan pita TV UHF di Amerika Serikat, dapat disetujui atau tidak.
+
+
+== Versi dan generasi ==
+
+Perangkat Wi-Fi sering mendukung banyak versi Wi-Fi. Untuk berkomunikasi, perangkat harus menggunakan versi Wi-Fi yang sama. Versi-versi tersebut berbeda dalam hal rentang gelombang radio yang mereka gunakan, bandwidth radio yang mereka tempati, kecepatan data maksimum yang dapat mereka dukung, dan detail lainnya. Beberapa versi memungkinkan penggunaan dua atau lebih antena, yang memungkinkan kecepatan yang lebih tinggi dan interferensi yang lebih rendah.
+Sebelumnya, perangkat Wi-Fi mencantumkan versi Wi-Fi yang didukung menggunakan nama standar IEEE. Pada 2018, Wi-Fi Alliance memperkenalkan penomoran generasi Wi-Fi yang disederhanakan untuk menandakan perangkat yang mendukung Wi-Fi 4 (802.11n), Wi-Fi 5 (802.11ac), dan Wi-Fi 6 (802.11ax). Generasi tersebut memiliki tingkat kompatibilitas mundur yang tinggi dengan versi sebelumnya. Aliansi telah menyatakan bahwa tingkat generasi 4, 5, atau 6 dapat ditampilkan di antarmuka pengguna ketika terhubung, bersama dengan kekuatan sinyal.
+Standar Wi-Fi yang paling penting adalah: 802.11a, 802.11b, 802.11g, 802.11n (Wi-Fi 4), 802.11h, 802.11i, 802.11-2007, 802.11–2012, 802.11ac (Wi-Fi 5), 802.11ad, 802.11af, 802.11-2016, 802.11ah, 802.11ai, 802.11aj, 802.11aq, 802.11ax (Wi-Fi 6), 802.11ay, 802.11be (Wi-Fi 7), dan 802.11bn (Wi-Fi 8).
+
+
+== Penggunaan ==
+Agar terhubung dengan LAN Wi-Fi, sebuah komputer perlu dilengkapi dengan pengontrol antarmuka jaringan nirkabel. Gabungan komputer dan pengontrol antarmuka disebut stasiun. Semua stasiun berbagi satu saluran komunikasi frekuensi radio. Transmisi di saluran ini diterima oleh semua stasiun yang berada dalam jangkauan. Perangkat keras tidak memberi tahu pengguna bahwa transmisi berhasil diterima dan ini disebut mekanisme pengiriman terbaik. Sebuah gelombang pengangkut dipakai untuk mengirim data dalam bentuk paket, disebut "bingkai Ethernet". Setiap stasiun terus terhubung dengan saluran komunikasi frekuensi radio untuk mengambil transmisi yang tersedia.
+
+
+=== Akses Internet ===
+
+Sebuah alat Wi-Fi dapat terhubung ke Internet ketika berada dalam jangkauan sebuah jaringan nirkabel yang terhubung ke Internet. Cakupan satu titik akses atau lebih (interkoneksi)—disebut hotspot—dapat mencakup wilayah seluas beberapa kamar hingga beberapa mil persegi. Cakupan di wilayah yang lebih luas membutuhkan beberapa titik akses dengan cakupan yang saling tumpang tindih. Teknologi Wi-Fi umum luar ruangan berhasil diterapkan dalam jaringan mesh nirkabel di London, Britania Raya.
+Wi-Fi menyediakan layanan di rumah pribadi, jalanan besar dan pertokoan, serta ruang publik melalui hotspot Wi-Fi yang dipasang gratis atau berbayar. Organisasi dan bisnis, seperti bandara, hotel, dan restoran, biasanya menyediakan hotspot gratis untuk menarik pengunjung. Pengguna yang antusias atau otoritas yang ingin memberi layanan atau bahkan mempromosikan bisnis di tempat-tempat tertentu kadang menyediakan akses Wi-Fi gratis.
+Router yang melibatkan modem jalur pelanggan digital atau modem kabel dan titik akses WI-Fi, biasanya dipasang di rumah dan bangunan lain, menyediakan akses Internet dan antarjaringan ke semua peralatan yang terhubung dengan router secara nirkabel atau kabel. Dengan kemunculan MiFi dan WiBro (router Wi-Fi portabel), pengguna bisa dengan mudah membuat hotspot Wi-Fi-nya sendiri yang terhubung ke Internet melalui jaringan seluler. Sekarang, peralatan Android, Bada, iOS (iPhone), dan Symbian mampu menciptakan koneksi nirkabel. Wi-Fi juga menghubungkan tempat-tempat yang biasanya tidak punya akses jaringan, seperti dapur dan rumah kebun.
+
+
+==== Wi-Fi kota ====
+
+Pada awal 2000-an, banyak kota di seluruh dunia mengumumkan rencana membangun jaringan Wi-Fi sekota. Contoh usaha yang berhasil yaitu Mysore pada tahun 2004 menjadi kota Wi-Fi pertama di India dan kedua di dunia setelah Jerusalem. Perusahaan WiFiyNet mendirikan beberapa hotspot di Mysore, yang mencakup seluruh kota dan desa-desa sekitarnya.
+Tahun 2005, Sunnyvale, California, menjadi kota pertama di Amerika Serikat yang menyediakan Wi-Fi gratis dengan cakupan satu kota, dan Minneapolis memperoleh penghasilan $1,2 juta per tahunnya untuk penyedia jasanya.
+Pada bulan Mei 2010, Wali kota London, Britania Raya, Boris Johnson berjanji akan membangun jaringan Wi-Fi yang mencakup seluruh London tahun 2012. Sejumlah borough, termasuk Westminster dan Islington sudah memiliki cakupan Wi-Fi terbuka yang luas.
+Para pejabat di ibu kota Korea Selatan, Seoul, berusaha menyediakan akses Internet gratis di lebih dari 10.000 lokasi di seluruh kota, termasuk ruang terbuka publik, jalan utama, dan kawasan permukiman padat penduduk. Seoul akan menyerahkan pengoperasiannya kepada KT, LG Telecom dan SK Telecom. Perusahaan-perusahaan tersebut akan menginvestasikan $44 juta untuk proyek ini, yang akan rampung tahun 2015.
+
+
+==== Wi-Fi kampus ====
+Banyak kampus tradisional di Amerika Serikat memiliki cakupan Internet Wi-Fi nirkabel yang setengah-setengah.
+Carnegie Mellon University membangun jaringan Internet sekampus pertama bernama Wireless Andrew di kampus Pittsburgh-nya tahun 1993 sebelum merek Wi-Fi muncul.
+Pada tahun 2000, Drexel University di Philadelphia menjadi universitas besar pertama di Amerika Serikat yang memiliki akses Internet nirkabel di seluruh kampusnya.
+
+
+=== Komunikasi langsung antarkomputer ===
+Wi-Fi juga memungkinkan komunikasi langsung dari satu komputer ke komputer lain tanpa melalui titik akses. Ini disebut transmisi Wi-Fi ad hoc. Mode jaringan ad hoc nirkabel ini dipopulerkan oleh konsol permainan genggam multipemain, seperti Nintendo DS, Playstation Portable, kamera digital, dan peralatan elektronik konsumen lainnya. Sejumlah alat juga dapat berbagi koneksi Internetnya menggunakan ad-hoc, menjadi hotspot atau "router virtual".
+Sama halnya, Wi-Fi Alliance mempromosikan sebuah spesifikasi bernama Wi-Fi Direct untuk transfer berkas dan berbagi media melalui metodologi pencarian dan keamanan yang abru. Wi-Fi Direct diluncurkan bulan Oktober 2010.
+
+
+=== Deteksi gerak ===
+Wi-Fi sensing digunakan untuk aplikasi deteksi gerak dan pengenalan gestur.
+
+
+== Prinsip operasi ==
+Stasiun Wi-Fi berkomunikasi dengan saling mengirimkan paket data, yaitu blok data yang dikirim dan diterima satu demi satu melalui gelombang radio pada berbagai saluran. Seperti semua sistem radio, ini dilakukan melalui modulasi dan demodulasi gelombang pembawa. Wi-Fi menggunakan teknik yang berbeda berdasarkan versi Wi-Fi. 802.11b menggunakan direct-sequence spread spectrum pada satu gelombang pembawa, sedangkan 802.11a, Wi-Fi 4, 5, dan 6 menggunakan orthogonal frequency-division multiplexing.
+Saluran beroperasi dalam mode half-duplex dan dapat dibagi waktu oleh beberapa jaringan. Setiap paket yang dikirim oleh satu komputer akan diterima secara lokal oleh stasiun yang terhubung ke saluran tersebut, walaupun informasinya ditujukan hanya untuk satu tujuan. Stasiun biasanya mengabaikan informasi yang tidak ditujukan kepada mereka. Penggunaan saluran yang sama juga berarti bandwidth (lebar pita) data dibagi, sehingga misalnya, throughput yang tersedia untuk setiap perangkat berkurang setengah ketika dua stasiun sedang aktif mengirim data.
+Seperti jaringan LAN IEEE 802 lain, stasiun sudah diprogram dengan alamat MAC 48-bit yang unik secara global. Alamat MAC digunakan untuk menentukan sumber dan tujuan setiap paket data. Saat menerima transmisi, penerima memakai alamat tujuan untuk menentukan apakah transmisinya relevan dengan stasiun tersebut atau dapat diabaikan.
+Skema carrier-sense multiple access with collision avoidance (CSMA/CA) mengelola cara stasiun berbagi saluran. Dengan CSMA/CA, stasiun berusaha menghindari tabrakan dengan memulai transmisi hanya setelah saluran terdeteksi idle/kosong, lalu mengirim data paket. CSMA/CA tidak dapat sepenuhnya mencegah tabrakan, karena dua stasiun mungkin mendeteksi bahwa salurannya kosong pada waktu yang sama dan memulai transmisi secara bersamaan. Tabrakan terjadi ketika stasiun menerima sinyal dari stasiun lain di saluran yang sama pada waktu yang sama. Ini merusak isi transmisi dan dapat memaksa stasiun untuk mengirim ulang. Data yang hilang dan waktu pengiriman ulang mengurangi throughput, dalam beberapa kasus secara parah.
+
+
+=== Pita gelombang ===
+
+Standar 802.11 menyediakan beberapa rentang frekuensi radio untuk penggunaan komunikasi Wi-Fi: pita 900 MHz, 2,4 GHz, 3,6 GHz, 4,9 GHz, 5 GHz, 6 GHz, dan 60 GHz. Setiap rentang dibagi menjadi beberapa saluran. Pada standarnya, saluran diberi nomor dengan selisih 5 MHz dalam satu rentang (kecuali rentang pita 60 GHz, di mana selisihnya 2,16 ), dan nomor tersebut merujuk pada frekuensi pusat saluran. Walaupun saluran diberi nomor dengan selisih 5 MHz, pemancar umumnya menempati setidaknya 20 MHz, dan standarnya memungkinkan penggabungan saluran tetangga untuk membentuk saluran yang lebih besar untuk meningkatkan throughput.
+Negara-negara menerapkan peraturan mereka sendiri untuk saluran yang diizinkan, penggunaan yang diizinkan, dan tingkat daya maksimum, untuk rentang frekuensi tersebut. 802.11b/g/n dapat menggunakan pita 2,4 GHz, beroperasi di Amerika Serikat di bawah peraturan FCC Part 15. Dalam rentang frekuensi ini, perangkat mungkin kadang-kadang mengalami gangguan dari oven microwave, telepon nirkabel, hub USB 3.0, Bluetooth, dan perangkat lain.
+Penempatan spektrum dan batasan operasional tidak konsisten di seluruh dunia: Indonesia, Australia, dan Eropa membolehkan dua saluran tambahan (12, 13) di samping 11 saluran yang diperbolehkan di Amerika Serikat untuk pita 2,4 GHz, sementara Jepang memiliki tiga channel tambahan (12–14).
+802.11a/h/j/n/ac/ax/be/bn dapat menggunakan pita 5 GHz U-NII, yang memberikan 14 saluran 20 MHz tidak tumpang tindih di Indonesia. Ini berbeda dengan pita frekuensi 2,4 GHz di mana salurannya hanya selebar 5 MHz. Secara umum, frekuensi rendah memiliki jarak yang lebih jauh namun kapasitasnya lebih sedikit. Pita 5 GHz lebih diserap oleh bahan bangunan umum daripada pita 2,4 GHz dan biasanya memberikan jangkauan yang lebih pendek.
+802.11a/h/j/n/ac/ax dapat menggunakan pita 5 GHz U-NII, yang, untuk sebagian besar dunia, menawarkan setidaknya 23 saluran 20 MHz yang tidak tumpang tindih. Hal ini berbeda dengan pita frekuensi 2,4 GHz di mana saluran hanya selebar 5 MHz. Secara umum, frekuensi yang lebih rendah memiliki jangkauan yang lebih jauh tetapi kapasitas yang lebih kecil. Band 5 GHz diserap lebih banyak oleh bahan bangunan umum dibandingkan band 2,4 GHz dan biasanya memberikan jangkauan yang lebih pendek.
+Seiring dengan perkembangan spesifikasi 802.11 untuk mendukung throughput lebih tinggi, protokol-protokol tersebut menjadi jauh lebih efisien dalam penggunaan bandwidth (lebar pita) mereka. Selain itu, mereka mendapatkan kemampuan untuk menggabungkan saluran untuk meningkatkan throughput di mana bandwidth untuk saluran tambahan tersedia. 802.11n memungkinkan penggandaan bandwidth spektrum radio (40 MHz) per saluran dibandingkan 802.11a atau 802.11g (20 MHz). 802.11n dapat disetel untuk membatasi diri ke bandwidth 20 MHz untuk mencegah gangguan di komunitas padat. Pada pita 5 GHz, saluran 20 MHz, 40 MHz, 80 MHz, dan 160 MHz diperbolehkan dengan beberapa batasan, memberikan koneksi yang jauh lebih cepat.
+
+
+=== Suit komunikasi ===
+
+Wi-Fi merupakan bagian dari keluarga protokol IEEE 802. Data disusun menjadi bingkai 802.11 yang sangat mirip dengan bingkai Ethernet pada lapisan tautan data, tetapi dengan tambahan kolom alamat. Alamat MAC digunakan sebagai alamat jaringan untuk perutean/routing melalui LAN.
+Spesifikasi MAC dan lapisan fisik (PHY) Wi-Fi didefinisikan oleh IEEE 802.11 untuk memodulasikan dan menerima satu atau lebih gelombang pembawa untuk mentransmisi data pada pita frekuensi infrared, 2,4, 3,6, 5, 6, atau 60 GHz. Spesifikasi tersebut dibuat dan dipelihara oleh Komite Standar IEEE LAN/MAN (IEEE 802). Versi dasar standar ini dirilis pada 1997 dan telah memiliki banyak amendemen selanjutnya. Standar dan amendemen tersebut menjadi dasar bagi produk jaringan nirkabel menggunakan merek Wi-Fi. Walaupun setiap amendemen dicabut secara resmi ketika dimasukkan ke dalam versi terbaru standar, dunia korporat cenderung memasarkan berdasar revisi tersebut karena revisinya secara ringkas menggambarkan kemampuan produk mereka. Oleh sebab itu, di pasaran, setiap revisi cenderung menjadi standar tersendiri.
+Selain 802.11, keluarga protokol IEEE 802 memiliki ketentuan khusus untuk Wi-Fi. Ketentuan ini diperlukan karena media kabel Ethernet biasanya tidak dibagi, sedangkan untuk komunikasi nirkabel, semua transmisi diterima oleh semua stasiun dalam jangkauan yang menggunakan saluran radio tersebut. Walaupun Ethernet memiliki angka kesalahan yang sangat kecil, media komunikasi nirkabel rentan terhadap gangguan signifikan. Oleh karena itu, transmisi yang akurat tidak dijamin, sehingga pengiriman dilakukan dengan mekanisme pengiriman best-effort (usaha terbaik) yang tersedia. Karena ini, untuk Wi-Fi, Kontrol Taut Logika (LLC) yang ditentukan oleh IEEE 802.2 menggunakan protokol kendali akses media (MAC) Wi-Fi untuk mengelola pengulangan tanpa bergantung pada suit protokol yang lebih tinggi.
+Untuk tujuan interkoneksi jaringan, Wi-Fi biasanya ditetapkan sebagai lapisan tautan di bawah lapisan internet dari Protokol Internet (IP). Ini berarti setiap node memiliki alamat internet yang terkait dan, dengan konektivitas yang memadai, ini memungkinkan akses Internet sepenuhnya.
+
+
+=== Mode ===
+
+
+==== Infrastruktur ====
+
+Dalam mode infrastruktur (mode yang paling sering digunakan), semua komunikasi melewati stasiun pangkalan. Untuk komunikasi di dalam jaringan,  ini menimbulkan peningkatan penggunaan gelombang udara, tetapi memiliki keuntungan bahwa dua stasiun yang dapat berkomunikasi dengan stasiun pangkalan juga dapat berkomunikasi melalui stasiun pangkalan, yang membatasi masalah yang terkait dengan masalah node tersembunyi dan menyederhanakan protokol.
+
+
+==== Ad hoc dan Wi-Fi direct ====
+Wi-Fi juga memungkinkan komunikasi secara langsung antara satu komputer dengan komputer lain tanpa perantara titik akses. Ini disebut transmisi Wi-Fi ad hoc. Ada berbagai jenis jaringan ad hoc. Dalam kasus paling sederhana, node jaringan harus berkomunikasi langsung satu sama lain. Dalam protokol yang lebih kompleks, node dapat meneruskan paket, dan node melacak cara mencapai node lain, bahkan jika node tersebut berpindah-pindah
+Mode ad hoc pertama kali dideskripsikan oleh Chai Keong Toh dalam paten dia tahun 1996 tentang perutean nirkabel ad hoc, yang diterapkan pada jaringan nirkabel Lucent WaveLAN 802.11a di IBM ThinkPad dalam skenario dengan sejumlah node yang mencakup wilayah lebih dari 1 mil (1,6 km). Keberhasilan ini dicatat dalam majalah Mobile Computing (1999) dan nantinya diterbitkan secara resmi dalam IEEE Transactions on Wireless Communications, 2002 dan ACM SIGMETRICS Performance Evaluation Review, 2001.
+Mode jaringan nirkabel ad hoc populer pada permainan video multipemain pada konsol permainan genggam, seperti PlayStation Portable dan Nintendo DS . Mode ini juga populer pada kamera digital dan perangkat elektronik konsumen lainnya. Beberapa perangkat dapat berbagi koneksi Internet mereka menggunakan mode ad hoc, menjadi hotspot atau router virtual.[5]
+Serupa dengan itu, Wi-Fi Alliance mempromosikan spesifikasi Wi-Fi Direct untuk transfer file dan berbagi media melalui metode penemuan dan keamanan baru. Wi-Fi Direct diluncurkan pada Oktober 2010.
+Mode komunikasi langsung melalui Wi-Fi lainnya adalah Tunneled Direct Link Setup (TDLS), yang memungkinkan dua perangkat di jaringan Wi-Fi yang sama untuk berkomunikasi secara langsung, bukan melalui titik akses.
+
+
+=== Multi titik akses ===
+
+Sebuah Extended Service Set dapat dibentuk dengan mengerahkan beberapa titik akses yang dikonfigurasi dengan pengaturan SSID dan keamanan yang sama. Perangkat klien Wi-Fi biasanya terhubung ke titik akses yang memancarkan sinyal terkuat dalam set layanan tersebut.
+Menambah jumlah titik akses Wi-Fi dalam suatu jaringan memberikan redundansi, jangkauan yang lebih baik, dukungan untuk perpindahan cepat, dan peningkatan kapasitas jaringan secara keseluruhan dengan menggunakan lebih banyak saluran atau membangun sel yang lebih kecil. Kecuali implementasi terkecil (seperti jaringan rumah atau kantor kecil), penerapan Wi-Fi telah beralih ke titik akses tipis, dengan semakin banyak kecerdasan jaringan yang disimpan dalam perangkat jaringan terpusat, sehingga titik akses individu hanya berfungsi sebagai transceiver bodoh. Penerapan luar ruangan dapat menggunakan topologi mesh.
+
+
+== Kinerja ==
+Jangkauan operasional Wi-Fi bergantung pada faktor seperti pita frekuensi, teknik modulasi, kekuatan daya pemancar, sensitivitas penerima, jenis dan gain antena, dan karakteristik perambatan dan interferensi di lingkungan. Pada jarak yang lebih jauh, kecepatan biasanya berkurang.
+
+
+=== Daya pemancar ===
+Dibandingkan dengan telepon seluler dan teknologi yang serupa, pemancar Wi-Fi merupakan perangkat berdaya rendah. Umumnya, daya maksimal yang dapat dipancarkan oleh perangkat Wi-Fi dibatasi oleh peraturan lokal, seperti Permenkominfo No. 2 Tahun 2023 di Indonesia. Daya effective isotropic radiated power (EIRP) di Indonesia untuk perangkat dalam ruangan dibatasi hingga 27 dBm (500 mW) untuk 2,4 GHz, sementara untuk 5 GHz dibatasi hingga 23 dBm (200 mW).
+Namun, Wi-Fi memiliki daya lebih tinggi daripada standar lain yang didesain untuk mendukung aplikasi jaringan area pribadi nirkabel. Misalnya, Bluetooth memiliki jangkauan perambatan yang lebih pendek, antara 1 dan 100 meter, dan oleh karena itu, umumnya mengonsumsi lebih sedikit daya. Teknologi berdaya rendah lainnya seperti Zigbee memiliki jangkauan yang cukup jauh, tetapi kecepatan datanya jauh lebih rendah. Konsumsi daya Wi-Fi yang tinggi membuat kekhawatiran lamanya daya tahan baterai pada beberapa perangkat mobile.
+
+
+=== Antena ===
+Pada router nirkabel dengan antena yang dapat dilepas, jangkauan bisa diperpanjang dengan memasang antena yang lebih mumpuni. Titik akses yang kompatibel dengan 802.11b atau 802.11g, menggunakan antena segala arah/omnidirectional mungkin memiliki jangkauan 0,1 km. Radio yang sama dengan antena semi-parabola eksternal (gain 15 dB) dengan penerima yang sama pada sisi lain mungkin memiliki jangkauan hingga 32 km.
+Rating gain yang lebih tinggi (dBi) menunjukkan penyimpangan dari radiator isotropik teoretis yang sempurna menuju antena arah, sehingga antena dapat memancarkan atau menerima sinyal yang dapat digunakan lebih jauh ke arah tertentu, dibandingkan dengan daya output yang serupa untuk antena yang lebih isotropik. Misalnya, antena 8 dBi dengan driver 100 mW memiliki jangkauan horizontal yang sama dengan antena 6 dBi yang ditenagai 500 mW, Ini menganggap bahwa radiasi arah vertikal tidak berguna untuk komunikasi.
+
+
+=== MIMO (multiple-input and multiple-output) ===
+Standar Wi-Fi 4 dan seterusnya memungkinkan perangkat memiliki lebih dari satu antena pada pemancar dan penerima. Antena tambahan memungkinkan perangkat memanfaatkan perambatan multijalur pada band frekuensi yang sama, mempercepat kecepatan dan memperluas jangkauan lebih dari dua kali lipat.
+Standar Wi-Fi 5 hanya menggunakan pita frekuensi 5 GHz, dan mampu mencapai throughput WLAN multi-stasiun setidaknya 1 gigabit per detik, serta throughput stasiun tunggal setidaknya 500 Mbit/s. Standar ini menggunakan beberapa teknik pemrosesan sinyal, seperti MIMO multi-pengguna dan aliran multipleks spasial 4×4, serta bandwidth yang luas (160 MHz) untuk mencapai kecepatan gigabit.
+
+
+=== Perambatan radio ===
+Dengan sinyal Wi-Fi, berada di garis pandang biasanya bekerja terbaik, tetapi sinyal dapat terserap, terpantul, terbias, terdifraksi, dan melemah melalui dan di sekitar struktur, baik buatan manusia maupun alami. Sinyal Wi-Fi sangat dipengaruhi oleh struktur logam (termasuk besi tulangan dalam beton, lapisan low-e pada kaca), struktur batu (termasuk marmer), dan air (seperti yang ada dalam tumbuhan).
+Karena sifat kompleks penyebaran radio pada frekuensi Wi-Fi umum, terutama di sekitar pohon dan bangunan, algoritma hanya dapat memperkirakan kekuatan sinyal Wi-Fi secara kasar untuk area tertentu relatif terhadap pemancar. Performa Wi-Fi jarak jauh lebih mudah diprediksi, karena koneksi jarak jauh umumnya memiliki garis pandang langsung ke menara yang memancar di atas tumbuhan sekitar.
+
+
+==== Rekor jarak ====
+Rekor jarak (menggunakan perangkat non-standar) mencakup 382 km (237 mi) pada Juni 2007, dipegang oleh Ermanno Pietrosemoli, dan EsLaRed dari Venezuela, mentransfer data sekitar 3 MB/detik antara puncak gunung El Águila dan Platillon. Badan Antariksa Nasional Swedia mentransfer data sejauh 420 km (260 mi), menggunakan penguat 6 watt untuk mencapai balon stratosfer di atas.
+
+
+=== Gangguan ===
+
+Koneksi Wi-Fi dapat terblokir atau kecepatan jaringan dapat berkurang jika ada perangkat lain di area yang sama. Protokol Wi-Fi dirancang membagi bandwidth radio secara adil. Untuk mengurangi tabrakan dengan perangkat Wi-Fi dan non-Wi-Fi lain, Wi-Fi menggunakan carrier-sense multiple access with collision avoidance (CSMA/CA), di mana pemancar mendengarkan ruang sekeliling sebelum mengirim data dan menunda pengiriman paket jika mendeteksi bahwa perangkat lain aktif di saluran tersebut, atau jika mendeteksi derau dari saluran tetangga atau sumber non-Wi-Fi. Namun, jaringan Wi-Fi tetap rentan terhadap masalah node tersembunyi dan node terpapar.
+Sinyal Wi-Fi berkecepatan standar menempati lima saluran dalam pita 2,4 GHz. Gangguan interferensi dapat disebabkan oleh saluran yang tumpang tindih. Dua nomor saluran yang berbeda lima atau lebih, seperti 2 dan 7, tidak bertumpang tindih (tidak ada gangguan saluran berdekatan). Oleh karena itu, pepatah bahwa saluran 1, 6, dan 11 adalah satu-satunya saluran yang tidak tumpang tindih, tidak akurat. Saluran 1, 6, dan 11 adalah satu-satunya kelompok tiga saluran yang tidak tumpang tindih di Amerika Utara. Namun, apakah tumpang tindih tersebut berpengaruh tergantung pada jarak fisik. Saluran yang berjarak empat saluran berinterferensi sangat sedikit – jauh lebih sedikit daripada penggunaan ulang saluran (yang menyebabkan gangguan saluran bersama) – jika pemancar berjarak setidaknya beberapa meter. Di Eropa, Jepang, dan Indonesia, di mana saluran 13 tersedia, dianjurkan menggunakan saluran 1, 5, 9, dan 13 untuk 802.11g dan 802.11n.
+Namun, beberapa titik akses 2,4 GHz 802.11b dan 802.11g secara default menggunakan saluran yang sama saat pertama kali dinyalakan, yang dapat menyebabkan kemacetan di saluran tertentu. Polusi Wi-Fi, atau jumlah titik akses yang berlebihan di dalam suatu area, dapat menghalangi akses dan mengganggu penggunaan titik akses lain oleh perangkat lain, serta menurunkan rasio rasio sinyal-ke-derau (SNR) antara titik akses. Ini dapat menjadi masalah di area padat, seperti kompleks apartemen besar atau gedung kantor dengan banyak titik akses Wi-Fi.
+Perangkat lain menggunakan pita 2,4 GHz: oven microwave, perangkat band industri, saintifik, dan medis (ISM), kamera keamanan, perangkat Zigbee, perangkat Bluetooth, pengirim video, telepon nirkabel, alarm bayi, dan, di beberapa negara, radio amatir, yang semuanya dapat menyebabkan gangguan tambahan yang signifikan. Ini juga menjadi masalah ketika pemerintah daerah atau lembaga besar lainnya (seperti universitas) berusaha memberikan cakupan area luas. Pada beberapa pita 5 GHz, ada gangguan dari sistem radar di beberapa tempat. Untuk stasiun pangkalan yang mendukung band tersebut, mereka menggunakan Dynamic Frequency Selection yang mendeteksi radar, dan jika ditemukan, jaringan tidak akan diizinkan dalam band tersebut.
+Pita tersebut dapat digunakan oleh pemancar daya rendah tanpa perizinan, dan dengan sedikit pembatasan. Namun, walaupun gangguan tidak disengaja sering terjadi, pengguna yang terbukti menyebabkan gangguan disengaja (terutama untuk mencoba memonopoli pita tersebut secara lokal untuk tujuan komersial) telah dikenakan denda besar.
+
+
+=== Throughput ===
+Berbagai varian lapisan-2 dari IEEE 802.11 memiliki karakteristik yang berbeda. Pada semua varian 802.11, throughput maksimum yang dapat dicapai ditentukan berdasarknan pengukuran dalam kondisi ideal atau pengukuran kecepatan data lapisan-2. Namun, ini tidak berlaku untuk implementasi umum di mana data ditransfer antara dua titik akhir, di mana salah satu biasanya terhubung ke infrastruktur berkabel, dan yang lain terhubung ke infrastruktur melalui tautan nirkabel.
+Ini berarti bahwa umumnya, bingkai/frame data melintasi media 802.11 (WLAN) dan dikonversi menjadi 802.3 (Ethernet) atau sebaliknya.
+Karena perbedaan panjang frame (header) kedua media tersebut, ukuran paket sebuah aplikasi menentukan kecepatan transfer data. Ini berarti aplikasi yang menggunakan paket kecil (mis. VoIP) membuat aliran data dengan lalu lintas overhead tinggi (goodput rendah).
+Faktor lain yang memengaruhi laju data aplikasi secara keseluruhan adalah kecepatan aplikasi mengirim paket (laju data) dan kekuatan energi sinyal nirkabel yang diterima. Yang terakhir ditentukan oleh jarak dan kekuatan output tersetel pada perangkat yang berkomunikasi.
+Referensi yang sama berlaku untuk grafik throughput yang tertera, yang menampilkan pengukuran throughput UDP. Setiap grafik mewakili throughput rata-rata dari 25 pengukuran (ada batang kesalahan, tetapi hampir tidak terlihat karena variasinya kecil), dengan ukuran paket tertentu (kecil atau besar), dan dengan laju data tertentu (10 kbit/s – 100 Mbit/s). Penanda untuk profil lalu lintas aplikasi umum juga tertera. Kesalahan paket tidak termasuk dalam teks dan pengukuran, tetapi informasi mengenai hal ini dapat ditemukan di referensi di atas ini. Tabel di bawah menunjukkan throughput UDP (khusus aplikasi tertentu) maksimum yang dapat dicapai pada skenario yang sama (referensi yang sama lagi) untuk berbagai varian WLAN (802.11). Host pengukuran berjarak 25 meter dari satu sama lain; kehilangan paket sekali lagi diabaikan.
+
+
+== Perangkat keras ==
+Wi-Fi memungkinkan pengerahan jaringan area lokal (LAN) secara nirkabel. Selain itu, ruang di mana kabel tidak dapat dipasang, seperti area luar ruangan dan bangunan bersejarah, dapat menggunakan jaringan LAN nirkabel. Namun, dinding berbahan tertentu, seperti batu dengan kandungan logam tinggi, dapat menghalangi sinyal Wi-Fi.
+Sebuah perangkat Wi-Fiadalah perangkat nirkabel jarak pendek. Perangkat Wi-Fi difabrikasikan pada chip sirkuit terpadu RF CMOS (sirkuit RF).
+Sejak awal tahun 2000-an, produsen telah menanam adapter jaringan nirkabel ke dalam sebagian besar laptop. Harga chipset untuk wi-Fi terus menurun, membuatnya menjadi opsi jaringan ekonomis yang ada pada semakin banyak perangkat.
+Titik akses dan antarmuka jaringan klien dari merek-merek yang berbeda dapat ber-interoperasi dengan tingkat layanan yang dasar. Produk yang ditandai "Wi-Fi Certified" oleh Wi-Fi Alliance itu kompatibel mundur. Berbeda dengan telepon seluler, perangkat Wi-Fi standar apa pun dapat digunakan di mana saja di dunia.
+
+
+=== Titik akses ===
+Titik akses nirkabel (WAP atau wireless access point) menghubungkan sekumpulan perangkat nirkabel dengan LAN berkabel. Titik akses mirip dengan hub jaringan, meneruskan data antar perangkat nirkabel yang terhubung serta (biasanya) satu perangkat berkabel yang terhubung, umumnya berupa hub atau switch Ethernet, sehingga perangkat nirkabel dapat berkomunikasi dengan perangkat berkabel lainnya.
+
+
+=== Adapter nirkabel ===
+
+Adapter nirkabel memungkinkan perangkat terhubung ke jaringan nirkabel. Adapter tersebut terhubung ke perangkat-perangkat menggunakan berbagai interkoneksi eksternal atau internal, seperti mini PCIe (mPCIe, M.2), USB, ExpressCard dan sebelumnya PCI, Cardbus, dan PC Card. Per tahun 2010, sebagian besar laptop baru dilengkapi dengan adapter internal bawaan.
+
+
+=== Router ===
+Router nirkabel mengintegrasikan titik akses nirkabel, switch Ethernet, dan aplikasi firmware router internal yang memberikan perutean IP, NAT, dan penerusan DNS melalui antarmuka WAN terintegrasi. Router nirkabel memungkinkan perangkat Ethernet LAN berkabel dan nirkabel untuk terhubung ke perangkat WAN tunggal (biasanya) seperti modem kabel, modem DSL, atau modem optik. Router nirkabel memungkinkan ketiga perangkat, terutama titik akses dan router, diatur setelannya melalui satu utilitas pusat. Utilitas ini biasanya berupa server web terintegrasi yang dapat diakses oleh klien LAN kabel dan nirkabel, dan seringkali oleh klien WAN (opsional). Utilitas ini juga dapat berupa aplikasi yang dijalankan pada komputer, seperti halnya Apple AirPort, yang dikelola dengan AirPort Utility pada macOS dan iOS.
+
+
+=== Bridge ===
+Bridge (jembatan) jaringan dapat menghubungkan dua jaringan untuk membentuk satu jaringan pada lapisan tautan data melalui Wi-Fi. Standar utamanya adalah wireless distribution system (WDS).
+Bridge jaringan dapat menghubungkan jaringan berkabel ke jaringan nirkabel. Bridge berbeda dengan titik akses: titik akses biasanya menghubungkan perangkat nirkabel ke satu jaringan berkabel. Dua perangkat bridge nirkabel dapat digunakan untuk menghubungkan dua jaringan berkabel melalui tautan nirkabel, berguna untuk situasi di mana koneksi berkabel mungkin tidak tersedia, seperti antara dua rumah yang terpisah atau untuk perangkat yang tidak memiliki kemampuan jaringan nirkabel (namun memiliki kemampuan jaringan berkabel), seperti perangkat hiburan konsumen; atau, bridge jaringan dapat digunakan untuk memungkinkan perangkat yang mendukung koneksi berkabel beroperasi pada standar jaringan nirkabel yang lebih cepat daripada yang didukung oleh fitur konektivitas jaringan nirkabel (dongle eksternal atau bawaan) yang didukung oleh perangkat (misalnya, memungkinkan kecepatan Wireless-N (hingga kecepatan maksimum yang didukung pada port Ethernet di bridge dan perangkat terhubung, termasuk titik akses nirkabel) untuk perangkat yang hanya mendukung Wireless-G).
+Bridge nirkabel dual-band juga dapat digunakan untuk mengaktifkan operasi jaringan nirkabel 5 GHz pada perangkat yang hanya mendukung jaringan nirkabel 2,4 GHz dan memiliki port Ethernet.
+
+
+=== WiFi repeater dan extender ===
+Repeater/amplifier/extender (pengulang/penguat/pemanjang) nirkabel adalah sebuah perangkat jaringan yang berfungsi untuk memperkuat sinyal yang keluar dari router atau access point dan memperluas jangkauan jaringan. Pemerluas jangkauan yang ditempatkan secara strategis dapat memperluas area sinyal atau memungkinkan sinyal menjangkau melewati halangan, seperti koridor berbentuk L. Perangkat nirkabel yang terhubung melalui pemerluas jangkauan mengalami tambahan latensi untuk setiap lompatan, dan mungkin ada pengurangan throughput maksimum. Selain itu, bandwidth jaringan dengan repeater lebih cepat penuh seiring pengguna bertambah. Oleh karena itu, pemerluas jaringan sebaiknya digunakan pada jaringan yang tidak memerlukan throughput yang tinggi, seperti kasus di mana satu pengguna tablet dengan Wi-Fi bergerak antara bagian yang tercakup oleh jaringan asli dan bagian yang tercakup oleh pemerluas jaringan. Selain itu, perangkat nirkabel yang terhubung ke satu repeater dalam rantai memiliiki throughput data yang dibatasi oleh "tautan terlemah" dalam rantai antara titik asal dan titik akhir koneksi. Jaringan yang menggunakan extender nirkabel lebih rawan terhadap degradasi akibat interferensi dari titik akses tetangga yang berbatas dengan bagian jaringan yang diperluas dan kebetulan menggunakan saluran yang sama dengan jaringan yang diperluas.
+
+
+=== Sistem tertanam ===
+
+Standar keamanan Wi-Fi Protected Setup memungkinkan perangkat tertanam dengan antarmuka pengguna grafis terbatas untuk terhubung ke Internet dengan mudah. Wi-Fi Protected Setup memiliki dua konfigurasi: konfigurasi Push Button (tombol tekan) dan Konfigurasi PIN. Perangkat tertanam tersebut juga disebut Internet of Things dan merupakan sistem tertanam rendah daya yang berdaya baterai. Beberapa produsen Wi-Fi merancang chip dan modul untuk Wi-Fi tertanam, seperti GainSpan.
+Selama beberapa tahun terakhir (terutama hingga 2007), semakin banyak modul Wi-Fi tertanam telah tersedia yang dilengkapi sistem operasi waktu nyata dan menyediakan cara sederhana untuk menambah kemampuan koneksi nirkabel untuk perangkat apa pun yang dapat berkomunikasi melalui port serial. Ini memungkinkan desain perangkat pemantau sederhana, misalnya perangkat ECG portabel yang memantau pasien di rumah. Perangkat Wi-Fi ini dapat berkomunikasi melalui Internet.
+Modul Wi-Fi tersebut dirancang oleh OEM sehingga penerap hanya memerlukan pengetahuan Wi-Fi minimal untuk menyediakan konektivitas Wi-Fi untuk produk mereka.
+Pada Juni 2014, Texas Instruments memperkenalkan mikrokontroler ARM Cortex-M4 pertama dengan MCU Wi-Fi terintegrasi, SimpleLink CC3200. Ini memungkinkan sistem tertanam dengan konektivitas Wi-Fi dibangun sebagai perangkat satu chip, yang mengurangi biaya dan ukuran minimumnya, sehingga lebih praktis untuk mengintegrasikan pengontrol jaringan nirkabel ke dalam objek biasa yang murah.
+
+
+=== Antena WiFi ===
+Secara umumnya, fungsi dari antena WiFi adalah untuk menerima sekaligus menyalurkan sinyal WiFi ke gadget, laptop, maupun komputer. Seiring dengan perkembangan teknologi, kini telah ada beberapa jenis antena WiFi sesuai kebutuhan.
+
+Antena Grid. Secara fisik, bentuk dari antena ini seperti jaring parabolic. Sayangnya, cakupan dari antena ini hanya searah. Selain itu, dibutuhkan antena pemancar yang diletakkan di tempat lain agar antena ini dapat menangkap sinyal WiFi. Saat antena grid diletakkan mengarah pada antena pemancar maka diperoleh sinyal yang kuat. Adapun fungsi dari antena grid adalah menerima sekaligus mengirimkan sinyal data yang diperolehnya dengan menggunakan sistem gelombang radio. Ada tiga frekuensi dari sistem gelombang radio yang digunakan pada antena ini, yaitu 2,4 GHz, 5 GHz dan 6 GHz.
+Antena Omni. Untuk antena jenis ini, bentuknya mirip tongkat dengan ukuran lebih kecil. Dibandingkan antena grid, cakupan antena omni lebih luas dan menyebar ke semua arah dengan membentuk semacam lingkaran. Namun, meskipun cakupannya cukup luas, jangkauannya tetaplah pendek. Biasanya, antena ini digunakan oleh sekolah-sekolah, supermarket, perkantoran, bahkan warung tenda yang menyediakan WiFi.
+Antena Sectoral Jenis antena pemancar wifi yang mirip dengan antena omni ini mampu menampung 5 klien sekaligus. Antena ini mempunyai cakupan yang tidak begitu luas, tetapi mampu menjangkau jarak lebih jauh. Pada umumnya, antena ini dipasang secara vertikal dengan sectoral sudut hingga 120 derajat. Namun, tak jarang juga yang memasangnya secara horisontal. Antena sectoral ini biasanya digunakan oleh tower GSM HP.
+Antena Yagi. Prinsip kerja dari jenis antena pemancar wifi yang mempunyai bentuk seperti susunan tulang ikan ini hampir sama dengan antena grid. Cakupan yang dimilikinya hanya searah sehingga harus diarahkan pada antena pemancar di tempat lain. Perbedaan mencolok antara antena yagi dan grid terletak pada bentuk dan penggunaannya. Tidak seperti antena grid, antena yagi terdiri dari tiga bagian, yaitu driven, reflector, dan director. Antena yagi juga sangat jarang digunakan dalam sebuah jaringan.
+Antena PVC. Jenis antena pemancar wifi ini terbuat dari pipa PVC yang dilapisi alumunium foil. Tak heran jika antena ini tidak akan berkarat meskipun dipasang di luar ruangan. Keunggulan lainnya adalah tahan terhadap berbagai cuaca serta mudah saat dipasang. Sayangnya, antena ini hanya bisa mencakup sinyal dalam jarak dekat, sekitar 200 hingga 300 meter saja.
+Antena 8 Quad. Pada dasarnya, jenis antena pemancar wifi ini merupakan bagian dari antena sectoral. Sebab, pola radiasinya masih dalam satu arah jika dibuat sudut arah yang lebar. Biasanya, antena ini sering digunakan untuk antena access point saat klien berada di sebuah area.
+Antena Wajan Bolic. Sesuai namanya, jenis antena pemancar wifi mirip parabola, di mana bahan untuk parabolic discnya menggunakan wajan. Antena ini digunakan untuk memperkuat sinyal yang berasal dari hotspot dengan jarak jauh dan susah ditangkap USB wireless adapter.
+
+
+== Keamanan ==
+
+Masalah utama dalam keamanan jaringan nirkabel adalah akses yang lebih mudah ke jaringan dibandingkan dengan jaringan kabel tradisional seperti Ethernet. Pada jaringan kabel, seseorang harus mendapatkan akses ke gedung (menghubungkan secara fisik ke jaringan internal) atau menembus firewall eksternal. Untuk mengakses Wi-Fi, seseorang hanya perlu berada dalam jangkauan jaringan Wi-Fi. Sebagian besar jaringan bisnis melindungi data dan sistem sensitif dengan mencoba melarang akses eksternal. Mengaktifkan konektivitas nirkabel dapat mengurangi keamanan jika jaringannya menggunakan enkripsi yang tidak memadai atau tidak ada enkripsi sama sekali.
+Seorang penyerang yang telah mendapatkan akses ke router jaringan Wi-Fi dapat melancarkan serangan DNS spoofing terhadap pengguna lain di jaringan dengan memalsukan tanggapan sebelum server DNS yang diminta memiliki kesempatan untuk menjawab.
+
+
+=== Metode keamanan ===
+Salah satu langkah umum untuk mencegah pengguna yang tidak berwenang adalah menyembunyikan nama titik akses dengan menonaktifkan penyiaran SSID. Walaupun efektif terhadap pengguna awam, metode ini tidak efektif sebagai metode keamanan karena SSID tetap disiarkan secara terbuka sebagai respons terhadap permintaan SSID dari klien. Metode lain adalah hanya mengizinkan hubungan dari komputer dengan alamat MAC yang dikenal, namun penyadap yang tekun mungkin dapat terhubung dengan jaringan dengan memalsukan alamat yang diizinkan.
+Enkripsi Wired Equivalent Privacy/Privasi Setara Kabel (WEP) dirancang untuk melindungi dari penyadapan kasual, tetapi kini tidak lagi dianggap aman. Alat seperti AirSnort atau Aircrack-ng dapat dengan cepat memulihkan kunci enkripsi WEP. Karena kelemahan WEP, Wi-Fi Alliance menyetujui Wi-Fi Protected Access/Akses Terlindungi Wi-Fi (WPA) yang menggunakan TKIP. WPA dirancang khusus untuk bekerja dengan perangkat lama melalui pembaruan firmware. Meskipun lebih aman daripada WEP, WPA memiliki kerentanan yang diketahui.
+WPA2 yang lebih aman, yang menggunakan Standar Enkripsi Lanjutan, diperkenalkan pada tahun 2004 dan didukung oleh sebagian besar perangkat Wi-Fi baru. WPA2 sepenuhnya kompatibel dengan WPA. Pada tahun 2017, celah dalam protokol WPA2 ditemukan, memungkinkan serangan pengulangan kunci, yang dikenal sebagai KRACK.
+
+Sebuah kelemahan dalam fitur yang ditambahkan ke Wi-Fi pada tahun 2007, yang disebut Wi-Fi Protected Setup (WPS), memungkinkan keamanan WPA dan WPA2 diabaikan. Satu-satunya solusi hingga 2011 adalah mematikan Wi-Fi Protected Setup, yang tidak selalu mungkin dilakukan.
+Jaringan pribadi virtual (VPN) dapat digunakan untuk meningkatkan kerahasiaan data yang dikirim melalui jaringan Wi-Fi, terutama jaringan Wi-Fi publik.
+Sebuah URI yang menggunakan skema Wi-Fi dapat menentukan SSID, jenis enkripsi, kata sandi/frasa sandi, dan apakah SSID disembunyikan atau tidak, sehingga pengguna dapat menjalin koneksi Wi-Fi dari kode QR, misalnya, untuk bergabung dengan jaringan tanpa harus memasukkan data secara manual. Format serupa MeCard didukung oleh Android dan iOS 11+.
+
+Format umum: WIFI:S:<SSID>;T:<WEP|WPA|blank>;P:<PASSWORD>;H:<true|false|blank>;
+Contoh WIFI:S:MySSID;T:WPA;P:MyPassW0rd;;
+
+
+=== Risiko keamanan data ===
+Titik akses Wi-Fi biasanya secara default menggunakan mode tanpa enkripsi (terbuka). Pengguna pemula mendapatkan manfaat dari perangkat nol-konfigurasi yang bekerja dari pabrikan, tetapi ini tidak mengaktifkan keamanan nirkabel apa pun, sehingga memberikan akses nirkabel terbuka ke LAN. Untuk menyalakan keamanan, pengguna harus mengatur perangkat, biasanya melalui antarmuka pengguna grafis (GUI) perangkat lunak. Pada jaringan Wi-Fi yang tidak terenkripsi, perangkat yang terhubung dapat memantau dan merekam data (termasuk informasi pribadi). Jaringan semacam ini hanya dapat diamankan menggunakan metode perlindungan lain, seperti VPN, atau Protokol Transfer Hiperteks melalui Keamanan Lapisan Transportasi (HTTPS).
+Standar enkripsi nirkabel yang lebih lama, Wired Equivalent Privacy (WEP), telah terbukti mudah diretas bahkan ketika dikonfigurasi dengan benar. Enkripsi Wi-Fi Protected Access (WPA), yang tersedia di perangkat sejak 2003, bertujuan untuk mengatasi masalah ini. Wi-Fi Protected Access 2 (WPA2), yang disahkan pada 2004, dipertimbangkan aman jika menggunakan frasa sandi yang kuat. Versi 2003 dari WPA tidak lagi dianggap aman sejak WPA2 menggantikannya pada 2004.
+Pada tahun 2018, WPA3 diumumkan sebagai pengganti WPA2, meningkatkan keamanan; ia meluncur pada 26 Juni.
+
+
+=== Piggybacking ===
+
+Piggybacking adalah penggunaan koneksi Internet nirkabel milik orang lain tanpa izin.
+Selama adopsi awal 802.11, penyediaan titik akses terbuka bagi siapa saja yang berada dalam jangkauan untuk digunakan dianjurkan untuk mengembangkan jaringan komunitas nirkabel, terutama karena rata-rata orang hanya menggunakan sedikit dari bandwidth mereka pada waktu tertentu.
+Pencatatan dan pemetaan titik akses orang lain untuk tujuan rekreasi dikenal sebagai wardriving. Memang, banyak titik akses dipasang secara sengaja tanpa keamanan agar dapat dipakai sebagai layanan gratis. Menyediakan akses ke koneksi Internet diri sendiri dengan cara ini dapat melanggar Ketentuan Layanan atau kontrak dengan penyedia layanan Internet (ISP). Aktivitas ini umumnya tidak dikenakan sanksi di sebagian besar yurisdiksi; namun, undang-undang dan putusan pengadilan bervariasi secara signifikan di seluruh dunia. Usulan untuk meninggalkan grafiti yang menggambarkan layanan yang tersedia disebut warchalking.
+Piggybacking sering terjadi secara tidak sengaja – pengguna yagn awam teknis mungkin tidak mengubah setelah bawaan titik akses yang "tidak aman" dan sistem operasi dapat diatur untuk terhubung secara otomatis ke jaringan nirkabel apa pun yang tersedia. Pengguna yang kebetulan menyalakan laptop di dekat titik akses mungkin menemukan bahwa komputernya telah bergabung dengan jaringan tanpa tanda terlihat apa pun. Selain itu, pengguna yang ingin terhubung dengan satu jaringan mungkin terbawa ke jaringan lain jika jaringan tersebut memiliki sinyal yang lebih kuat. Bersama dengan penemuan otomatis sumber daya jaringan lain (lihat DHCP dan Zeroconf), ini dapat menyebabkan pengguna nirkabel mengirim data sensitif ke perantara yang salah ketika mencari destinasi (lihat serangan man-in-the-middle). Misalnya, pengguna dapat secara tidak sengaja menggunakan jaringan tidak aman untuk masuk ke situs web, sehingga kredensial login menjadi tersedia bagi siapa saja yang mendengarkan, jika situs web tersebut menggunakan protokol yang tidak aman, seperti HTTP biasa tanpa TLS.
+Pada titik akses yang tidak aman, pengguna tidak berwenang dapat mendapatkan informasi keamanan (kata sandi pabrik atau PIN Wi-Fi Protected Setup) dari label pada titik akses nirkabel dan menggunakan informasi ini (atau terhubung melalui metode tombol Wi-Fi Protected Setup) untuk melakukan aktivitas yang tidak sah atau melanggar hukum.
+
+
+== Aspek sosial ==
+
+Akses Internet nirkabel menjadi bagian yang lebih tertanam dalam masyarakat. Ini telah mengubah cara masyarakat beroperasi dalam berbagai aspek.
+
+
+=== Pengaruh pada negara berkembang ===
+Hingga 2017 lebih dari setengah penduduk dunia tidak memiliki akses Internet, terutama wilayah pedesaan di negara berkembang. Teknologi yang telah diterapkan pada negara maju sering mahal dan boros energi. Ini mendorong negara-negara berkembang untuk menggunakan jaringan berteknologi rendah, seringkali menggunakan sumber daya energi terbarukan, sehingga menciptakan jaringan yang tahan terhadap gangguan seperti pemadaman listrik. Misalnya, pada tahun 2007, jaringan sepanjang 450-kilometer (280 mi) antara Cabo Pantoja dan Iquitos di Peru dibangun, di mana semua peralatan hanya ditenagai oleh panel surya. Jaringan Wi-Fi jarak jauh ini memiliki dua fungsi utama: menyediakan akses Internet bagi penduduk desa terpencil, dan memberi layanan kesehatan bagi komunitas terpencil. Untuk contoh terakhir, jaringan ini menghubungkan rumah sakit pusat di Iquitos dengan 15 pos medis yang dirancang untuk diagnosis jarak jauh.
+
+
+=== Kebiasaan bekerja ===
+Akses Wi-Fi di tempat umum seperti kafe atau taman memungkinkan orang, terutama pekerja lepas, bekerja jarak jauh. Walaupun ketersediaan Wi-Fi adalah faktor terpenting ketika memilih tempat bekerja (75% orang memilih tempat yang menyediakan Wi-Fi daripada yang tidak), faktor lain memengaruhi pemilihan titik akses Wi-Fi tertentu. Faktor-faktor tersebut meliputi ketersediaan sumber daya lain, seperti buku, lokasi tempat kerja, dan aspek sosial bertemu dengan orang lain di tempat yang sama. Selain itu, peningkatan jumlah orang yang bekerja di tempat umum menghasilkan lebih banyak pelanggan untuk usaha setempat, sehingga memberikan stimulus ekonomi bagi area tersebut.
+Selain itu, pada penelitian yang sama juga dicatat bahwa koneksi nirkabel memberikan lebih banyak kebebasan bergerak ketika bekerja. Baik saat bekerja di rumah atau di kantor, ini memungkinkan perpindahan antara ruang atau area yang berbeda. Di beberapa kantor (terutama kantor Cisco di New York), karyawan tidak memiliki meja kerja tetap namun dapat bekerja dari mana saja di kantor dengan menghubungkan laptop mereka ke titik akses Wi-Fi.
+
+
+=== Perumahan ===
+Internet telah menjadi bagian integral dari kehidupan. Hingga 2016, 81,9% rumah tangga Amerika memiliki akses Internet. Selain itu, 89% rumah tangga Amerika dengan broadband terhubung melalui teknologi nirkabel. 72,9% rumah tangga Amerika memiliki Wi-Fi.
+Jaringan Wi-Fi juga memengaruhi cara penataan ruang dalam pada rumah dan hotel. Misalnya, arsitek telah menyampaikan bahwa klien mereka tidak lagi menginginkan hanya satu ruangan sebagai kantor rumah mereka, tetapi ingin bekerja di dekat perapian atau memiliki kemungkinan untuk bekerja di ruangan yang berbeda. Ini bertentangan dengan gagasan arsitek sebelumnya mengenai penggunaan ruang yang mereka rancang. Selain itu, beberapa hotel telah mencatat bahwa tamu lebih memilih menginap di ruang tertentu karena mereka mendapatkan sinyal Wi-Fi yang lebih kuat.
+
+
+== Keselamatan ==
+
+World Health Organization (WHO) menyatakan, "tidak ada risiko setelah terpapar jaringan wi-fi tingkat rendah dan jangka panjang," dan United Kingdom Health Protection Agency melaporkan bahwa terpapar Wi-Fi selama setahun "sama seperti terpapar radiasi dari panggilan telepon genggam selama 20 menit".
+Sejumlah kecil pengguna Wi-Fi telah melaporkan masalah kesehatan setelah berkali-kali terpapar dan memakai Wi-Fi, meski belum ada publikasi mengenai dampak apa pun dalam studi buta rangkap. Sebuah studi yang melibatkan 725 orang penderita hipersensitivitas elektromagnetik mengaku tidak menemukan bukti atas klaim mereka.
+Sebuah studi berspekulasi bahwa "laptop (mode Wi-Fi) di pangkuan dekat buah zakar dapat menurunkan fertilitas pria". Studi lainnya menemukan memori kerja yang menurun di kalangan pria saat terpapar Wi-Fi.
+
+
+== Alternatif ==
+Beberapa teknologi nirkabel lain memberikan alternatif untuk Wi-Fi untuk berbagai kasus penggunaan:
+
+Bluetooth Low Energy, varian daya rendah dari Bluetooth
+Bluetooth, jaringan jarak pendek
+Jaringan seluler, digunakan oleh telepon seluler
+LoRa, untuk nirkabel jarak jauh berkecepatan rendah
+NearLink, standar teknologi nirkabel jarak pendek
+WiMAX, untuk memberikan konektivitas internet nirkabel jarak panjang
+Zigbee, protokol komunikasi daya rendah, berkecepatan rendah, jarak pendek
+Alternatif lain adalah "tanpa kabel baru", memanfaatkan kabel yang sudah ada:
+
+G.hn, yang menggunakan kabel rumah yang sudah ada, seperti kabel telepon dan saluran listrik
+Beberapa teknologi berkabel untuk jaringan komputer, yang memberikan alternatif yang layak untuk Wi-Fi:
+
+Ethernet over twisted pair

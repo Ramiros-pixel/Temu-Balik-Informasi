@@ -1,0 +1,1 @@
+Feedback sistem adalah respons yang ditampilkan aplikasi setelah pengguna melakukan suatu tindakan, seperti notifikasi sukses atau pesan galat. Umpan balik yang tepat waktu menghindarkan pengguna dari kebingungan tentang status proses. Banyak perusahaan teknologi menjadikan Feedback Sistem sebagai bagian dari standar kerja untuk menjaga kualitas pengalaman pengguna.

@@ -1,0 +1,3 @@
+Cara Kerja Sistem Rekomendasi AI
+
+Sistem rekomendasi menggunakan algoritma penyaringan kolaboratif dan berbasis konten untuk memprediksi barang, berita, atau hiburan yang paling diminati oleh setiap pengguna. Dengan menganalisis riwayat interaksi, durasi kunjungan, serta kesamaan profil antar pengguna, sistem mampu menyajikan saran yang terasa sangat personal. Teknologi ini terbukti efektif meningkatkan keterlibatan pengguna sekaligus mendorong pertumbuhan transaksi di platform digital.

@@ -1,0 +1,56 @@
+Peladen proksi
+
+Peladen proksi atau peladen pewali (bahasa Inggris: proxy server) adalah sebuah perantara (sistem komputer atau aplikasi) yang bertindak sebagai perantara permintaan dari klien mencari sumber daya dari server lain. Klien A terhubung ke server perantara, meminta beberapa layanan, seperti berkas, sambungan, laman, atau sumber daya lainnya, yang tersedia dari server yang berbeda. Server perantara mengevaluasi permintaan menurut aturan penyaringan. Sebagai contoh, mungkin penapis lalu lintas oleh alamat IP atau kaidah jejaring. Jika permintaan divalidasi oleh penapis, perantara menyediakan sumber daya dengan menghubungkan ke server yang relevan dan meminta layanan atas nama klien. Sebuah server perantara secara opsional dapat mengubah permohonan klien atau menanggapi di server, dan kadang-kadang mungkin melayani permintaan tanpa menghubungi server yang ditetapkan. Dalam hal ini, tanggapan yang tembolok (cache) dari server jarak jauh, dan selanjutnya kembali permintaan konten yang sama secara langsung.
+Peladen proksi bertindak sebagai gateway terhadap dunia Internet untuk setiap komputer klien. Peladen proksi tidak terlihat oleh komputer klien: seorang pengguna yang berinteraksi dengan Internet melalui sebuah proxy server tidak akan mengetahui bahwa sebuah proxy server sedang menangani request yang dilakukannya. Web server yang menerima request dari proxy server akan menafsirkan request-request tersebut seolah-olah request itu datang secara langsung dari komputer klien, bukan dari proxy server.
+Peladen proksi juga dapat digunakan untuk mengamankan jejaring pribadi yang dihubungkan ke sebuah jejaring publik (seperti halnya Internet). Peladen proksi memiliki lebih banyak fungsi daripada router yang memiliki fitur packet filtering karena memang peladen proksi beroperasi pada tingkat lebih tinggi dan memiliki kendali yang lebih menyeluruh terhadap akses jejaringan. Peladen proksi yang berfungsi sebagai sebuah "agen keamanan" untuk sebuah jejaring pribadi, umumnya dikenal sebagai firewall.
+
+
+== Tipe ==
+Sebuah peladen proksi dapat singgah di komputer lokal pengguna, atau pada suatu poin di antara komputer pengguna dan peladen tujuan pada Internet. Peladen proksi yang melewati permintaan dan tanggapan yang tidak dimodifikasi biasanya disebut gateway atau terkadang sebuah tunneling proxy. Sebuah proksi penerusan adalah sebuah Internet-facing proxy digunakan untuk menerima data dari sebuah jangkauan luas dari sumber (dalam kasus umum di manapun di internet). Sebuah proksi terbalik adalah biasanya sebuah internal-facing proxy digunakan sebagai front-end untuk mengendali dan melindungi akses ke sebuah peladen di sebuah jejaring pribadi. Sebuah proksi terbalik pada umumnya juga melakukan tugas-tugas seperti penyeimbangan beban, autentikasi, deskripsi and caching.
+
+
+=== Proksi terbuka ===
+
+Proksi terbuka adalah peladen proksi penerusan yang dapat diakses oleh semua pengguna Internet. Pada tahun 2008, ahli keamanan jaringan Gordon Lyon memperkirakan bahwa "ratusan ribu" proksi terbuka dioperasikan di Internet.
+
+Proksi anonim: Peladen ini mengungkapkan identitasnya sebagai peladen proksi tetapi tidak mengungkapkan alamat IP asal klien. Walaupun dengan tipe peladen ini dapat ditemukan dengan sangat mudah, ini dapat bermanfaat bagi beberapa pengguna karena menyembunyikan alamat IP asal.
+Proksi transparan: Peladen ini tidak hanya mengidentifikasi dirinya sebagai peladen proksi, tetapi dengan dukungan bidang header HTTP seperti X-Forwarded-For, alamat IP asal dapat diterima juga. Keuntungan utama menggunakan peladen jenis ini adalah kemampuannya untuk melakukan tembolok situs web agar pengambilan lebih cepat.
+
+
+=== Proksi terbalik ===
+
+Sebuah proksi terbalik (atau pengganti) adalah peladen proksi yang tampak bagi klien sebagai peladen biasa. Proksi terbalik meneruskan permintaan ke satu atau lebih peladen biasa yang menangani permintaan tersebut. Respon dari peladen asal dikembalikkan sebagaimana hal tersebut datang langsung dari peladen proksinya, meninggalkan klien tanpa pengetahuan tentang peladen asli. Proksi terbalik dipasang di sekitar satu atau lebih peladen web. Semua lalu lintas yang datang dari internet dan dengan sebuah tujuan dari salah satu peladen web tetangga berjalan melalui peladen proksi.
+
+
+== Pengunaan ==
+
+
+=== Meningkatkan performa ===
+Sebuah peladen proksi tembolok mempercepat permintaan layanan dengan mengambil konten yang disimpan dari permintaan sebelumnya yang dibuat oleh klien yang sama atau bahkan klien lain. Proksi tembolok menyimpan salinan lokal dari sumber daya yang sering kali diminta, memungkinkan organisasi besar mengurangi penggunaan dan biaya lebar data upstream secara signifikan, sekaligus meningkatkan kinerja secara signifikan. Kebanyakan ISP dan bisnis besar mempunyai proksi tembolok. Proxy tembolok adalah jenis peladen proksi pertama. Proksi web biasanya digunakan untuk menyimpan cache halaman web dari peladen web. Proksi caching yang diterapkan dengan buruk dapat menyebabkan masalah, seperti ketidakmampuan untuk menggunakan otentikasi pengguna.
+Sebuah proksi yang di desain untuk memitimigasi pranala spesifik yang terkait masalah dan degradasi adalah sebuah proxy Performance Enhancing Proxy (PEP). Ini biasanya digunakan untuk meningkatkan kinerja TCP ketika ada waktu bolak-balik yang tinggi atau paket hilang yang tinggi (seperti jaringan nirkabel atau telepon seluler); atau tautan yang sangat asimetris dengan kecepatan unggah dan unduh yang sangat berbeda. PEP dapat membuat banyak penggunaan yang efisien dari jaringan, misalnya dengan menggabungkan TCP ACK (tanggapan) atau mengompresi data yang dikirim pada lapisan aplikasi.
+
+
+=== Keamanan ===
+Sebuah proksi dapat memastikan struktur jaringan internal dari rahasia perusahaan dengan menggunakan Terjemahan Alamat Jaringan, yang dapat membantu keamanan jaringan internal. Hal ini membuat permintaan dari mesin dan pengguna di jaringan lokal menjadi anonim. Proksi juga dapat digabungkan dengan tembok api.
+Proksi yang tidak dikonfigurasi dengan benar dapat memberikan akses ke jaringan yang terisolasi dari Internet.
+
+
+=== Penggunaan berbahaya ===
+
+
+==== Broker pasar sekunder ====
+Broker pasar sekunder menggunakan peladen proksi web untuk menghindari pembatasan pembelian daring produk terbatas seperti sepatu kets terbatas atau tiket.
+
+Menjaga mesin, terutama untuk keamanan komputer.
+Menerapkan aturan pencapailaluan terhadap Internet atau isinya, mis. memblokir situs yang tak diinginkan.
+Menyediakan pelaporan penggunaan Internet karyawan perusahaan demi pelaporan pengujian.
+Melewati kendali keamanan/ortu.
+
+
+== Implementasi proksi ==
+
+
+=== Peladen proksi web ===
+Proksi web meneruskan permintaan HTTP. Permintaan dari klien sama dengan permintaan HTTP biasa, hanya saja URL lengkapnya yang diteruskan, bukan hanya jalurnya saja.Permintaan ini dikirim ke peladen proksi, proksinya membuat permintaan ditentukan dan mengembalikan respons.Beberapa proksi web mengizinkan metode HTTP CONNECT untuk mengatur penerusan data sewenang-wenang melalui koneksi; kebijakan umum adalah hanya meneruskan port 443 untuk mengizinkan lalu lintas HTTPS.
+Contoh proksi peladen web antara lain Apache (dengan mod_proxy atau Traffic Server), HAProxy, IIS dikonfigurasi sebagai proksi (misalnya, dengan Perutean Permintaan Aplikasi), Nginx, Privoxy, Squid, Varnish (hanya proksi terbalik), WinGate, Ziproxy, Tinyproxy, RabbIT dan Polipo.
+Untuk klien, masalah proksi peladen yang kompleks atau banyak diselesaikan oleh protokol konfigurasi otomatis Proksi server-klien (berkas PAC).

@@ -6,12 +6,12 @@ from docx import Document
 EKSTENSI = (".txt", ".pdf", ".doc", ".docx")
 
 def baca_txt(path: str) -> str:
-    with open(path, "r", encoding="utf-8") as f:
+    with open(path, "r", encoding="utf-8-sig") as f:
         return f.read()
 
 def baca_pdf(path):
     try:
-        reader =PdfReader(path)
+        reader = PdfReader(path)
         halaman = []
         for b in reader.pages:
             teks = b.extract_text() or ""
@@ -26,34 +26,61 @@ def baca_docx(path):
     return "\n".join(p.text for p in doc.paragraphs)
 
 def baca_doc(path):
-    with tempfile.TemporaryDirectory() as tmp:
-        subprocess.run(["soffice", "--heasless", "--convert-to", "docx","--outdir", tmp,path], check=True)
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            subprocess.run(
+                ["soffice", "--headless", "--convert-to", "docx", "--outdir", tmp, path],
+                check=True,
+            )
+            nama_docx = os.path.splitext(os.path.basename(path))[0] + ".docx"
+            hasil_docx = os.path.join(tmp, nama_docx)
+            if os.path.exists(hasil_docx):
+                return baca_docx(hasil_docx)
+    except Exception as e:
+        print("Gagal Membaca DOC:", e)
+    return ""
 
 
+def baca_dokumen(path: str):
+    """Membaca satu dokumen sesuai ekstensinya dan mengembalikan (format, isi)."""
+    nama_lower = path.lower()
+    if nama_lower.endswith(".txt"):
+        return "txt", baca_txt(path)
+    if nama_lower.endswith(".pdf"):
+        return "pdf", baca_pdf(path)
+    if nama_lower.endswith(".docx"):
+        return "docx", baca_docx(path)
+    if nama_lower.endswith(".doc"):
+        return "doc", baca_doc(path)
+    return None
 
-def baca_semua_dokumen(folder_path: str = "data/documents") -> list:
+
+def baca_semua_dokumen(
+    folder_path: str = "data/documents",
+    limit: int | None = None,
+    subfolder: str | None = None,
+) -> list:
     hasil = []
-    if not os.path.exists(folder_path):
+    target_folder = os.path.join(folder_path, subfolder) if subfolder else folder_path
+    if not os.path.isdir(target_folder):
         return hasil
-    for nama_file in os.listdir(folder_path):
-        full_path = os.path.join(folder_path, nama_file)
-        if nama_file.endswith(".txt"):
-            isi = baca_txt(full_path)
-            tipe_file = "txt"
-        elif nama_file.endswith(".pdf"):
-            isi = baca_pdf(full_path)
-            tipe_file = "pdf"
-        elif nama_file.endswith(".docx"):
-            isi = baca_docx(full_path)
-            tipe_file = "docx"
-        elif nama_file.endswith(".doc"):
-            isi = baca_doc(full_path)
-            tipe_file = "doc"
-        hasil.append({
-            "filename": nama_file,
-            "format": tipe_file,
-            "content": isi,
-        })
+
+    for root, dirs, files in os.walk(target_folder):
+        dirs.sort()
+        for nama_file in sorted(files):
+            full_path = os.path.join(root, nama_file)
+            dibaca = baca_dokumen(full_path)
+            if dibaca is None:
+                continue
+            tipe_file, isi = dibaca
+            rel_path = os.path.relpath(full_path, folder_path).replace("\\", "/")
+            hasil.append({
+                "filename": rel_path,
+                "format": tipe_file,
+                "content": isi,
+            })
+            if limit is not None and len(hasil) >= limit:
+                return hasil
     return hasil
 
 
@@ -61,9 +88,13 @@ def baca_file(folder):
     if not os.path.isdir(folder):
         return []
     hasil = []
-    for a in sorted(os.listdir(folder)):
-        if a.lower().endswith(EKSTENSI):
-            hasil.append(a)
+    for root, dirs, files in os.walk(folder):
+        dirs.sort()
+        for nama_file in sorted(files):
+            if nama_file.lower().endswith(EKSTENSI):
+                full_path = os.path.join(root, nama_file)
+                rel_path = os.path.relpath(full_path, folder).replace("\\", "/")
+                hasil.append(rel_path)
     return hasil
 
 

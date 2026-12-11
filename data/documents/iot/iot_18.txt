@@ -1,0 +1,1 @@
+TinyML adalah bidang yang menjalankan model machine learning berukuran sangat kecil langsung di mikrokontroler berdaya rendah. Dengan TinyML, perangkat IoT dapat mengenali kata kunci suara, gerakan, atau anomali getaran tanpa mengirim data mentah ke cloud. Hal ini menghemat energi, mempercepat respons, dan membantu menjaga privasi pengguna.

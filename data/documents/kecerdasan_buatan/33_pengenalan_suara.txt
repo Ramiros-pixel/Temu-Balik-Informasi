@@ -1,0 +1,3 @@
+Teknologi Pengenalan Suara (Speech Recognition)
+
+Pengenalan suara berbasis kecerdasan buatan memungkinkan perangkat mengubah gelombang audio percakapan manusia menjadi teks tertulis dengan tingkat akurasi yang tinggi. Teknologi ini mendukung fitur dikte otomatis, transkripsi rapat secara waktu nyata, hingga pengendalian perangkat rumah pintar hanya melalui perintah suara. Selain memudahkan aktivitas sehari-hari, pengenalan suara juga memberikan manfaat aksesibilitas besar bagi penyandang disabilitas.

@@ -1,0 +1,3 @@
+Etika dalam Pengembangan Kecerdasan Buatan
+
+Pengembangan kecerdasan buatan menuntut landasan etika yang kuat agar teknologi yang dihasilkan tetap berpihak pada kemanusiaan, keadilan, dan transparansi. Para pengembang perlu memastikan bahwa sistem otomatis tidak melanggar hak asasi manusia, tidak digunakan untuk manipulasi informasi, serta memiliki pertanggungjawaban yang jelas apabila terjadi kesalahan. Pedoman etika AI kini menjadi perhatian utama berbagai lembaga internasional, akademisi, dan perusahaan teknologi.

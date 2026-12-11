@@ -1,0 +1,3 @@
+AI pada Kendaraan Otonom
+
+Kendaraan otonom mengandalkan ekosistem kecerdasan buatan yang memadukan kamera, radar, dan sensor LiDAR untuk memetakan lingkungan jalan secara waktu nyata. Algoritma pengambilan keputusan memproses seluruh data sensor tersebut dalam hitungan milidetik guna menentukan kapan harus berakselerasi, mengerem, atau berpindah jalur dengan aman. Meski masih menghadapi tantangan regulasi dan cuaca ekstrem, teknologi ini berpotensi menekan angka kecelakaan akibat kelalaian manusia.

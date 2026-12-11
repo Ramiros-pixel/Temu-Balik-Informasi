@@ -1,0 +1,1 @@
+Sensor kelembapan mengukur kandungan uap air di udara atau kadar air di dalam tanah. Pada IoT pertanian, sensor kelembapan tanah memberi tahu petani kapan tanaman perlu disiram, sehingga air tidak terbuang percuma. Pada gudang penyimpanan, sensor yang sama menjaga barang agar tidak rusak akibat udara yang terlalu lembap.

@@ -1,0 +1,1 @@
+Responsive design adalah pendekatan perancangan yang membuat tampilan menyesuaikan diri dengan ukuran layar ponsel, tablet, maupun komputer. Dengan pendekatan ini, pengguna tetap mendapat pengalaman nyaman di berbagai perangkat tanpa perlu versi terpisah. Oleh sebab itu, pemahaman tentang Responsive Design penting dimiliki oleh setiap desainer dan pengembang produk digital.

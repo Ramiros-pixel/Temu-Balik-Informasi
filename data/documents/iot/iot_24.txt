@@ -1,0 +1,1 @@
+Mode deep sleep membuat mikrokontroler IoT mematikan hampir seluruh fungsinya dan hanya bangun pada interval tertentu untuk membaca sensor dan mengirim data. Pada ESP32, arus saat deep sleep dapat turun hingga beberapa mikroampere. Strategi sederhana ini sering menjadi cara paling efektif untuk memperpanjang umur baterai.

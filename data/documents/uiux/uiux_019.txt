@@ -1,0 +1,1 @@
+Komponen UI adalah elemen antarmuka yang dapat dipakai ulang seperti tombol, kartu, formulir, dan menu dropdown. Komponen yang terstandar mengurangi duplikasi pekerjaan dan menjaga kesamaan tampilan antarhalaman. Penerapan Komponen UI yang tepat pada akhirnya berkontribusi terhadap kualitas UI/UX secara keseluruhan.

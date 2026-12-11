@@ -1,0 +1,1 @@
+Regulasi perlindungan data memengaruhi cara IoT dikembangkan. Di Indonesia, Undang-Undang Pelindungan Data Pribadi Nomor 27 Tahun 2022 mengatur kewajiban pengendali data, sedangkan Uni Eropa memiliki GDPR yang berlaku sejak 2018. Produsen perangkat IoT yang mengumpulkan data pengguna harus mematuhi aturan tersebut.

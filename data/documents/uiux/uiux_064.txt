@@ -1,0 +1,1 @@
+Lean UX adalah metode yang menekankan hipotesis, eksperimen cepat, dan pembelajaran terus-menerus tanpa dokumentasi berlebihan. Tim dapat menghemat sumber daya karena fokus pada fitur yang terbukti bernilai bagi pengguna. Evaluasi berkala terhadap Lean UX membantu tim menyesuaikan desain dengan perubahan kebiasaan pengguna.

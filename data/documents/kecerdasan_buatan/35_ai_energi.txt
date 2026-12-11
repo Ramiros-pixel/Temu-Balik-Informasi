@@ -1,0 +1,3 @@
+Optimasi Energi dan Lingkungan dengan AI
+
+Kecerdasan buatan berkontribusi pada transisi energi bersih dengan memprediksi fluktuasi pasokan listrik dari pembangkit tenaga surya dan angin secara lebih presisi. Algoritma pengelolaan jaringan listrik pintar (smart grid) menyeimbangkan distribusi daya secara otomatis guna mengurangi pemborosan energi di perkotaan maupun kawasan industri. Selain itu, AI dimanfaatkan ilmuwan iklim untuk memodelkan pola cuaca ekstrem dan merancang strategi mitigasi bencana.

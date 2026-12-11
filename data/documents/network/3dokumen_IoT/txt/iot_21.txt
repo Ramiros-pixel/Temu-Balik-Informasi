@@ -1,0 +1,1 @@
+Enkripsi melindungi data IoT agar tidak dapat dibaca pihak yang tidak berwenang saat dikirim lewat jaringan. Protokol TLS dipakai untuk koneksi berbasis TCP seperti MQTT dan HTTP, sedangkan DTLS dipakai untuk koneksi berbasis UDP seperti CoAP. Tantangannya, proses enkripsi menambah beban komputasi dan konsumsi daya pada perangkat kecil.

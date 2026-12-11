@@ -1,0 +1,25 @@
+Topologi cincin
+
+Topologi cincin adalah topologi jaringan berbentuk rangkaian titik yang masing-masing terhubung ke dua titik lainnya, sedemikian sehingga membentuk jalur melingkar membentuk cincin.
+Pada Topologi cincin, masing-masing titik/node berfungsi sebagai repeater yang akan memperkuat sinyal disepanjang sirkulasinya, artinya masing-masing perangkat saling bekerjasama untuk menerima sinyal dari perangkat sebelumnya kemudian meneruskannya pada perangkat sesudahnya, proses menerima dan meneruskan sinyal data ini dibantu oleh TOKEN.
+TOKEN berisi informasi bersamaan dengan data yang berasal dari komputer sumber, token kemudian akan melewati titik/node dan akan memeriksa apakah informasi data tersebut digunakan oleh titik/node yang bersangkutan, jika ya maka token akan memberikan data yang diminta oleh node untuk kemudian kembali berjalan ke titik/node berikutnya dalam jaringan. Jika tidak maka token akan melewati titik/node sambil membawa data menuju ke titik/node berikutnya. proses ini akan terus berlangsung hingga sinyal data mencapi tujuannya.
+Dengan cara kerja seperti ini maka kekuatan sinyal dalam aliran data dapat terjaga. Kemampuan sinyal data dalam melakukan perjalanan disepanjang lingkaran adalah hal yang sangat vital dalam Topologi cincin.
+Pada topologi cincin, komunikasi data dapat terganggu jika satu titik mengalami gangguan. Jaringan FDDI mengantisipasi kelemahan ini dengan mengirim data searah jarum jam dan berlawanan dengan arah jarum jam secara bersamaan.
+Topologi ring digunakan dalam jaringan jauh saat komputer yang terhubung ke jaringan dalam jumlah yang banyak.
+
+
+== Kelebihan ==
+Mudah untuk dirancang dan diimplementasikan
+Memiliki performa yang lebih baik daripada topologi bus, bahkan untuk aliran data yang berat sekalipun.
+Mudah untuk melakukan konfigurasi ulang dan instalasi perangkat baru.
+Mudah untuk melakukan pelacakan dan pengisolasian kesalahan dalam jaringan karena menggunakan konfigurasi point to point
+Hemat kabel
+Tidak akan terjadi tabrakan pengiriman data (collision), karena pada satu waktu hanya satu node yang dapat mengirimkan data
+
+
+== Kekurangan ==
+Peka kesalahan, sehingga jika terdapat gangguan di suatu node mengakibatkan terganggunya seluruh jaringan. Namun hal ini dapat diantisipasi dengan menggunakan cincin ganda (dual ring).
+Pengembangan jaringan lebih kaku, karena memindahkan, menambah dan mengubah perangkat jaringan dan memengaruhi keseluruhan jaringan.
+Kinerja komunikasi dalam jaringan sangat tergantung pada jumlah titik/node yang terdapat pada jaringan.
+Lebih sulit untuk dikonfigurasi daripada Topologi bintang
+Diperlukan penanganan dan pengelolaan khusus bandles

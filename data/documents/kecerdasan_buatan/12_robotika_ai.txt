@@ -1,0 +1,3 @@
+Integrasi AI dalam Dunia Robotika
+
+Penggabungan kecerdasan buatan dengan robotika melahirkan mesin fisik yang tidak hanya mampu bergerak secara presisi, tetapi juga beradaptasi terhadap perubahan lingkungan di sekitarnya. Robot cerdas dilengkapi sensor visual dan algoritma perencanaan gerak agar dapat bekerja secara aman berdampingan dengan manusia di pabrik maupun gudang logistik. Di masa depan, kolaborasi ini diperkirakan akan semakin luas merambah sektor perawatan lansia dan eksplorasi ruang angkasa.

@@ -1,0 +1,1 @@
+Sensor gas seri MQ mendeteksi keberadaan gas tertentu, misalnya MQ-2 untuk asap dan LPG atau MQ-135 untuk kualitas udara. Dalam sistem IoT, pembacaan sensor dikirim ke server sehingga peringatan kebocoran gas dapat diterima lewat ponsel secara cepat. Penerapan ini penting untuk dapur, pabrik, dan laboratorium.

@@ -1,0 +1,3 @@
+Sejarah Singkat Kecerdasan Buatan
+
+Perjalanan kecerdasan buatan modern dimulai secara resmi pada Konferensi Dartmouth tahun 1956, ketika istilah Artificial Intelligence pertama kali diperkenalkan oleh John McCarthy dan rekan-rekannya. Sejak saat itu, bidang ini mengalami beberapa fase pasang surut yang dikenal sebagai musim panas dan musim dingin AI akibat keterbatasan daya komputasi pada masanya. Kebangkitan besar baru terjadi pada abad ke-21 berkat ketersediaan data dalam jumlah masif serta kemajuan pesat pada perangkat keras pemrosesan grafis.

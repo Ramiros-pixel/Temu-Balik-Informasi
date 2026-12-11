@@ -1,0 +1,1 @@
+Salah satu contoh paling awal perangkat yang terhubung ke jaringan adalah mesin penjual minuman Coca-Cola di Carnegie Mellon University pada awal 1980-an. Para mahasiswa memasang sensor sehingga stok dan suhu minuman dapat dicek dari komputer tanpa harus berjalan ke mesin. Eksperimen sederhana ini sering dianggap sebagai cikal bakal IoT.

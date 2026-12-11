@@ -1,0 +1,12 @@
+Spanning Tree Protocol
+
+Protokol Pohon Rentangan (bahasa Inggris: Spanning Tree Protocol (disingkat STP)) adalah protokol jaringan yang menjamin topologi jaringan bebas-perulangan untuk penghubung Eternet LAN. Fungsi dasar dari STP adalah untuk mencegah pengulangan penghubung dan radiasi siaran yang dihasilkan dari mereka. Spanning Tree juga memungkinkan desain jaringan untuk memasukkan link backup (redundan) untuk menyediakan jalur cadangan otomatis jika link aktif gagal, tanpa bahaya dari perulangan yang tidak diinginkan dalam jaringan, atau kebutuhan untuk panduan mengaktifkan / menonaktifkan link backup ini.
+Spanning Tree Protocol (STP) distandardisasi sebagai IEEE 802.1D. Seperti namanya, protokol ini bisa menciptakan spanning tree dalam jaringan bertautan dari lapisan layer 2 (biasanya switch ethernet), dan menonaktifkan link tersebut yang bukan bagian dari pohon rentang, meninggalkan jalur aktif tunggal antara dua node jaringan.
+STP ini berdasarkan algoritme yang ditemukan oleh Radia Perlman ketika bekerja untuk Digital Equipment Corporation.
+
+
+== Evolusi dan ekstensi ==
+Spanning Tree Protocol pertama ditemukan pada tahun 1985 di Digital Equipment Corporation oleh Radia Perlman. Pada tahun 1990, IEEE menerbitkan standar pertama untuk protokol sebagai 802.1D, berdasarkan algoritma yang dirancang oleh Perlman. Berikut
+versi diterbitkan pada tahun 1998 dan 2004, yang menggabungkan berbagai ekstensi.
+Meskipun tujuan standar adalah untuk mempromosikan menjalin kerja sama peralatan dari vendor yang berbeda, implementasi yang berbeda dari standar tidak dijamin untuk bekerja, misalnya karena perbedaan dalam pengaturan waktu default. IEEE mendorong vendor untuk menyediakan "Protocol Implementation Conformance Statement", menyatakan kemampuan dan pilihan yang telah dilaksanakan, untuk membantu pengguna menentukan apakah implementasi yang berbeda akan interwork dengan benar.
+Selain itu, awalnya Perlman terinspirasi Spanning Tree Protocol, yang disebut DEC STP, bukan standar dan berbeda dari versi IEEE pada format pesan serta pengaturan waktu. Beberapa penghubung melaksanakan kedua IEEE dan versi DEC dari Spanning Tree Protocol, tapi menjalin kerja sama dengan mereka dapat membuat masalah untuk administrator jaringan, seperti yang digambarkan oleh masalah yang dibahas dalam dokumen Cisco online (dalam jaringan).

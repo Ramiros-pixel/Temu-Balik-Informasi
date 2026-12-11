@@ -1,0 +1,1 @@
+Data sensor IoT berupa deret waktu, yaitu nilai yang tercatat berdasarkan urutan waktu. Basis data khusus seperti InfluxDB dan TimescaleDB dirancang untuk menyimpan dan mengambil data jenis ini secara efisien. Dengan basis data yang tepat, pengguna bisa menampilkan grafik suhu per menit atau mencari lonjakan konsumsi listrik dalam sekejap.

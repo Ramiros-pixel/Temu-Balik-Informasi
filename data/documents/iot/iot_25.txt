@@ -1,0 +1,1 @@
+Keamanan rumah juga dapat ditingkatkan dengan IoT, melalui kunci pintu pintar, sensor pintu dan jendela, serta kamera CCTV yang terhubung ke ponsel. Saat sensor mendeteksi gerakan mencurigakan, sistem mengirim notifikasi dan merekam video. Namun perangkat ini harus diamankan dengan kata sandi kuat agar tidak menjadi celah bagi peretas.

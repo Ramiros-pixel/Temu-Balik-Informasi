@@ -1,0 +1,3 @@
+Pembelajaran Penguatan (Reinforcement Learning)
+
+Reinforcement Learning adalah metode pelatihan agen kecerdasan buatan melalui mekanisme coba-coba yang disertai sistem hadiah dan hukuman di dalam suatu lingkungan. Agen belajar memilih serangkaian tindakan terbaik demi memaksimalkan total imbalan jangka panjang tanpa diberi instruksi langkah demi langkah. Pendekatan ini terbukti luar biasa dalam menguasai permainan strategi kompleks seperti catur dan Go, serta mengendalikan robotika modern.

@@ -1,0 +1,3 @@
+Peran AI dalam Bidang Kesehatan
+
+Di sektor kesehatan, kecerdasan buatan membantu tenaga medis menganalisis hasil pemindaian radiologi seperti MRI dan CT scan dengan kecepatan dan konsistensi tinggi. Selain membantu deteksi dini penyakit seperti kanker, AI juga mempercepat proses penemuan obat baru dengan mensimulasikan interaksi molekul secara komputasional. Penerapan ini bertujuan bukan untuk menggantikan dokter, melainkan memperkuat akurasi diagnosis serta efisiensi pelayanan pasien.

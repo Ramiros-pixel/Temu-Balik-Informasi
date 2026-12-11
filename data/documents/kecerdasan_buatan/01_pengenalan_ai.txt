@@ -1,0 +1,3 @@
+Pengenalan Kecerdasan Buatan
+
+Kecerdasan buatan atau Artificial Intelligence (AI) adalah cabang ilmu komputer yang berfokus pada pembuatan sistem dan mesin yang mampu meniru kemampuan kognitif manusia. Kemampuan tersebut mencakup proses belajar dari pengalaman, penalaran logis, pengenalan pola, hingga pengambilan keputusan secara mandiri. Di era digital saat ini, AI telah berevolusi dari sekadar konsep teoretis menjadi teknologi inti yang menopang berbagai aspek kehidupan sehari-hari.

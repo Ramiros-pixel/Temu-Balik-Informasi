@@ -1,0 +1,3 @@
+Analisis Performa Olahraga dengan AI
+
+Pelatih dan analis olahraga memanfaatkan kecerdasan buatan untuk membedah rekaman pertandingan, melacak pergerakan atlet, dan mengevaluasi efektivitas taktik secara kuantitatif. Sensor biometrik yang dipadukan dengan model prediktif membantu tim medis memantau tingkat kelelahan pemain sehingga risiko cedera serius dapat dicegah lebih awal. Inovasi ini menjadikan persiapan kompetisi olahraga profesional semakin ilmiah dan berbasis data.

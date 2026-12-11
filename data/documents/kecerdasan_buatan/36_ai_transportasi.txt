@@ -1,0 +1,3 @@
+Sistem Transportasi Cerdas Berbasis AI
+
+Di luar kendaraan otonom, kecerdasan buatan berperan besar dalam mengoptimalkan sistem manajemen lalu lintas perkotaan melalui pengaturan lampu merah yang adaptif terhadap kepadatan kendaraan. Algoritma navigasi memanfaatkan data pergerakan waktu nyata untuk mengarahkan pengendara melalui rute tercepat serta memprediksi waktu kedatangan transportasi umum secara akurat. Penerapan ini membantu mengurangi kemacetan, menghemat bahan bakar, dan menekan emisi karbon.

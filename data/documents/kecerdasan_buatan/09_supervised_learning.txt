@@ -1,0 +1,3 @@
+Pembelajaran Terawasi (Supervised Learning)
+
+Supervised Learning adalah paradigma pembelajaran mesin di mana model dilatih menggunakan kumpulan data yang sudah diberi label jawaban yang benar. Selama proses pelatihan, algoritma membandingkan prediksinya dengan label asli dan terus menyesuaikan bobot internalnya untuk memperkecil tingkat kesalahan. Pendekatan ini sangat efektif untuk tugas-tugas seperti klasifikasi email spam, prediksi harga properti, dan diagnosis penyakit berbasis data historis.

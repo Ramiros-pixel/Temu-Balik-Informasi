@@ -1,0 +1,1 @@
+Kecepatan halaman adalah seberapa cepat konten sebuah situs tampil dan dapat digunakan setelah pengguna membuka tautan. Halaman yang lambat membuat pengunjung pergi sehingga optimasi gambar dan kode sangat penting. Oleh sebab itu, pemahaman tentang Kecepatan Halaman penting dimiliki oleh setiap desainer dan pengembang produk digital.

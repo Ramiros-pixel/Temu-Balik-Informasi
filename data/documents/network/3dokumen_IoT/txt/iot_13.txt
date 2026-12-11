@@ -1,0 +1,1 @@
+NB-IoT (Narrowband IoT) adalah teknologi jaringan seluler berdaya rendah yang distandarkan oleh 3GPP dan memakai lebar pita sekitar 180 kHz. Keunggulannya adalah jangkauan yang baik sampai ke dalam gedung dan basement serta kemampuan melayani banyak perangkat. NB-IoT cocok untuk meteran air dan listrik pintar.

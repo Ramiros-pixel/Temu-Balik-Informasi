@@ -48,3 +48,14 @@ for i, hasil in enumerate(hasil_bm25, start=1):
         f"{i}. {hasil['doc_id']} "
         f"| Skor: {hasil['score']:.6f}"
     )
+
+
+print("\n=== HASIL RECIPROCAL RANK FUSION (RRF) ===")
+
+hasil_rrf = engine.search_rrf(query)
+
+for i, hasil in enumerate(hasil_rrf, start=1):
+    print(
+        f"{i}. {hasil['doc_id']} "
+        f"| Skor: {hasil['score']:.6f}"
+    )

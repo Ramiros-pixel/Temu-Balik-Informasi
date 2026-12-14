@@ -13,6 +13,7 @@ import math
 from collections import Counter
 
 from .preprocessor import preprocess_teks
+from .stemming import stem_daftar
 
 
 class RetrievalEngine:
@@ -45,7 +46,7 @@ class RetrievalEngine:
         fungsi preprocessing yang sama dengan dokumen.
         """
         hasil = preprocess_teks(query)
-        return hasil["filtering"]
+        return stem_daftar(hasil["filtering"])
 
     def build_index(self):
         """
@@ -66,7 +67,7 @@ class RetrievalEngine:
         for doc_id, text in self.documents.items():
 
             hasil = preprocess_teks(text)
-            tokens = hasil["filtering"]
+            tokens = stem_daftar(hasil["filtering"])
 
             self.doc_tokens[doc_id] = tokens
             self.term_frequency[doc_id] = Counter(tokens)

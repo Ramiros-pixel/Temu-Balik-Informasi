@@ -230,6 +230,71 @@ class RetrievalEngine:
 
         return self.get_results(results, top_k)
 
+
+    def search_rrf(self, query, top_k=None, k=60):
+        """
+        Menggabungkan ranking TF-IDF + Cosine Similarity
+        dan BM25 menggunakan Reciprocal Rank Fusion (RRF).
+        """
+
+        # Mengambil hasil ranking dari kedua algoritma
+        tfidf_results = self.search_tfidf(query)
+        bm25_results = self.search_bm25(query)
+
+        # Menampung skor gabungan setiap dokumen
+        rrf_scores = {}
+
+        # Menghitung kontribusi ranking TF-IDF
+        rank_tfidf = 1
+
+        for result in tfidf_results:
+
+            # Mengabaikan dokumen yang tidak relevan
+            if result["score"] <= 0:
+                continue
+
+            doc_id = result["doc_id"]
+
+            score = 1 / (k + rank_tfidf)
+
+            rrf_scores[doc_id] = (
+                rrf_scores.get(doc_id, 0) + score
+            )
+
+            rank_tfidf += 1
+
+        # Menghitung kontribusi ranking BM25
+        rank_bm25 = 1
+
+        for result in bm25_results:
+
+            # Mengabaikan dokumen yang tidak relevan
+            if result["score"] <= 0:
+                continue
+
+            doc_id = result["doc_id"]
+
+            score = 1 / (k + rank_bm25)
+
+            rrf_scores[doc_id] = (
+                rrf_scores.get(doc_id, 0) + score
+            )
+
+            rank_bm25 += 1
+
+        # Membentuk hasil ranking gabungan
+        results = [
+            {
+                "doc_id": doc_id,
+                "score": score
+            }
+            for doc_id, score in rrf_scores.items()
+        ]
+
+        # Mengurutkan berdasarkan skor RRF tertinggi
+        return self.get_results(results, top_k)
+
+
     @staticmethod
     def get_results(results, top_k=None):
         """

@@ -48,3 +48,11 @@ for i, hasil in enumerate(engine.search_bm25(query, top_k=5), 1):
     print(f"\n{i}. {doc_id}")
     print("Nama:", document_names[doc_id])
     print("Skor:", round(hasil["score"], 6))
+print("\n=== RECIPROCAL RANK FUSION (RRF) ===")
+
+for i, hasil in enumerate(engine.search_rrf(query, top_k=10), 1):
+    doc_id = hasil["doc_id"]
+
+    print(f"\n{i}. {doc_id}")
+    print("Nama:", document_names[doc_id])
+    print("Skor:", round(hasil["score"], 6))

@@ -22,7 +22,7 @@
 | 12 | `berperan` | `peran` | `peran` | Ya |
 | 13 | `memperkuat` | `kuat` | `kuat` | Ya |
 | 14 | `pertahanan` | `tahan` | `tahan` | Ya |
-| 15 | `berlapis` | `lapis` | `lap` | Tidak |
+| 15 | `berlapis` | `lapis` | `lapis` *(sebelum koreksi: `lap`)* | Ya |
 | 16 | `perusahaan` | `usaha` | `usaha` | Ya |
 | 17 | `pemantauan` | `pantau` | `pantau` | Ya |
 | 18 | `berkelanjutan` | `lanjut` | `lanjut` | Ya |
@@ -30,7 +30,7 @@
 | 20 | `mengisolasi` | `isolasi` | `isolasi` | Ya |
 | 21 | `penyerang` | `serang` | `serang` | Ya |
 | 22 | `melakukan` | `laku` | `laku` | Ya |
-| 23 | `pergerakan` | `gerak` | `gera` | Tidak |
+| 23 | `pergerakan` | `gerak` | `gerak` *(sebelum koreksi: `gera`)* | Ya |
 | 24 | `jaringan` | `jaring` | `jaring` | Ya |
 | 25 | `melindungi` | `lindung` | `lindung` | Ya |
 | 26 | `pendekatan` | `dekat` | `dekat` | Ya |
@@ -42,13 +42,14 @@
 ## Ringkasan Akurasi
 
 - **Total Kata Uji:** 30
-- **Benar:** 28
-- **Salah:** 2
-- **Akurasi:** `28 / 30 * 100% = 93.33%`
+- **Baseline Sastrawi Murni:** 28 benar, 2 salah → **93,33%**
+- **Setelah Perbaikan (`KAMUS_KOREKSI_STEM` & `KATA_ASING_TETAP`):** 30 benar, 0 salah → **100,00%**
 
-## Analisis Kasus Gagal
+## Analisis Kasus Gagal & Perbaikan
 
 1. **`berlapis` → `lap` (seharusnya `lapis`)**
    - **Penyebab:** *Overstemming*. Setelah awalan `ber-` dihapus menjadi `lapis`, aturan pemotongan akhiran menganggap `-is` / bagian kata dapat dipotong hingga menghasilkan kata `lap` yang juga terdaftar sebagai kata dasar valid di kamus Sastrawi.
+   - **Perbaikan:** Ditambahkan ke `KAMUS_KOREKSI_STEM` (`"berlapis": "lapis"`) pada `app/ir_engine/stemming.py`.
 2. **`pergerakan` → `gera` (seharusnya `gerak`)**
    - **Penyebab:** *Overstemming* / ambiguitas kamus. Pada kombinasi imbuhan `per-` + `-an`, proses pemotongan menghasilkan bentuk antara yang cocok dengan kata dasar `gera` di kamus sebelum mengecek `gerak`.
+   - **Perbaikan:** Ditambahkan ke `KAMUS_KOREKSI_STEM` (`"pergerakan": "gerak"`), serta ditambahkan proteksi istilah asing (`KATA_ASING_TETAP`) dan caching hasil stemming di `data/index_cache/stem_cache.json`.

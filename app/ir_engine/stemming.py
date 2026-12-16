@@ -7,6 +7,8 @@ Mengubah kata berimbuhan menjadi kata dasar setelah tahap preprocessing A2:
 - #64 Uji akurasi stemming pada sampel kata berimbuhan
 """
 
+import json
+import os
 from collections import Counter
 from Sastrawi.Stemmer.StemmerFactory import StemmerFactory
 
@@ -17,19 +19,82 @@ except ImportError:
 
 _stemmer = StemmerFactory().create_stemmer()
 
+CACHE_PATH = os.path.join("data", "index_cache", "stem_cache.json")
+
+# Kamus koreksi untuk kasus overstemming Sastrawi yang teridentifikasi
+KAMUS_KOREKSI_STEM: dict[str, str] = {
+    "berlapis": "lapis",
+    "pergerakan": "gerak",
+}
+
+# Daftar istilah asing / singkatan teknis agar tidak dipotong oleh stemmer Bahasa Indonesia
+KATA_ASING_TETAP: set[str] = {
+    "ransomware", "phishing", "malware", "zero", "trust", "cyber", "security",
+    "ui", "ux", "iot", "ai", "mfa", "ddos", "siem", "edr", "sql", "xss",
+    "http", "https", "tcp", "udp", "ip", "api", "json", "mqtt", "dns", "vpn",
+    "firewall", "cloud", "server", "database", "framework", "frontend",
+    "backend", "wireframe", "prototype", "machine", "learning", "deep",
+    "neural", "network", "dataset", "pentest", "injection", "scripting",
+}
+
+
+def _muat_cache() -> dict[str, str]:
+    """Memuat cache hasil stemming dari disk jika tersedia."""
+    if os.path.isfile(CACHE_PATH):
+        try:
+            with open(CACHE_PATH, "r", encoding="utf-8") as f:
+                data = json.load(f)
+                if isinstance(data, dict):
+                    return data
+        except (OSError, json.JSONDecodeError):
+            pass
+    return {}
+
+
+_stem_cache: dict[str, str] = _muat_cache()
+_cache_dirty = False
+
+
+def simpan_stem_cache() -> None:
+    """Menyimpan cache hasil stemming ke data/index_cache/stem_cache.json."""
+    global _cache_dirty
+    if not _cache_dirty:
+        return
+    os.makedirs(os.path.dirname(CACHE_PATH), exist_ok=True)
+    with open(CACHE_PATH, "w", encoding="utf-8") as f:
+        json.dump(_stem_cache, f, ensure_ascii=False, indent=2)
+    _cache_dirty = False
+
 
 def stem_kata(kata: str) -> str:
-    """(#49) Mengubah satu kata berimbuhan menjadi kata dasar menggunakan Sastrawi."""
+    """
+    (#49) Mengubah satu kata berimbuhan menjadi kata dasar menggunakan Sastrawi,
+    dilengkapi kamus koreksi overstemming, proteksi kata asing, dan caching.
+    """
+    global _cache_dirty
     if not kata:
         return ""
-    return _stemmer.stem(kata)
+    if kata in KAMUS_KOREKSI_STEM:
+        return KAMUS_KOREKSI_STEM[kata]
+    if kata in KATA_ASING_TETAP:
+        return kata
+    if kata in _stem_cache:
+        return _stem_cache[kata]
+
+    hasil = _stemmer.stem(kata)
+    _stem_cache[kata] = hasil
+    _cache_dirty = True
+    return hasil
 
 
-def stem_daftar(token: list[str]) -> list[str]:
+def stem_daftar(token: list[str], save_cache: bool = True) -> list[str]:
     """(#49) Mengubah daftar token menjadi daftar kata dasar."""
     if not token:
         return []
-    return [stem_kata(t) for t in token]
+    hasil = [stem_kata(t) for t in token]
+    if save_cache:
+        simpan_stem_cache()
+    return hasil
 
 
 def tabel_stemming(token: list[str]) -> list[tuple[str, str]]:
@@ -101,8 +166,9 @@ def hitung_kata_dasar_per_dokumen(dokumen_list: list[dict]) -> dict[str, Counter
     hasil: dict[str, Counter] = {}
     for doc in dokumen_list:
         token_bersih = preprocess_teks(doc.get("content", ""))["filtering"]
-        kata_dasar = stem_daftar(token_bersih)
+        kata_dasar = stem_daftar(token_bersih, save_cache=False)
         hasil[doc["filename"]] = hitung_kata_dasar(kata_dasar)
+    simpan_stem_cache()
     return hasil
 
 

@@ -1,6 +1,5 @@
 import os, subprocess, tempfile
 from pypdf import PdfReader
-
 from docx import Document
 
 EKSTENSI = (".txt", ".pdf", ".doc", ".docx")

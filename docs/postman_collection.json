@@ -1,0 +1,1345 @@
+{
+  "info": {
+    "_postman_id": "a7f3c8d1-5b2e-4e90-9f12-3c8a4b7d9e01",
+    "name": "Temu Balik Informasi - Backend API Tests",
+    "description": "Koleksi Postman untuk menguji seluruh endpoint backend Sistem Temu Balik Informasi (Reader, Preprocessing A2, Stemming A3, Retrieval Engine A4, dan pengujian validasi error).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:5000",
+      "type": "string"
+    },
+    {
+      "key": "sample_file",
+      "value": "cyber_security/artikel_keamanan_siber_01.txt",
+      "type": "string"
+    },
+    {
+      "key": "folder",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "query",
+      "value": "Artificial Intelligence dan Machine Learning",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. Documents & Files (A1)",
+      "description": "Endpoint pembacaan daftar file dan isi dokumen dari folder dataset.",
+      "item": [
+        {
+          "name": "GET Daftar File Dokumen",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Response memiliki total dan files', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json).to.have.property('total').that.is.a('number');",
+                  "    pm.expect(json).to.have.property('files').that.is.an('array');",
+                  "    if (json.files.length > 0) {",
+                  "        pm.collectionVariables.set('sample_file', json.files[0]);",
+                  "    }",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/files",
+              "host": ["{{base_url}}"],
+              "path": ["api", "files"]
+            }
+          }
+        },
+        {
+          "name": "GET Semua Dokumen (limit=5)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Response memiliki total dan documents', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json).to.have.property('total').that.is.a('number');",
+                  "    pm.expect(json).to.have.property('documents').that.is.an('array');",
+                  "    pm.expect(json.documents.length).to.be.at.most(5);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/documents?limit=5",
+              "host": ["{{base_url}}"],
+              "path": ["api", "documents"],
+              "query": [
+                { "key": "limit", "value": "5" },
+                { "key": "folder", "value": "{{folder}}", "disabled": true }
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET Satu Dokumen",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200 jika file ada atau 404 jika dataset kosong', function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 404]);",
+                  "});",
+                  "if (pm.response.code === 200) {",
+                  "    pm.test('Struktur dokumen valid', function () {",
+                  "        const json = pm.response.json();",
+                  "        pm.expect(json).to.have.all.keys('filename', 'format', 'content');",
+                  "    });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/documents/{{sample_file}}",
+              "host": ["{{base_url}}"],
+              "path": ["api", "documents", "{{sample_file}}"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "2. Preprocessing Non-Stemming (A2)",
+      "description": "Endpoint preprocessing lengkap dan per-tahap (case folding, tokenizing, filtering stopword).",
+      "item": [
+        {
+          "name": "GET Preprocess Teks Lengkap",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Semua tahap preprocessing tersedia', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json).to.have.property('case_folding');",
+                  "    pm.expect(json).to.have.property('tokenizing').that.is.an('array');",
+                  "    pm.expect(json).to.have.property('filtering').that.is.an('array');",
+                  "    pm.expect(json).to.have.property('stopword_terhapus').that.is.an('array');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/preprocess?text=Pada tahun 2026, Sistem Keamanan Siber dan AI melindungi data pengguna!",
+              "host": ["{{base_url}}"],
+              "path": ["api", "preprocess"],
+              "query": [
+                {
+                  "key": "text",
+                  "value": "Pada tahun 2026, Sistem Keamanan Siber dan AI melindungi data pengguna!"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST Preprocess Teks Lengkap",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Stopword berhasil dibuang', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json.filtering).to.not.include('dan');",
+                  "    pm.expect(json.filtering).to.include('sistem');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"text\": \"Pada tahun 2026, Sistem Keamanan Siber (Cyber Security) dan AI sangat dibutuhkan untuk melindungi data pengguna!\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/preprocess",
+              "host": ["{{base_url}}"],
+              "path": ["api", "preprocess"]
+            }
+          }
+        },
+        {
+          "name": "GET Preprocess Semua Dokumen",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Response memiliki total dan documents', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json).to.have.property('total').that.is.a('number');",
+                  "    pm.expect(json).to.have.property('documents').that.is.an('array');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/preprocess/documents?limit=5",
+              "host": ["{{base_url}}"],
+              "path": ["api", "preprocess", "documents"],
+              "query": [
+                { "key": "limit", "value": "5" },
+                { "key": "folder", "value": "{{folder}}", "disabled": true }
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET Preprocess Satu Dokumen",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200 jika file ada atau 404 jika dataset kosong', function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 404]);",
+                  "});",
+                  "if (pm.response.code === 200) {",
+                  "    pm.test('Hasil preprocessing dokumen valid', function () {",
+                  "        const json = pm.response.json();",
+                  "        pm.expect(json).to.have.property('preprocessing');",
+                  "    });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/preprocess/documents/{{sample_file}}",
+              "host": ["{{base_url}}"],
+              "path": ["api", "preprocess", "documents", "{{sample_file}}"]
+            }
+          }
+        },
+        {
+          "name": "GET Daftar Stopwords",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Stopwords tidak kosong dan berisi kata umum', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json.total).to.be.above(100);",
+                  "    pm.expect(json.stopwords).to.include('dan');",
+                  "    pm.expect(json.stopwords).to.include('yang');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/preprocess/stopwords",
+              "host": ["{{base_url}}"],
+              "path": ["api", "preprocess", "stopwords"]
+            }
+          }
+        },
+        {
+          "name": "POST Case Folding",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Hasil case folding bersih dan huruf kecil', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json.case_folding).to.eql('ui ux dan ai');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"text\": \"UI/UX dan AI 2026!!!\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/preprocess/case-folding",
+              "host": ["{{base_url}}"],
+              "path": ["api", "preprocess", "case-folding"]
+            }
+          }
+        },
+        {
+          "name": "POST Tokenizing",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Teks dipecah menjadi token dengan benar', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json.tokens).to.eql(['sistem', 'keamanan', 'siber']);",
+                  "    pm.expect(json.jumlah_token).to.eql(3);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"text\": \"sistem keamanan siber\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/preprocess/tokenizing",
+              "host": ["{{base_url}}"],
+              "path": ["api", "preprocess", "tokenizing"]
+            }
+          }
+        },
+        {
+          "name": "POST Filtering Stopword (Default)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Stopword dihapus dari daftar token', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json.tokens_hasil).to.eql(['sistem', 'keamanan', 'siber']);",
+                  "    pm.expect(json.jumlah_stopword_terhapus).to.eql(2);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"tokens\": [\"sistem\", \"dan\", \"keamanan\", \"yang\", \"siber\"]\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/preprocess/filtering",
+              "host": ["{{base_url}}"],
+              "path": ["api", "preprocess", "filtering"]
+            }
+          }
+        },
+        {
+          "name": "POST Filtering Stopword (Custom Stopwords)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Custom stopword berhasil diterapkan', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json.tokens_hasil).to.eql(['keamanan', 'siber']);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"tokens\": [\"sistem\", \"keamanan\", \"siber\"],\n  \"stopwords\": [\"sistem\"]\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/preprocess/filtering",
+              "host": ["{{base_url}}"],
+              "path": ["api", "preprocess", "filtering"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "3. Stemming Sastrawi (A3)",
+      "description": "Endpoint stemming teks, dokumen, satu kata, list token, frekuensi per dokumen, dan uji akurasi.",
+      "item": [
+        {
+          "name": "POST Stemming Teks",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Hasil stemming lengkap', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json).to.have.property('kata_dasar').that.is.an('array');",
+                  "    pm.expect(json).to.have.property('tabel_stemming').that.is.an('array');",
+                  "    pm.expect(json).to.have.property('top_kata_dasar').that.is.an('array');",
+                  "    pm.expect(json.kata_dasar).to.include('ajar');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"text\": \"Pembelajaran daring meningkatkan kebutuhan keamanan jaringan dan penelitian kecerdasan buatan.\",\n  \"top\": 5\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/stemming",
+              "host": ["{{base_url}}"],
+              "path": ["api", "stemming"]
+            }
+          }
+        },
+        {
+          "name": "GET Stemming Semua Dokumen",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Response memiliki total dan documents', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json).to.have.property('total').that.is.a('number');",
+                  "    pm.expect(json).to.have.property('documents').that.is.an('array');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/stemming/documents?limit=5&top=10",
+              "host": ["{{base_url}}"],
+              "path": ["api", "stemming", "documents"],
+              "query": [
+                { "key": "limit", "value": "5" },
+                { "key": "top", "value": "10" },
+                { "key": "folder", "value": "{{folder}}", "disabled": true }
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET Stemming Satu Dokumen",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200 jika file ada atau 404 jika dataset kosong', function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 404]);",
+                  "});",
+                  "if (pm.response.code === 200) {",
+                  "    pm.test('Hasil stemming dokumen valid', function () {",
+                  "        const json = pm.response.json();",
+                  "        pm.expect(json).to.have.property('stemming');",
+                  "    });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/stemming/documents/{{sample_file}}?top=10",
+              "host": ["{{base_url}}"],
+              "path": ["api", "stemming", "documents", "{{sample_file}}"],
+              "query": [
+                { "key": "top", "value": "10" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET Stemming Satu Kata",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Kata pembelajaran menjadi ajar', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json.kata_asal).to.eql('pembelajaran');",
+                  "    pm.expect(json.kata_dasar).to.eql('ajar');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/stemming/word?word=pembelajaran",
+              "host": ["{{base_url}}"],
+              "path": ["api", "stemming", "word"],
+              "query": [
+                { "key": "word", "value": "pembelajaran" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST Stemming Daftar Token (Overstemming & Kata Asing)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Token di-stem dengan kamus koreksi & proteksi kata asing', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json.kata_dasar).to.eql(['ajar', 'lapis', 'gerak', 'ransomware', 'lindung']);",
+                  "    pm.expect(json.jumlah_kata_dasar_unik).to.eql(5);",
+                  "    pm.expect(json.total_kata_dasar).to.eql(5);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"tokens\": [\"pembelajaran\", \"berlapis\", \"pergerakan\", \"ransomware\", \"melindungi\"],\n  \"top\": 5,\n  \"save_cache\": true\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/stemming/tokens",
+              "host": ["{{base_url}}"],
+              "path": ["api", "stemming", "tokens"]
+            }
+          }
+        },
+        {
+          "name": "GET Kamus Koreksi & Kata Asing Stemming",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Kamus koreksi dan kata asing tersedia', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json.kamus_koreksi).to.have.property('berlapis', 'lapis');",
+                  "    pm.expect(json.kamus_koreksi).to.have.property('pergerakan', 'gerak');",
+                  "    pm.expect(json.kata_asing_tetap).to.include('ransomware');",
+                  "    pm.expect(json.kata_asing_tetap).to.include('machine');",
+                  "    pm.expect(json).to.have.property('cache_path');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/stemming/dictionaries",
+              "host": ["{{base_url}}"],
+              "path": ["api", "stemming", "dictionaries"]
+            }
+          }
+        },
+        {
+          "name": "POST Simpan Stem Cache",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Response status saved dan cache_path tersedia', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json.status).to.eql('saved');",
+                  "    pm.expect(json).to.have.property('cache_path');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/stemming/cache/save",
+              "host": ["{{base_url}}"],
+              "path": ["api", "stemming", "cache", "save"]
+            }
+          }
+        },
+        {
+          "name": "GET Frekuensi Kata Dasar Per Dokumen",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Response memiliki total dan frequencies', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json).to.have.property('total').that.is.a('number');",
+                  "    pm.expect(json).to.have.property('frequencies').that.is.an('object');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/stemming/documents/frequency?limit=5",
+              "host": ["{{base_url}}"],
+              "path": ["api", "stemming", "documents", "frequency"],
+              "query": [
+                { "key": "limit", "value": "5" },
+                { "key": "folder", "value": "{{folder}}", "disabled": true }
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET Uji Akurasi Stemming (30 Sampel Default)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Akurasi 30 sampel default 100% setelah kamus koreksi', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json.source).to.eql('default');",
+                  "    pm.expect(json.total).to.eql(30);",
+                  "    pm.expect(json.benar).to.eql(30);",
+                  "    pm.expect(json.salah).to.eql(0);",
+                  "    pm.expect(json.akurasi_persen).to.eql(100);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/stemming/accuracy",
+              "host": ["{{base_url}}"],
+              "path": ["api", "stemming", "accuracy"]
+            }
+          }
+        },
+        {
+          "name": "POST Uji Akurasi Stemming (Sampel Kustom)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Akurasi sampel kustom 100%', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json.source).to.eql('custom');",
+                  "    pm.expect(json.total).to.eql(3);",
+                  "    pm.expect(json.benar).to.eql(3);",
+                  "    pm.expect(json.akurasi_persen).to.eql(100);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"samples\": [\n    [\"membutuhkan\", \"butuh\"],\n    [\"melindungi\", \"lindung\"],\n    { \"kata\": \"keamanan\", \"harapan\": \"aman\" }\n  ]\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/stemming/accuracy",
+              "host": ["{{base_url}}"],
+              "path": ["api", "stemming", "accuracy"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "4. Retrieval Engine (A4)",
+      "description": "Endpoint indexing, preprocessing query, pencarian TF-IDF, BM25, RRF, unified search, dan cosine similarity.",
+      "item": [
+        {
+          "name": "GET Ringkasan Indeks Dataset",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Metadata indeks lengkap', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json).to.have.property('total_documents').that.is.a('number');",
+                  "    pm.expect(json).to.have.property('total_unique_terms').that.is.a('number');",
+                  "    pm.expect(json).to.have.property('average_doc_length').that.is.a('number');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/index",
+              "host": ["{{base_url}}"],
+              "path": ["api", "index"],
+              "query": [
+                { "key": "rebuild", "value": "false", "disabled": true },
+                { "key": "include_terms", "value": "true", "disabled": true },
+                { "key": "folder", "value": "{{folder}}", "disabled": true },
+                { "key": "limit", "value": "10", "disabled": true }
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST Build Indeks (Custom Documents)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('4 dokumen berhasil diindeks dengan IDF', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json.total_documents).to.eql(4);",
+                  "    pm.expect(json.total_unique_terms).to.be.above(0);",
+                  "    pm.expect(json).to.have.property('document_frequency');",
+                  "    pm.expect(json).to.have.property('idf');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"include_terms\": true,\n  \"documents\": {\n    \"DOC001\": \"Artificial Intelligence merupakan teknologi kecerdasan buatan yang digunakan dalam machine learning.\",\n    \"DOC002\": \"Machine Learning merupakan bagian dari artificial intelligence yang mempelajari pola dari data.\",\n    \"DOC003\": \"Cyber Security merupakan teknologi untuk melindungi sistem komputer dari serangan keamanan siber.\",\n    \"DOC004\": \"Deep Learning menggunakan neural network untuk mempelajari data dalam jumlah besar.\"\n  }\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/index",
+              "host": ["{{base_url}}"],
+              "path": ["api", "index"]
+            }
+          }
+        },
+        {
+          "name": "GET Preprocess Query",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Query ter-preprocess dan ter-stem', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json.query_tokens).to.include('artificial');",
+                  "    pm.expect(json.query_tokens).to.not.include('dan');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/search/preprocess-query?query={{query}}",
+              "host": ["{{base_url}}"],
+              "path": ["api", "search", "preprocess-query"],
+              "query": [
+                { "key": "query", "value": "{{query}}" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET Search TF-IDF (Dataset Folder)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Response TF-IDF valid', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json.method).to.eql('tfidf');",
+                  "    pm.expect(json.results).to.be.an('array');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/search/tfidf?query={{query}}&top_k=5",
+              "host": ["{{base_url}}"],
+              "path": ["api", "search", "tfidf"],
+              "query": [
+                { "key": "query", "value": "{{query}}" },
+                { "key": "top_k", "value": "5" },
+                { "key": "folder", "value": "{{folder}}", "disabled": true }
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST Search TF-IDF (Custom Documents)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Dokumen paling relevan adalah DOC001 atau DOC002', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json.method).to.eql('tfidf');",
+                  "    pm.expect(json.results.length).to.eql(3);",
+                  "    pm.expect(json.results[0].doc_id).to.be.oneOf(['DOC001', 'DOC002']);",
+                  "    pm.expect(json.results[0].score).to.be.above(0);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"query\": \"Artificial Intelligence dan Machine Learning\",\n  \"top_k\": 3,\n  \"documents\": {\n    \"DOC001\": \"Artificial Intelligence merupakan teknologi kecerdasan buatan yang digunakan dalam machine learning.\",\n    \"DOC002\": \"Machine Learning merupakan bagian dari artificial intelligence yang mempelajari pola dari data.\",\n    \"DOC003\": \"Cyber Security merupakan teknologi untuk melindungi sistem komputer dari serangan keamanan siber.\",\n    \"DOC004\": \"Deep Learning menggunakan neural network untuk mempelajari data dalam jumlah besar.\"\n  }\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/search/tfidf",
+              "host": ["{{base_url}}"],
+              "path": ["api", "search", "tfidf"]
+            }
+          }
+        },
+        {
+          "name": "POST Search BM25 (Custom Documents)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('DOC003 peringkat 1 untuk query keamanan siber', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json.method).to.eql('bm25');",
+                  "    pm.expect(json.params).to.eql({ k1: 1.5, b: 0.75 });",
+                  "    pm.expect(json.results[0].doc_id).to.eql('DOC003');",
+                  "    pm.expect(json.results[0].score).to.be.above(0);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"query\": \"Cyber Security keamanan siber\",\n  \"top_k\": 2,\n  \"k1\": 1.5,\n  \"b\": 0.75,\n  \"documents\": {\n    \"DOC001\": \"Artificial Intelligence merupakan teknologi kecerdasan buatan yang digunakan dalam machine learning.\",\n    \"DOC002\": \"Machine Learning merupakan bagian dari artificial intelligence yang mempelajari pola dari data.\",\n    \"DOC003\": \"Cyber Security merupakan teknologi untuk melindungi sistem komputer dari serangan keamanan siber.\",\n    \"DOC004\": \"Deep Learning menggunakan neural network untuk mempelajari data dalam jumlah besar.\"\n  }\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/search/bm25",
+              "host": ["{{base_url}}"],
+              "path": ["api", "search", "bm25"]
+            }
+          }
+        },
+        {
+          "name": "POST Search RRF (Custom Documents)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Hasil RRF terurut berdasarkan skor gabungan', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json.method).to.eql('rrf');",
+                  "    pm.expect(json.params).to.eql({ k: 60 });",
+                  "    pm.expect(json.results.length).to.be.above(0);",
+                  "    pm.expect(json.results[0].doc_id).to.be.oneOf(['DOC001', 'DOC002']);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"query\": \"Artificial Intelligence dan Machine Learning\",\n  \"top_k\": 3,\n  \"k\": 60,\n  \"documents\": {\n    \"DOC001\": \"Artificial Intelligence merupakan teknologi kecerdasan buatan yang digunakan dalam machine learning.\",\n    \"DOC002\": \"Machine Learning merupakan bagian dari artificial intelligence yang mempelajari pola dari data.\",\n    \"DOC003\": \"Cyber Security merupakan teknologi untuk melindungi sistem komputer dari serangan keamanan siber.\",\n    \"DOC004\": \"Deep Learning menggunakan neural network untuk mempelajari data dalam jumlah besar.\"\n  }\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/search/rrf",
+              "host": ["{{base_url}}"],
+              "path": ["api", "search", "rrf"]
+            }
+          }
+        },
+        {
+          "name": "POST Unified Search (method=all)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Mengembalikan perbandingan tfidf, bm25, dan rrf', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json.method).to.eql('all');",
+                  "    pm.expect(json.results).to.have.all.keys('tfidf', 'bm25', 'rrf');",
+                  "    pm.expect(json.results.tfidf[0].doc_id).to.eql('DOC004');",
+                  "    pm.expect(json.results.bm25[0].doc_id).to.eql('DOC004');",
+                  "    pm.expect(json.results.rrf[0].doc_id).to.eql('DOC004');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"query\": \"Deep Learning neural network\",\n  \"method\": \"all\",\n  \"top_k\": 2,\n  \"k1\": 1.5,\n  \"b\": 0.75,\n  \"k\": 60,\n  \"documents\": {\n    \"DOC001\": \"Artificial Intelligence merupakan teknologi kecerdasan buatan yang digunakan dalam machine learning.\",\n    \"DOC002\": \"Machine Learning merupakan bagian dari artificial intelligence yang mempelajari pola dari data.\",\n    \"DOC003\": \"Cyber Security merupakan teknologi untuk melindungi sistem komputer dari serangan keamanan siber.\",\n    \"DOC004\": \"Deep Learning menggunakan neural network untuk mempelajari data dalam jumlah besar.\"\n  }\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/search",
+              "host": ["{{base_url}}"],
+              "path": ["api", "search"]
+            }
+          }
+        },
+        {
+          "name": "POST Cosine Similarity (Mode Vektor)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Cosine similarity vektor identik bernilai 1', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json.mode).to.eql('vectors');",
+                  "    pm.expect(json.cosine_similarity).to.be.closeTo(1.0, 0.0001);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"vector_a\": { \"artificial\": 0.8, \"learning\": 0.6 },\n  \"vector_b\": { \"artificial\": 0.8, \"learning\": 0.6 }\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/search/cosine-similarity",
+              "host": ["{{base_url}}"],
+              "path": ["api", "search", "cosine-similarity"]
+            }
+          }
+        },
+        {
+          "name": "POST Cosine Similarity (Mode Dokumen)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "pm.test('Cosine similarity antar dokumen antara 0 dan 1', function () {",
+                  "    const json = pm.response.json();",
+                  "    pm.expect(json.mode).to.eql('documents');",
+                  "    pm.expect(json.cosine_similarity).to.be.above(0);",
+                  "    pm.expect(json.cosine_similarity).to.be.at.most(1);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"doc_a\": \"DOC001\",\n  \"doc_b\": \"DOC002\",\n  \"documents\": {\n    \"DOC001\": \"Artificial Intelligence merupakan teknologi kecerdasan buatan yang digunakan dalam machine learning.\",\n    \"DOC002\": \"Machine Learning merupakan bagian dari artificial intelligence yang mempelajari pola dari data.\",\n    \"DOC003\": \"Cyber Security merupakan teknologi untuk melindungi sistem komputer dari serangan keamanan siber.\"\n  }\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/search/cosine-similarity",
+              "host": ["{{base_url}}"],
+              "path": ["api", "search", "cosine-similarity"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "5. Error & Validation Tests (Negative Cases)",
+      "description": "Pengujian validasi input dan respon error 400/404 dari backend.",
+      "item": [
+        {
+          "name": "GET Dokumen Tidak Ditemukan (404)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 404', function () {",
+                  "    pm.response.to.have.status(404);",
+                  "});",
+                  "pm.test('Response memiliki pesan error', function () {",
+                  "    pm.expect(pm.response.json()).to.have.property('error');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/documents/file_tidak_ada.txt",
+              "host": ["{{base_url}}"],
+              "path": ["api", "documents", "file_tidak_ada.txt"]
+            }
+          }
+        },
+        {
+          "name": "GET Preprocess Tanpa Parameter Text (400)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 400', function () {",
+                  "    pm.response.to.have.status(400);",
+                  "});",
+                  "pm.test('Response memiliki pesan error', function () {",
+                  "    pm.expect(pm.response.json()).to.have.property('error');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/preprocess",
+              "host": ["{{base_url}}"],
+              "path": ["api", "preprocess"]
+            }
+          }
+        },
+        {
+          "name": "POST BM25 Parameter k1 Tidak Valid (400)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 400', function () {",
+                  "    pm.response.to.have.status(400);",
+                  "});",
+                  "pm.test('Response memiliki pesan error', function () {",
+                  "    pm.expect(pm.response.json()).to.have.property('error');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"query\": \"machine learning\",\n  \"k1\": -1,\n  \"documents\": { \"DOC001\": \"Machine learning adalah cabang AI.\" }\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/search/bm25",
+              "host": ["{{base_url}}"],
+              "path": ["api", "search", "bm25"]
+            }
+          }
+        },
+        {
+          "name": "POST Unified Search Method Tidak Valid (400)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 400', function () {",
+                  "    pm.response.to.have.status(400);",
+                  "});",
+                  "pm.test('Response memiliki pesan error', function () {",
+                  "    pm.expect(pm.response.json()).to.have.property('error');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"query\": \"machine learning\",\n  \"method\": \"invalid_method\",\n  \"documents\": { \"DOC001\": \"Machine learning adalah cabang AI.\" }\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/search",
+              "host": ["{{base_url}}"],
+              "path": ["api", "search"]
+            }
+          }
+        },
+        {
+          "name": "POST Cosine Similarity Dokumen Tidak Ditemukan (404)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code adalah 404', function () {",
+                  "    pm.response.to.have.status(404);",
+                  "});",
+                  "pm.test('Response memiliki pesan error', function () {",
+                  "    pm.expect(pm.response.json()).to.have.property('error');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"doc_a\": \"DOC001\",\n  \"doc_b\": \"DOC_TIDAK_ADA\",\n  \"documents\": { \"DOC001\": \"Machine learning adalah cabang AI.\" }\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/search/cosine-similarity",
+              "host": ["{{base_url}}"],
+              "path": ["api", "search", "cosine-similarity"]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

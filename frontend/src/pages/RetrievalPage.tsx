@@ -34,13 +34,37 @@ const DEFAULT_CUSTOM_DOCS: Record<string, string> = {
 };
 
 interface Props {
+  files: string[];
   folders: string[];
   onInspectDocument: (filename: string, inlineContent?: string) => void;
 }
 
 type SubTab = 'search' | 'index' | 'cosine';
 
-export function RetrievalPage({ folders, onInspectDocument }: Props) {
+const PAGE_SIZE = 50;
+
+function mergeRemainingFiles(
+  results: SearchResultItem[],
+  allFiles: string[]
+): SearchResultItem[] {
+  const seen = new Set(results.map((r) => r.filename));
+  const merged = [...results];
+  for (const file of allFiles) {
+    if (!seen.has(file)) {
+      const ext = file.split('.').pop()?.toLowerCase() || null;
+      merged.push({
+        rank: merged.length + 1,
+        doc_id: file,
+        filename: file,
+        format: ext,
+        score: 0,
+      });
+    }
+  }
+  return merged;
+}
+
+export function RetrievalPage({ files, folders, onInspectDocument }: Props) {
   const [subTab, setSubTab] = useState<SubTab>('search');
 
   const [query, setQuery] = useState('Artificial Intelligence dan Machine Learning');
@@ -58,10 +82,15 @@ export function RetrievalPage({ folders, onInspectDocument }: Props) {
   );
   const [showAdvanced, setShowAdvanced] = useState(false);
 
+  const [allFilesList, setAllFilesList] = useState<string[]>(files);
+  const [resultFilter, setResultFilter] = useState('');
+  const [page, setPage] = useState(1);
+
   const [queryPrep, setQueryPrep] = useState<PreprocessQueryResponse | null>(null);
   const [searchResult, setSearchResult] = useState<
     SingleSearchResponse | AllSearchResponse | null
   >(null);
+  const [lastTopK, setLastTopK] = useState<number>(5);
   const [searching, setSearching] = useState(false);
   const [searchError, setSearchError] = useState<string | null>(null);
 
@@ -86,6 +115,12 @@ export function RetrievalPage({ folders, onInspectDocument }: Props) {
   const [cosLoading, setCosLoading] = useState(false);
   const [cosError, setCosError] = useState<string | null>(null);
 
+  useEffect(() => {
+    if (files.length > 0 && allFilesList.length === 0) {
+      setAllFilesList(files);
+    }
+  }, [files, allFilesList.length]);
+
   const parsedCustomDocs = useMemo(() => {
     try {
       const parsed = JSON.parse(customDocsJson);
@@ -98,6 +133,12 @@ export function RetrievalPage({ folders, onInspectDocument }: Props) {
     }
   }, [customDocsJson]);
 
+  const scopedFiles = useMemo(() => {
+    const source = allFilesList.length > 0 ? allFilesList : files;
+    if (!folder) return source;
+    return source.filter((f) => f.startsWith(`${folder}/`));
+  }, [allFilesList, files, folder]);
+
   async function handlePreprocessQueryOnly() {
     if (!query.trim()) return;
     setSearchError(null);
@@ -108,8 +149,18 @@ export function RetrievalPage({ folders, onInspectDocument }: Props) {
     }
   }
 
-  async function handleSearch(e?: React.FormEvent) {
-    e?.preventDefault();
+  async function executeSearch(overrides?: {
+    topK?: number;
+    method?: SearchMethod;
+    folder?: string;
+    sourceMode?: 'dataset' | 'custom';
+  }) {
+    const effectiveTopK = overrides?.topK !== undefined ? overrides.topK : topK;
+    const effectiveMethod = overrides?.method !== undefined ? overrides.method : method;
+    const effectiveFolder = overrides?.folder !== undefined ? overrides.folder : folder;
+    const effectiveSourceMode =
+      overrides?.sourceMode !== undefined ? overrides.sourceMode : sourceMode;
+
     setSearchError(null);
     if (!query.trim()) {
       setSearchError('Masukkan query pencarian terlebih dahulu.');
@@ -117,7 +168,7 @@ export function RetrievalPage({ folders, onInspectDocument }: Props) {
     }
 
     let docsPayload: Record<string, string> | undefined;
-    if (sourceMode === 'custom') {
+    if (effectiveSourceMode === 'custom') {
       if (!parsedCustomDocs) {
         setSearchError('Format JSON Custom Documents tidak valid.');
         return;
@@ -126,28 +177,84 @@ export function RetrievalPage({ folders, onInspectDocument }: Props) {
     }
 
     setSearching(true);
+    setResultFilter('');
+    setPage(1);
     try {
-      const [prepRes, searchRes] = await Promise.all([
+      const shouldFetchFiles = effectiveSourceMode === 'dataset' && effectiveTopK === 0;
+      const [prepRes, searchRes, filesRes] = await Promise.all([
         api.preprocessQuery(query),
         api.searchUnified({
           query,
-          method,
-          top_k: topK,
+          method: effectiveMethod,
+          top_k: effectiveTopK,
           k1,
           b,
           k: kRrf,
-          folder: sourceMode === 'dataset' && folder ? folder : undefined,
-          limit: sourceMode === 'dataset' && limit ? Number(limit) : undefined,
+          folder: effectiveSourceMode === 'dataset' && effectiveFolder ? effectiveFolder : undefined,
+          limit: effectiveSourceMode === 'dataset' && limit ? Number(limit) : undefined,
           documents: docsPayload,
         }),
+        shouldFetchFiles ? api.getFiles() : Promise.resolve(null),
       ]);
+
+      let activeFiles = allFilesList.length > 0 ? allFilesList : files;
+      if (filesRes) {
+        activeFiles = filesRes.files;
+        setAllFilesList(filesRes.files);
+      }
+
+      // Saat mode "Tampilkan Semua" (top_k = 0) tanpa limit, pastikan semua file dari /api/files (atau custom JSON) ikut tampil
+      let finalSearchRes = searchRes;
+      if (effectiveTopK === 0) {
+        const targetPool =
+          effectiveSourceMode === 'custom' && docsPayload
+            ? Object.keys(docsPayload)
+            : !limit
+            ? effectiveFolder
+              ? activeFiles.filter((f) => f.startsWith(`${effectiveFolder}/`))
+              : activeFiles
+            : null;
+
+        if (targetPool) {
+          if (finalSearchRes.method === 'all') {
+            finalSearchRes = {
+              ...finalSearchRes,
+              results: {
+                tfidf: mergeRemainingFiles(finalSearchRes.results.tfidf, targetPool),
+                bm25: mergeRemainingFiles(finalSearchRes.results.bm25, targetPool),
+                rrf: mergeRemainingFiles(finalSearchRes.results.rrf, targetPool),
+              },
+            };
+          } else {
+            const merged = mergeRemainingFiles(finalSearchRes.results, targetPool);
+            finalSearchRes = {
+              ...finalSearchRes,
+              total_results: merged.length,
+              results: merged,
+            };
+          }
+        }
+      }
+
       setQueryPrep(prepRes);
-      setSearchResult(searchRes);
+      setSearchResult(finalSearchRes);
+      setLastTopK(effectiveTopK);
     } catch (err) {
       setSearchError((err as Error).message);
     } finally {
       setSearching(false);
     }
+  }
+
+  function handleSearch(e?: React.FormEvent) {
+    e?.preventDefault();
+    executeSearch();
+  }
+
+  function handleToggleShowAll() {
+    const nextTopK = lastTopK === 0 ? 5 : 0;
+    setTopK(nextTopK);
+    executeSearch({ topK: nextTopK });
   }
 
   async function loadIndex(rebuild = false) {
@@ -229,49 +336,106 @@ export function RetrievalPage({ folders, onInspectDocument }: Props) {
       );
     }
 
-    return (
-      <div className="overflow-x-auto">
-        <table className="w-full text-xs">
-          <thead className="bg-zinc-50 text-zinc-500 border-b border-zinc-200">
-            <tr>
-              <th className="text-left px-4 py-2.5 font-medium w-12">#</th>
-              <th className="text-left px-4 py-2.5 font-medium">Dokumen</th>
-              <th className="text-right px-4 py-2.5 font-medium w-32">Skor</th>
-            </tr>
-          </thead>
-          <tbody className="divide-y divide-zinc-100">
-            {items.map((item) => {
-              const inlineText =
-                sourceMode === 'custom' && parsedCustomDocs
-                  ? parsedCustomDocs[item.doc_id]
-                  : undefined;
+    const q = resultFilter.trim().toLowerCase();
+    const filtered = q
+      ? items.filter((item) => item.filename.toLowerCase().includes(q))
+      : items;
 
-              return (
-                <tr
-                  key={item.doc_id}
-                  onClick={() => onInspectDocument(item.filename, inlineText)}
-                  className="hover:bg-zinc-50 cursor-pointer"
+    const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+    const currentPage = Math.min(page, totalPages);
+    const paged =
+      filtered.length > PAGE_SIZE
+        ? filtered.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE)
+        : filtered;
+
+    return (
+      <div>
+        {items.length > 15 && (
+          <div className="px-4 py-2.5 border-b border-zinc-200 flex flex-wrap items-center justify-between gap-2 bg-white">
+            <input
+              type="text"
+              value={resultFilter}
+              onChange={(e) => {
+                setResultFilter(e.target.value);
+                setPage(1);
+              }}
+              placeholder={`Filter dari ${items.length} dokumen...`}
+              className="px-2.5 py-1 text-xs border border-zinc-300 rounded-md w-64 focus:outline-none focus:border-zinc-900"
+            />
+            {filtered.length > PAGE_SIZE && (
+              <div className="flex items-center gap-2 text-xs text-zinc-600 font-mono">
+                <button
+                  type="button"
+                  disabled={currentPage <= 1}
+                  onClick={() => setPage((p) => Math.max(1, p - 1))}
+                  className="px-2 py-1 border border-zinc-300 rounded disabled:opacity-40 cursor-pointer"
                 >
-                  <td className="px-4 py-3 font-mono text-zinc-400">{item.rank}</td>
-                  <td className="px-4 py-3">
-                    <div className="flex items-center gap-2">
-                      <span className="font-mono text-zinc-900 hover:underline">
-                        {item.filename}
-                      </span>
-                      <FormatBadge format={item.format} />
-                    </div>
-                  </td>
-                  <td className="px-4 py-3 text-right font-mono font-medium text-zinc-900">
-                    {item.score.toFixed(6)}
-                  </td>
-                </tr>
-              );
-            })}
-          </tbody>
-        </table>
+                  Prev
+                </button>
+                <span>
+                  Hal {currentPage}/{totalPages} ({filtered.length} dok)
+                </span>
+                <button
+                  type="button"
+                  disabled={currentPage >= totalPages}
+                  onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
+                  className="px-2 py-1 border border-zinc-300 rounded disabled:opacity-40 cursor-pointer"
+                >
+                  Next
+                </button>
+              </div>
+            )}
+          </div>
+        )}
+
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs">
+            <thead className="bg-zinc-50 text-zinc-500 border-b border-zinc-200">
+              <tr>
+                <th className="text-left px-4 py-2.5 font-medium w-12">#</th>
+                <th className="text-left px-4 py-2.5 font-medium">Dokumen</th>
+                <th className="text-right px-4 py-2.5 font-medium w-32">Skor</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-zinc-100">
+              {paged.map((item) => {
+                const inlineText =
+                  sourceMode === 'custom' && parsedCustomDocs
+                    ? parsedCustomDocs[item.doc_id]
+                    : undefined;
+
+                return (
+                  <tr
+                    key={item.doc_id}
+                    onClick={() => onInspectDocument(item.filename, inlineText)}
+                    className="hover:bg-zinc-50 cursor-pointer"
+                  >
+                    <td className="px-4 py-3 font-mono text-zinc-400">{item.rank}</td>
+                    <td className="px-4 py-3">
+                      <div className="flex items-center gap-2">
+                        <span className="font-mono text-zinc-900 hover:underline">
+                          {item.filename}
+                        </span>
+                        <FormatBadge format={item.format} />
+                      </div>
+                    </td>
+                    <td className="px-4 py-3 text-right font-mono font-medium text-zinc-900">
+                      {item.score.toFixed(6)}
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
       </div>
     );
   }
+
+  const allLabelCount =
+    sourceMode === 'custom' && parsedCustomDocs
+      ? Object.keys(parsedCustomDocs).length
+      : scopedFiles.length;
 
   return (
     <div className="space-y-6">
@@ -317,7 +481,13 @@ export function RetrievalPage({ folders, onInspectDocument }: Props) {
               <div className="flex flex-wrap items-center gap-2">
                 <select
                   value={method}
-                  onChange={(e) => setMethod(e.target.value as SearchMethod)}
+                  onChange={(e) => {
+                    const nextMethod = e.target.value as SearchMethod;
+                    setMethod(nextMethod);
+                    if (searchResult && query.trim()) {
+                      executeSearch({ method: nextMethod });
+                    }
+                  }}
                   className="px-2.5 py-1.5 border border-zinc-300 rounded-md bg-white text-zinc-700"
                 >
                   <option value="all">Semua Metode (TF-IDF, BM25, RRF)</option>
@@ -328,7 +498,13 @@ export function RetrievalPage({ folders, onInspectDocument }: Props) {
 
                 <select
                   value={sourceMode}
-                  onChange={(e) => setSourceMode(e.target.value as 'dataset' | 'custom')}
+                  onChange={(e) => {
+                    const nextSource = e.target.value as 'dataset' | 'custom';
+                    setSourceMode(nextSource);
+                    if (searchResult && query.trim()) {
+                      executeSearch({ sourceMode: nextSource });
+                    }
+                  }}
                   className="px-2.5 py-1.5 border border-zinc-300 rounded-md bg-white text-zinc-700"
                 >
                   <option value="dataset">Dataset Folder</option>
@@ -338,7 +514,13 @@ export function RetrievalPage({ folders, onInspectDocument }: Props) {
                 {sourceMode === 'dataset' && (
                   <select
                     value={folder}
-                    onChange={(e) => setFolder(e.target.value)}
+                    onChange={(e) => {
+                      const nextFolder = e.target.value;
+                      setFolder(nextFolder);
+                      if (searchResult && query.trim()) {
+                        executeSearch({ folder: nextFolder });
+                      }
+                    }}
                     className="px-2.5 py-1.5 border border-zinc-300 rounded-md bg-white text-zinc-700"
                   >
                     <option value="">Semua Folder</option>
@@ -349,6 +531,31 @@ export function RetrievalPage({ folders, onInspectDocument }: Props) {
                     ))}
                   </select>
                 )}
+
+                <select
+                  value={[0, 5, 10, 25, 50].includes(topK) ? String(topK) : 'custom'}
+                  onChange={(e) => {
+                    if (e.target.value !== 'custom') {
+                      const nextTopK = Number(e.target.value);
+                      setTopK(nextTopK);
+                      if (searchResult && query.trim()) {
+                        executeSearch({ topK: nextTopK });
+                      }
+                    }
+                  }}
+                  className="px-2.5 py-1.5 border border-zinc-300 rounded-md bg-white text-zinc-700"
+                >
+                  <option value="5">5 Teratas</option>
+                  <option value="10">10 Teratas</option>
+                  <option value="25">25 Teratas</option>
+                  <option value="50">50 Teratas</option>
+                  <option value="0">
+                    Tampilkan Semua{allLabelCount > 0 ? ` (${allLabelCount})` : ''}
+                  </option>
+                  {![0, 5, 10, 25, 50].includes(topK) && (
+                    <option value="custom">{topK} Teratas (kustom)</option>
+                  )}
+                </select>
               </div>
 
               <div className="flex items-center gap-4 text-zinc-600">
@@ -373,13 +580,15 @@ export function RetrievalPage({ folders, onInspectDocument }: Props) {
             {showAdvanced && (
               <div className="grid grid-cols-2 sm:grid-cols-5 gap-3 p-3.5 bg-zinc-50 border border-zinc-200 rounded-md">
                 <div>
-                  <label className="block text-[11px] text-zinc-500 mb-1">top_k</label>
+                  <label className="block text-[11px] text-zinc-500 mb-1">
+                    top_k (0 = semua)
+                  </label>
                   <input
                     type="number"
-                    min={1}
-                    max={100}
+                    min={0}
+                    max={10000}
                     value={topK}
-                    onChange={(e) => setTopK(Number(e.target.value) || 5)}
+                    onChange={(e) => setTopK(Math.max(0, Number(e.target.value) || 0))}
                     className="w-full px-2.5 py-1 text-xs font-mono border border-zinc-300 rounded bg-white"
                   />
                 </div>
@@ -479,16 +688,30 @@ export function RetrievalPage({ folders, onInspectDocument }: Props) {
               <div className="px-4 pt-3 flex flex-wrap items-center justify-between gap-3 border-b border-zinc-200 bg-zinc-50/70">
                 <UnderlineTabs
                   value={activeCompareMethod}
-                  onChange={setActiveCompareMethod}
+                  onChange={(tab) => {
+                    setActiveCompareMethod(tab);
+                    setPage(1);
+                  }}
                   tabs={[
                     { id: 'rrf', label: `RRF (${searchResult.results.rrf.length})` },
                     { id: 'tfidf', label: `TF-IDF (${searchResult.results.tfidf.length})` },
                     { id: 'bm25', label: `BM25 (${searchResult.results.bm25.length})` },
                   ]}
                 />
-                <span className="text-[11px] text-zinc-400 pb-2">
-                  Klik baris untuk membaca dokumen
-                </span>
+                <div className="flex items-center gap-3 pb-2 text-[11px]">
+                  <span className="text-zinc-400 hidden sm:inline">
+                    Klik baris untuk membaca dokumen
+                  </span>
+                  <button
+                    type="button"
+                    onClick={handleToggleShowAll}
+                    className="font-medium text-zinc-700 hover:text-zinc-900 underline underline-offset-2 cursor-pointer"
+                  >
+                    {lastTopK === 0
+                      ? 'Ringkas ke 5 teratas'
+                      : `Tampilkan semua (${allLabelCount > 0 ? allLabelCount : searchResult.total_documents})`}
+                  </button>
+                </div>
               </div>
               {renderResultTable(searchResult.results[activeCompareMethod])}
             </Section>
@@ -497,8 +720,19 @@ export function RetrievalPage({ folders, onInspectDocument }: Props) {
           {!searching && searchResult && searchResult.method !== 'all' && (
             <Section>
               <SectionHeader
-                title={`Hasil (${searchResult.method.toUpperCase()})`}
+                title={`Hasil (${searchResult.method.toUpperCase()} · ${searchResult.results.length})`}
                 subtitle="Klik baris untuk membaca dokumen"
+                action={
+                  <button
+                    type="button"
+                    onClick={handleToggleShowAll}
+                    className="text-xs font-medium text-zinc-700 hover:text-zinc-900 underline underline-offset-2 cursor-pointer"
+                  >
+                    {lastTopK === 0
+                      ? 'Ringkas ke 5 teratas'
+                      : `Tampilkan semua (${allLabelCount > 0 ? allLabelCount : searchResult.total_documents})`}
+                  </button>
+                }
               />
               {renderResultTable(searchResult.results)}
             </Section>

@@ -170,6 +170,7 @@ export default function App() {
 
         {activeTab === 'retrieval' && (
           <RetrievalPage
+            files={files}
             folders={folders}
             onInspectDocument={(filename, inlineContent) =>
               setInspectedDoc({ filename, inlineContent })

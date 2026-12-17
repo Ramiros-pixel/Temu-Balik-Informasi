@@ -61,7 +61,6 @@ def case_folding(teks: str) -> str:
     """
     if not teks:
         return ""
-
     # 1. Ubah seluruh karakter huruf menjadi huruf kecil (lowercase)
     hasil = teks.lower()
 

@@ -2,11 +2,14 @@ import os
 from flask import Blueprint, jsonify, request
 from .reader import baca_dokumen, baca_semua_dokumen, baca_file
 from .ir_engine.preprocessor import (
-    STOPWORDS_ID,
     case_folding,
     tokenizing,
     filtering_stopword,
     preprocess_teks,
+    muat_konfigurasi_stopwords,
+    muat_stopwords,
+    tambah_stopword,
+    hapus_stopword,
 )
 from .ir_engine.stemming import (
     CACHE_PATH,
@@ -100,15 +103,30 @@ def preprocess_input_text():
     if request.method == "POST":
         data = request.get_json(silent=True) or {}
         teks = data.get("text") or data.get("teks") or ""
+        bahasa = data.get("bahasa") or "all"
+        extra_stopwords = data.get("extra_stopwords")
     else:
         teks = request.args.get("text") or request.args.get("teks") or ""
+        bahasa = request.args.get("bahasa") or "all"
+        raw_extra = request.args.get("extra_stopwords")
+        extra_stopwords = [w.strip() for w in raw_extra.split(",") if w.strip()] if raw_extra else None
 
-    if not teks.strip():
+    if not isinstance(teks, str) or not teks.strip():
         return jsonify({
             "error": "Parameter 'text' wajib diisi (via query ?text=... atau JSON {'text': '...'})"
         }), 400
 
-    return jsonify(preprocess_teks(teks))
+    if extra_stopwords is not None and (
+        not isinstance(extra_stopwords, list) or not all(isinstance(w, str) for w in extra_stopwords)
+    ):
+        return jsonify({"error": "Parameter 'extra_stopwords' harus berupa list string"}), 400
+
+    try:
+        hasil = preprocess_teks(teks, bahasa=bahasa, extra_stopwords=extra_stopwords)
+    except ValueError as e:
+        return jsonify({"error": str(e)}), 400
+
+    return jsonify(hasil)
 
 
 @appw.route("/api/preprocess/documents", methods=["GET"])
@@ -379,13 +397,63 @@ def _extract_search_context():
 # Route Tambahan Preprocessing Per-Tahap (preprocessor.py)
 # ==============================================================================
 
-@appw.route("/api/preprocess/stopwords", methods=["GET"])
-def get_stopwords():
-    """(#56) Menampilkan daftar stopword Bahasa Indonesia yang digunakan."""
-    daftar = sorted(STOPWORDS_ID)
+@appw.route("/api/preprocess/stopwords", methods=["GET", "POST", "DELETE"])
+def manage_stopwords():
+    """
+    (#56) Mengelola daftar stopword dinamis (Bahasa Indonesia, Bahasa Inggris, dan custom).
+    - GET: menampilkan daftar stopword aktif (opsional ?bahasa=all|id|en|custom)
+    - POST: menambah stopword baru ke konfigurasi dinamis
+    - DELETE: menghapus stopword dari konfigurasi dinamis
+    """
+    if request.method == "GET":
+        bahasa = request.args.get("bahasa", default="all")
+        try:
+            daftar = sorted(muat_stopwords(bahasa=bahasa))
+        except ValueError as e:
+            return jsonify({"error": str(e)}), 400
+
+        konfig = muat_konfigurasi_stopwords()
+        return jsonify({
+            "total": len(daftar),
+            "bahasa": bahasa.lower(),
+            "stopwords": daftar,
+            "rincian": {
+                "id": len(konfig["id"]),
+                "en": len(konfig["en"]),
+                "custom": len(konfig["custom"]),
+            },
+        })
+
+    data = request.get_json(silent=True) or {}
+    kata_input = data.get("words") if "words" in data else data.get("word")
+    if kata_input is None:
+        return jsonify({
+            "error": "Parameter 'word' (string) atau 'words' (list string) wajib diisi"
+        }), 400
+    if not isinstance(kata_input, (str, list)) or (
+        isinstance(kata_input, list) and not all(isinstance(w, str) for w in kata_input)
+    ):
+        return jsonify({"error": "Parameter 'word'/'words' harus berupa string atau list string"}), 400
+
+    try:
+        if request.method == "POST":
+            kategori = data.get("kategori") or "custom"
+            konfig = tambah_stopword(kata_input, kategori=kategori)
+        else:
+            kategori = data.get("kategori")
+            konfig = hapus_stopword(kata_input, kategori=kategori)
+    except ValueError as e:
+        return jsonify({"error": str(e)}), 400
+
+    daftar = sorted(muat_stopwords(bahasa="all"))
     return jsonify({
         "total": len(daftar),
         "stopwords": daftar,
+        "rincian": {
+            "id": len(konfig["id"]),
+            "en": len(konfig["en"]),
+            "custom": len(konfig["custom"]),
+        },
     })
 
 
@@ -436,8 +504,11 @@ def run_filtering_stopword():
 
     tokens = None
     custom_stopwords = None
+    bahasa = "all"
+    extra_stopwords = None
 
     if request.method == "POST":
+        bahasa = data.get("bahasa") or "all"
         if "tokens" in data:
             if not isinstance(data["tokens"], list) or not all(isinstance(t, str) for t in data["tokens"]):
                 return jsonify({"error": "Parameter 'tokens' harus berupa list string"}), 400
@@ -450,7 +521,13 @@ def run_filtering_stopword():
             if not isinstance(data["stopwords"], list) or not all(isinstance(s, str) for s in data["stopwords"]):
                 return jsonify({"error": "Parameter 'stopwords' harus berupa list string"}), 400
             custom_stopwords = set(data["stopwords"])
+
+        if "extra_stopwords" in data and data["extra_stopwords"] is not None:
+            if not isinstance(data["extra_stopwords"], list) or not all(isinstance(s, str) for s in data["extra_stopwords"]):
+                return jsonify({"error": "Parameter 'extra_stopwords' harus berupa list string"}), 400
+            extra_stopwords = data["extra_stopwords"]
     else:
+        bahasa = request.args.get("bahasa") or "all"
         raw_tokens = request.args.get("tokens")
         teks = request.args.get("text") or request.args.get("teks")
         if raw_tokens:
@@ -463,7 +540,16 @@ def run_filtering_stopword():
             "error": "Parameter 'tokens' atau 'text' wajib diisi (via ?tokens=a,b atau JSON {'tokens': [...]})"
         }), 400
 
-    hasil = filtering_stopword(tokens, stopwords=custom_stopwords)
+    try:
+        hasil = filtering_stopword(
+            tokens,
+            stopwords=custom_stopwords,
+            bahasa=bahasa,
+            extra_stopwords=extra_stopwords,
+        )
+    except ValueError as e:
+        return jsonify({"error": str(e)}), 400
+
     return jsonify({
         "tokens_awal": tokens,
         "tokens_hasil": hasil,
